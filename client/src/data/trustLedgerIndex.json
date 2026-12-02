@@ -1,0 +1,572 @@
+{
+  "coverage": 55,
+  "floor": "16097458607",
+  "floorAsOf": "2026-09-24",
+  "floorSource": "https://github.com/ChasFletch/asbestos-trust-tracker/blob/1c78be9087e31ccc693d379d35eab4426a1eee50/client/src/data/trust-figures.json",
+  "balanceCount": 44,
+  "modified": "2026-11-01",
+  "history": {
+    "A-Best Products Asbestos Trust": [
+      {
+        "date": "2020-09",
+        "percentage": "18",
+        "scope": "Trustee action effective on or about September 1",
+        "url": "https://www.abestasbestostrust.com/assets/documents/resources/Notice-of-Trustee-Action-to-Reduce-Payment-Percentage-2020.pdf"
+      }
+    ],
+    "A.P. Green (APG) Asbestos Trust": [
+      {
+        "date": "2026-04-13",
+        "percentage": "6.0",
+        "scope": "Trustee determination",
+        "url": "https://apg.mfrclaims.com/assets/documents/resources/APG%20Trust%20Notice%20of%20Payment%20Percentage%20Increase%20(April%2013%202026).pdf"
+      }
+    ],
+    "ABB Lummus Global Inc. 524(g) Asbestos PI Trust": [
+      {
+        "date": "2024-01-01",
+        "percentage": "9.5",
+        "scope": "TDP-determined claims paid from January; transition exceptions",
+        "url": "https://www.abblummustrust.org/assets/uploadedFiles/34ed7cf8-61ba-464b-93fc-9851a0670df7.pdf"
+      }
+    ],
+    "ACandS Asbestos Settlement Trust": [
+      {
+        "date": "2026-05-11",
+        "percentage": "2.89",
+        "scope": "Interim pending consent; release exceptions",
+        "url": "https://www.acandsasbestostrust.com/assets/uploadedFiles/308c0849-826e-4c47-83ba-f74daeb899d6.pdf"
+      }
+    ],
+    "ARTRA 524(g) Asbestos Trust": [
+      {
+        "date": "2025-04-01",
+        "percentage": "0.70",
+        "scope": "Trustee determination",
+        "url": "https://www.artratrust.com/assets/uploadedFiles/6a303f42-bfb7-4d18-b4c3-7118599892e5.pdf"
+      }
+    ],
+    "ASARCO Asbestos PI Settlement Trust": [
+      {
+        "date": "2026-04-29",
+        "percentage": "35",
+        "scope": "Rate reported as remaining in effect in the annual filing",
+        "url": "https://www.asarcotrust.com/assets/uploadedFiles/334d4a6c-1b94-4adc-bf73-5566b7a5137f.pdf"
+      }
+    ],
+    "Armstrong World Industries Asbestos PI Trust": [
+      {
+        "date": "2016-11-01",
+        "percentage": "43",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.armstrongworldasbestostrust.com/wp-content/uploads/2016/11/5233290_2.pdf"
+      },
+      {
+        "date": "2018-06-29",
+        "percentage": "36",
+        "scope": "Interim rate from proposal date; exceptions",
+        "url": "https://www.armstrongworldasbestostrust.com/wp-content/uploads/2018/06/AWI-Notice.pdf"
+      },
+      {
+        "date": "2019-07-30",
+        "percentage": "26",
+        "scope": "Interim rate from proposal date; exceptions",
+        "url": "https://www.armstrongworldasbestostrust.com/wp-content/uploads/2019/07/July-30-2019-Notice-to-Claimants-re-payment-percentage-reduction.2.pdf"
+      },
+      {
+        "date": "2020-10-09",
+        "percentage": "19.7",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.armstrongworldasbestostrust.com/wp-content/uploads/2020/10/10285296_2.pdf"
+      },
+      {
+        "date": "2023-05-31",
+        "percentage": "13.5",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.armstrongworldasbestostrust.com/wp-content/uploads/2023/05/AWI-May-31-2023-Notice-re-Payment-Percentage-Reduction12651124.1.pdf"
+      },
+      {
+        "date": "2025-03-28",
+        "percentage": "10.8",
+        "scope": "operating reduction",
+        "url": "https://www.armstrongworldasbestostrust.com/wp-content/uploads/2025/03/AWI-March-28-2025-Notice-re-Payment-Percentage-Reduction.pdf"
+      },
+      {
+        "date": "2026-10-05",
+        "percentage": "7.8",
+        "scope": "Interim from proposal date; release exceptions",
+        "url": "https://www.armstrongworldasbestostrust.com/wp-content/uploads/2026/10/AWI-Notice-re-Payment-Percentage-Reduction-10.5.26.pdf"
+      }
+    ],
+    "Babcock & Wilcox Asbestos PI Settlement Trust": [
+      {
+        "date": "2026-06-30",
+        "percentage": "4.3",
+        "scope": "Interim during consent process; transition exceptions",
+        "url": "https://www.bwasbestostrust.com/wp-content/uploads/2026/06/BW-Payment-Percentage-Notice.6.30.26-C1221410x9DB18-4901-7726-4057.1-1.pdf"
+      }
+    ],
+    "Bondex (Specialty Products Holding Corp.) Trust": [
+      {
+        "date": "2024-01-04",
+        "percentage": "29.5",
+        "scope": "Rate reported in the dated trustee notice",
+        "url": "https://www.cpf-inc.com/api/files/1/6/Bondex_Payment_Percentage_Increase_Notice.pdf"
+      }
+    ],
+    "Brauer 524(g) Asbestos Trust (Brauer Supply Company)": [
+      {
+        "date": "2017-09-01",
+        "percentage": "5.5",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.brauertrust.com/assets/uploadedFiles/a661c741-38a2-4760-bc79-6876c8b169fd.pdf"
+      },
+      {
+        "date": "2023-04-01",
+        "percentage": "9.5",
+        "scope": "Trustee resolution",
+        "url": "https://www.brauertrust.com/assets/uploadedFiles/a661c741-38a2-4760-bc79-6876c8b169fd.pdf"
+      }
+    ],
+    "Burns and Roe Personal Injury Settlement Trust": [
+      {
+        "date": "2024-03-13",
+        "percentage": "36.87",
+        "scope": "Trustee determination",
+        "url": "https://www.burnsandroetrust.com/assets/uploadedFiles/ca37d73b-c3d2-4897-9201-607bce86df54.pdf"
+      }
+    ],
+    "Celotex Asbestos Settlement Trust": [
+      {
+        "date": "2013-07-23",
+        "percentage": "6.5",
+        "scope": "Reduction effective July 23; transition exceptions",
+        "url": "https://www.celotextrust.com/wp-content/uploads/2014/03/Notice-of-Payment-Percentage-Change-to-All-Claimants-and-Counsel-re-Payment-Percentage-2013.pdf"
+      },
+      {
+        "date": "2015-10-31",
+        "percentage": "7.7",
+        "scope": "Increase effective October 31",
+        "url": "https://www.celotextrust.com/wp-content/uploads/2015/11/Notice-of-Payment-Percentage-Change-to-All-Claimants-and-Counsel-re-Payment-Percentage-Final-2015.pdf"
+      },
+      {
+        "date": "2021-05-25",
+        "percentage": "8",
+        "scope": "Trustee adjustment effective May 25",
+        "url": "https://www.celotextrust.com/wp-content/uploads/2021/06/CX-Notice-of-PP-Adjustment.pdf"
+      },
+      {
+        "date": "2023-06-23",
+        "percentage": "7",
+        "scope": "Payment percentage; subsequent deferral is a separate issue",
+        "url": "https://www.celotextrust.com/wp-content/uploads/2023/06/2023-CX-Notice-of-PP-Adjustment12649129.1.pdf"
+      }
+    ],
+    "Christy Refractories Asbestos PI Trust": [
+      {
+        "date": "2022-10-31",
+        "percentage": "55",
+        "scope": "Underlying percentage; separate payment holds may apply",
+        "url": "https://www.christy-trust.com/assets/uploadedFiles/785b9715-5a18-4486-80af-acbcc2c4b0cb.pdf"
+      }
+    ],
+    "Combustion Engineering 524(g) Asbestos PI Trust": [
+      {
+        "date": "2026-04-01",
+        "percentage": "15.3",
+        "scope": "Interim for TDP-determined claims in the payment queue",
+        "url": "https://www.cetrust.org/assets/uploadedFiles/3cde7a07-3e42-463a-b8b7-71517496b679.pdf"
+      }
+    ],
+    "Congoleum Plan Trust": [
+      {
+        "date": "2023-10-12",
+        "percentage": "8.67",
+        "scope": "Transition exceptions for earlier releases",
+        "url": "https://www.congoleumtrust.com/assets/uploadedFiles/4e4a2f40-f752-4289-add9-97a7a3b59a63.pdf"
+      }
+    ],
+    "Duro Dyne Asbestos Personal Injury Trust": [
+      {
+        "date": "2026-07-10",
+        "percentage": "20",
+        "scope": "Rate then applied; the higher rate was only proposed",
+        "url": "https://durodyne.mfrclaims.com/assets/documents/resources/DuroDyne_Notice%20Regarding%20Payment%20Percentage%20%287-10-2026%29.pdf"
+      }
+    ],
+    "Eagle-Picher Industries PI Settlement Trust": [
+      {
+        "date": "2023-11",
+        "percentage": "35",
+        "scope": "Forward-looking increase described in the annual report",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.ohsb.70710/gov.uscourts.ohsb.70710.7121.0.pdf"
+      }
+    ],
+    "Federal-Mogul Asbestos PI Trust": [
+      {
+        "date": "2018-09-24",
+        "percentage": "8.5",
+        "scope": "T&N",
+        "url": "https://www.federalmogulasbestostrust.com/wp-content/uploads/2018/09/Payment-Percentage-Notice-T-N-C1014791x9DB18-003.pdf"
+      },
+      {
+        "date": "2022-08-01",
+        "percentage": "5.9",
+        "scope": "T&N",
+        "url": "https://www.federalmogulasbestostrust.com/wp-content/uploads/2022/08/T-N-Subfund-Notice-of-Payment-Percentage-Change-C1221613x9DB18.pdf"
+      },
+      {
+        "date": "2024-03-18",
+        "percentage": "3.9",
+        "scope": "T&N subfund",
+        "url": "https://www.federalmogulasbestostrust.com/wp-content/uploads/2024/03/T-N-Subfund-Notice-of-Payment-Percentage-Change-C1304912x9DB18.pdf"
+      },
+      {
+        "date": "2026-06-30",
+        "percentage": "2.9",
+        "scope": "T&N sub-account; interim pending consent",
+        "url": "https://www.federalmogulasbestostrust.com/wp-content/uploads/2026/06/Notice-of-Payment-Percentage-Change-TN-Subfund-June-18-2026-4923-8029-8166-v.1-1.pdf"
+      }
+    ],
+    "Flintkote Asbestos Trust": [
+      {
+        "date": "2023-11-21",
+        "percentage": "15",
+        "scope": "Increase effective on the date of notice",
+        "url": "https://www.flintkoteasbestostrust.com/wp-content/uploads/2023/11/Flintkote-Trust-Notice-of-Payment-Percentage-Increase-11-21-202313101379.1.pdf"
+      }
+    ],
+    "Fuller-Austin Asbestos Settlement Trust": [
+      {
+        "date": "2026-04-01",
+        "percentage": "45",
+        "scope": "Payment sum percentage",
+        "url": "https://www.fulleraustintrust.org/assets/documents/Notices/FA_PSP_Increase_45_Announcement.pdf"
+      }
+    ],
+    "G-I Holdings (GAF) Asbestos PI Settlement Trust": [
+      {
+        "date": "2022-12-01",
+        "percentage": "5",
+        "scope": "Notice states interim treatment for claims first eligible after November 22",
+        "url": "https://www.g-itrust.com/assets/uploadedFiles/096668a7-a5d8-4587-bd24-1824c8a7e330.pdf"
+      }
+    ],
+    "H.K. Porter Asbestos Trust": [
+      {
+        "date": "2025-01-09",
+        "percentage": "3.0",
+        "scope": "Rate confirmed in the dated trust announcement",
+        "url": "https://www.hkporterasbestostrust.org/"
+      }
+    ],
+    "Hercules Chemical Co. Asbestos Settlement Trust": [
+      {
+        "date": "2022-10",
+        "percentage": "2.00",
+        "scope": "Effective immediately in the October resolution; scan day indistinct",
+        "url": "https://hercules.mfrclaims.com/assets/documents/resources/Resolution%20re%20Adjustment%20of%20Payment%20Percentage.pdf"
+      }
+    ],
+    "Kaiser Asbestos PI Trust": [
+      {
+        "date": "2023-06-19",
+        "percentage": "15.5",
+        "scope": "interim",
+        "url": "https://www.kaiserasbestostrust.com/assets/uploadedFiles/d63f1d9f-6aeb-4af4-86e9-e276acfaaa5e.pdf"
+      },
+      {
+        "date": "2025-02-05",
+        "percentage": "10.6",
+        "scope": "Interim while consent was sought",
+        "url": "https://www.kaiserasbestostrust.com/assets/uploadedFiles/a9fa8368-7c64-4c40-9312-d95c42ff8c06.pdf"
+      }
+    ],
+    "Kaiser Gypsum Asbestos PI Trust": [
+      {
+        "date": "2026-05-19",
+        "percentage": "62",
+        "scope": "Trustee resolution",
+        "url": "https://www.kaisergypsumtrust.org/assets/uploadedFiles/586bd551-8da3-4dad-bbe6-6badc8537ca7.pdf"
+      }
+    ],
+    "Keene Creditors Trust": [
+      {
+        "date": "2024-10-24",
+        "percentage": "1.05",
+        "scope": "Trustee determination",
+        "url": "https://www.cpf-inc.com/api/files/media/Keene_Trust_Notice_of_Payment_Percentage_Increase_2024%20%284%29.pdf"
+      }
+    ],
+    "Leslie Controls, Inc. Asbestos Personal Injury Trust": [
+      {
+        "date": "2025-07",
+        "percentage": "6.25",
+        "scope": "July payment cycle",
+        "url": "https://leslie.mfrclaims.com/assets/documents/resources/Notice%20regarding%20Payment%20Percentage%20%287-14-25%29.pdf"
+      }
+    ],
+    "Manville Personal Injury Settlement Trust": [
+      {
+        "date": "2026-09-02",
+        "percentage": "5.6",
+        "scope": "Implemented for future and outstanding offers",
+        "url": "https://www.claimsres.com/2026/09/03/manville-increase-in-the-pro-rata-payment-percentage/"
+      }
+    ],
+    "Maremont Asbestos PI Trust": [
+      {
+        "date": "2026-09",
+        "percentage": "34.0",
+        "scope": "September payment cycle",
+        "url": "https://maremont.mfrclaims.com/assets/documents/resources/Maremont%20Trust_Notice%20Regarding%20Payment%20Percentage%20%289-29-2026%29.pdf"
+      }
+    ],
+    "Motors Liquidation Co. (GM) Asbestos PI Trust": [
+      {
+        "date": "2025-12-03",
+        "percentage": "10.3",
+        "scope": "Interim rate stated in dated notice",
+        "url": "https://www.claimsres.com/wp-content/uploads/December-3-2025-Payment-Percentage-Notice-MLC-Trust-4915-8509-0686.pdf"
+      }
+    ],
+    "NARCO Asbestos Trust": [
+      {
+        "date": "2025-11",
+        "percentage": "100",
+        "scope": "FAQ revision; payment percentage stated in November",
+        "url": "https://www.narcoasbestostrust.org/wp-content/uploads/2025/11/NARCO-Asbestos-Trust-FAQs-Revised_TO-DCPF-11-25-2024-1.pdf"
+      }
+    ],
+    "NGC Bodily Injury Trust (National Gypsum)": [
+      {
+        "date": "2023-01-19",
+        "percentage": "45",
+        "scope": "Payment Sum Percentage",
+        "url": "https://www.ngcbitrust.org/assets/documents/Notices/NGCBIT_Pmt_Percentage_Increase_45.pdf"
+      }
+    ],
+    "Owens Corning/Fibreboard Asbestos PI Trust": [
+      {
+        "date": "2015-12-02",
+        "percentage": "10.4",
+        "scope": "Fibreboard sub-account",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2015/12/FB-Sub-Account-Trustee-Executed-Payment-Percentage-Change-C0457460x9DB18.pdf"
+      },
+      {
+        "date": "2015-12-02",
+        "percentage": "11.1",
+        "scope": "Owens Corning sub-account",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2015/12/OC-Sub-Account-Trustee-Executed-Payment-Percentage-Change-C0457461x9DB18.pdf"
+      },
+      {
+        "date": "2019-08-02",
+        "percentage": "6.7",
+        "scope": "Fibreboard sub-account",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2019/08/OCFB.-FB-account.-Payment-Percentage-Notice.-8.2.19-C1062544x9DB18.pdf"
+      },
+      {
+        "date": "2019-08-02",
+        "percentage": "7.8",
+        "scope": "Owens Corning sub-account",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2019/08/OC.-OC-subaccount.-Payment-Percentage-Notice.8.2.19-C1062543x9DB18.pdf"
+      },
+      {
+        "date": "2022-08-01",
+        "percentage": "4.4",
+        "scope": "Fibreboard sub-account",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2022/08/OCFB.-FB-Subfund-Payment-Percentage-Notice.8.1.22-C1221412x9DB18.pdf"
+      },
+      {
+        "date": "2022-08-01",
+        "percentage": "5.9",
+        "scope": "Owens Corning sub-account",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2022/08/OCFB.-OC-Subfund-Payment-Percentage-Notice.8.1.22-C1221413x9DB18.pdf"
+      },
+      {
+        "date": "2024-11-07",
+        "percentage": "3.7",
+        "scope": "Fibreboard sub-account",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2024/11/OCFB.-FB-Subfund-Payment-Percentage-Notice.11.7.24-C1221412x9DB18.pdf"
+      },
+      {
+        "date": "2024-11-07",
+        "percentage": "4.7",
+        "scope": "Owens Corning sub-account",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2024/11/OCFB.-OC-Subfund-Payment-Percentage-Notice.11.7.24-C1221413x9DB18.pdf"
+      },
+      {
+        "date": "2026-06-30",
+        "percentage": "3.5",
+        "scope": "Fibreboard sub-account; interim, release exceptions",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2026/06/OCFB.-FB-Subfund-Payment-Percentage-Notice.6.30.26-C1221412x9DB18-4916-0109-8937.1.pdf"
+      },
+      {
+        "date": "2026-06-30",
+        "percentage": "4.3",
+        "scope": "Owens Corning sub-account; interim, release exceptions",
+        "url": "https://www.ocfbasbestostrust.com/wp-content/uploads/2026/06/OCFB.-OC-Subfund-Payment-Percentage-Notice.6.30.26-C1221413x9DB18-4933-6912-9401-v.1-4905-4767-3529.1.pdf"
+      }
+    ],
+    "Paddock Enterprises (Owens-Illinois) Asbestos Trust": [
+      {
+        "date": "2026-08-19",
+        "percentage": "65",
+        "scope": "Approved increase",
+        "url": "https://www.oiasbestospersonalinjurytrust.com/wp-content/uploads/2026/08/O-I-Trust-Notice-re-Increase-Payment-Percentage.8.19.26-4905-3046-9064.1.pdf"
+      }
+    ],
+    "Pittsburgh Corning Asbestos PI Settlement Trust": [
+      {
+        "date": "2017-03-20",
+        "percentage": "20",
+        "scope": "First installment of bifurcated payment",
+        "url": "https://www.pccasbestostrust.com/wp-content/uploads/2017/03/PCC.-Adjusted-Initial-Payment-Percentage-Notice-3.20.17-C0582889x9DB18.pdf"
+      },
+      {
+        "date": "2017-03-20",
+        "percentage": "31",
+        "scope": "Adjusted initial percentage; payable in installments",
+        "url": "https://www.pccasbestostrust.com/wp-content/uploads/2017/03/PCC.-Adjusted-Initial-Payment-Percentage-Notice-3.20.17-C0582889x9DB18.pdf"
+      },
+      {
+        "date": "2018-07-02",
+        "percentage": "30.1",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.pccasbestostrust.com/wp-content/uploads/2018/06/Notice-Regarding-Reconsidered-Payment-Percentage.pdf"
+      },
+      {
+        "date": "2022-11-29",
+        "percentage": "24.5",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.pccasbestostrust.com/wp-content/uploads/2022/11/PCC-Notice-re.-Reconsidered-of-Payment-Percentage.11.29.22-C1238367x9DB18-1.pdf"
+      },
+      {
+        "date": "2024-11-07",
+        "percentage": "19",
+        "scope": "Interim rate stated in the notice; transition exceptions",
+        "url": "https://www.pccasbestostrust.com/wp-content/uploads/2024/11/PCC-Notice-re.-Reconsidered-of-Payment-Percentage.11.7.24-C1238367x9DB18.pdf"
+      }
+    ],
+    "Quigley Company Asbestos PI Trust": [
+      {
+        "date": "2025-10-30",
+        "percentage": "13.3",
+        "scope": "Non-releasing claims",
+        "url": "https://www.quigleytrust.com/assets/uploadedFiles/86ced2a8-b934-4657-a9d2-63311a567492.pdf"
+      },
+      {
+        "date": "2025-10-30",
+        "percentage": "3.3",
+        "scope": "Releasing claims",
+        "url": "https://www.quigleytrust.com/assets/uploadedFiles/86ced2a8-b934-4657-a9d2-63311a567492.pdf"
+      }
+    ],
+    "Raytech (Raymark) Trust": [
+      {
+        "date": "2024-11-14",
+        "percentage": "1.35",
+        "scope": "Pro-rata percentage",
+        "url": "https://www.cpf-inc.com/api/files/media/Raytech%20Trust%20Notice%20of%20Payment%20Percentage%20Increase%2011_2024%20%284%29.pdf"
+      }
+    ],
+    "Shook & Fletcher Asbestos Settlement Trust": [
+      {
+        "date": "2025-05-30",
+        "percentage": "58",
+        "scope": "Effective immediately in the dated notice",
+        "url": "https://www.claimsres.com/wp-content/uploads/SHK-payment-notice-250602.pdf"
+      }
+    ],
+    "T H Agriculture & Nutrition, L.L.C. Asbestos Personal Injury Trust (THAN)": [
+      {
+        "date": "2020-04-22",
+        "percentage": "15",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.thanasbestostrust.com/assets/documents/THAN-Payment-Percentage-Notice-4-22-20.pdf"
+      },
+      {
+        "date": "2026-09-01",
+        "percentage": "16.3",
+        "scope": "Claims in the FIFO payment queue",
+        "url": "https://www.thanasbestostrust.com/assets/uploadedFiles/ff70ae1e-c348-4494-81d4-790125ea7b4d.pdf"
+      }
+    ],
+    "United Gilsonite (UGL) Asbestos PI Trust": [
+      {
+        "date": "2024-04-11",
+        "percentage": "3.35",
+        "scope": "TDP-determined claims; release exceptions",
+        "url": "https://www.ugltrust.com/documents/UGL-Trust-Notice-Regarding-Payment-Percentage-9-26-2024.pdf"
+      }
+    ],
+    "United States Gypsum (USG) Asbestos Trust": [
+      {
+        "date": "2012-09-28",
+        "percentage": "20",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.usgasbestostrust.com/wp-content/uploads/2014/04/USG-Notice-Revised-P-Proposal-Letter-9-28-12.pdf"
+      },
+      {
+        "date": "2015-12-02",
+        "percentage": "28.2",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.usgasbestostrust.com/wp-content/uploads/2015/12/USG-Trustee-Executed-Payment-Percentage-Change-C0457544x9DB18.pdf"
+      },
+      {
+        "date": "2017-08-08",
+        "percentage": "25",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.usgasbestostrust.com/wp-content/uploads/2017/08/USG.-Payment-Percentage-Notice-C0616511x9DB18.pdf"
+      },
+      {
+        "date": "2019-08-02",
+        "percentage": "19.2",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.usgasbestostrust.com/wp-content/uploads/2019/08/USG.-Notice-Payment-Percentage-Noticer-8.2.19-C0611383x9DB18.pdf"
+      },
+      {
+        "date": "2022-08-01",
+        "percentage": "12.7",
+        "scope": "Rate stated in notice; transition terms apply",
+        "url": "https://www.usgasbestostrust.com/wp-content/uploads/2022/08/USG.-Payment-Percentage-Notice.8.1.22-C1221411x9DB18.pdf"
+      },
+      {
+        "date": "2024-11-07",
+        "percentage": "11",
+        "scope": "reduction subject to release exceptions",
+        "url": "https://www.usgasbestostrust.com/wp-content/uploads/2024/11/USG.-Payment-Percentage-Notice.11.7.24-C1221411x9DB18.pdf"
+      },
+      {
+        "date": "2026-06-30",
+        "percentage": "10",
+        "scope": "Interim during consent process; notice date, release exceptions",
+        "url": "https://www.usgasbestostrust.com/wp-content/uploads/2026/06/USG.-Payment-Percentage-Notice.6.30.26C1221411x9DB18-4915-8025-8745.2.pdf"
+      }
+    ],
+    "United States Mineral Products Company Asbestos PI Settlement Trust": [
+      {
+        "date": "2024-03-05",
+        "percentage": "32",
+        "scope": "Trustee determination",
+        "url": "https://www.usmineraltrust.com/assets/uploadedFiles/52425ec6-8db4-490d-902e-a643e4b50707.pdf"
+      }
+    ],
+    "W.R. Grace Asbestos PI Trust": [
+      {
+        "date": "2025-04-17",
+        "percentage": "30.1",
+        "scope": "Interim rate stated in the notice; transition exceptions",
+        "url": "https://www.wrgraceasbestostrust.com/wp-content/uploads/2025/04/WRG-Payment-Percentage-Notice-4.17.25-C1357213x9DB18-002.pdf"
+      }
+    ],
+    "Yarway Asbestos PI Trust": [
+      {
+        "date": "2024-05-01",
+        "percentage": "27.5",
+        "scope": "Approved increase",
+        "url": "https://www.yarwaytrust.com/assets/uploadedFiles/6cf5296d-f3ef-49eb-9226-eef43d6c3628.pdf"
+      }
+    ]
+  }
+}

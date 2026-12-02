@@ -152,7 +152,7 @@ The parallel historical solicitation website, `https://iandctalc.com/`, explicit
 
 ### [20] REMOVED 2026-10-26 (CLEO #101672 IM1): competitor law-firm host, blocklisted. The product-list sentence it alone supported was struck; [12] and [16] do not carry it (Baby Powder 0 in both). Original entry kept below as history only.
 
-**Source:** Imerys **D.I. 2864, filed January 28, 2021**, TDP definition **63, “J&J Product,” docket p. 132 of 371**, in a historical court-document compilation hosted by Beasley Allen. **Grade: A — reproduced filed document, interested-party hosting.** [20]
+**Source:** Imerys **D.I. 2864, filed January 28, 2021**, TDP definition **63, “J&J Product,” docket p. 132 of 371**, in a historical court-document compilation hosted by Beasley Allen. **Grade: A — reproduced filed document, interested-party hosting.** \[20, removed\]
 
 **Mapped claim:** Defines J&J products to include **Johnson’s Baby Powder** and Shower to Shower, containing or **allegedly** containing Cyprus Talc or Imerys Talc. Together with [12]’s distribution-to-J&J description, this supports narrowly attributed product background. It does not prove contamination, individual exposure or causation. This historical definition is not used for current trust terms, funding or operations. The compilation’s original authors remain the court/filing parties, not Manus or the host law firm.
 
@@ -199,7 +199,6 @@ The GitHub connector is disabled, and repository authentication was blocked in t
 [16]: https://digitalcommons.law.villanova.edu/cgi/viewcontent.cgi?article=1475&context=thirdcircuit_2022 "Third Circuit No. 20-3486 — June 30, 2022 opinion, university archive"
 [17]: https://cases.ra.kroll.com/IMERYSTALC/Home-DownloadPDF?id1=MjgyOTI1Mw==&id2=0 "Imerys D.I. 8508 — omnibus-hearing order, filed September 29, 2026"
 [18]: https://cases.ra.kroll.com/IMERYSTALC/Home-DownloadPDF?id1=MjgwMzQwMw==&id2=-1 "Imerys D.I. 8072 — revised proposed order notice, filed January 20, 2026"
-[20]: REMOVED (blocklisted host; see entry above)
 
 ## ANCHOR docket refresh and link check — October 26, 2026
 

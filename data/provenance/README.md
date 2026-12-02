@@ -19,7 +19,7 @@ A row identifies a trust, repository file, and field. Duplicate amounts may belo
 | --- | --- |
 | VERIFIED | A retrieved permitted source supports the figure. When it omits the applicable date, the source-date cell stays empty. |
 | STALE | The source supports the value, and even the latest possible day of its stated period is more than twelve months old. |
-| MISMATCH | An admissible source reports a different comparable amount. A later reporting period and a same-period conflict are identified separately. Legacy seed conflicts refer to the seed field. |
+| MISMATCH | An admissible source shows a conflicting amount or effective date. The scope identifies differences in period, effective date, precision, or the financial measure being compared. Legacy seed conflicts refer to the seed field. |
 | UNSOURCED | Evidence sufficient to verify this particular field, period, and scope is missing. A derived figure may have component evidence without an explicit single-source total. |
 | ACCESS_FAILED | The relevant retrieval errored or was blocked. It supplies no evidence that a public figure changed. |
 

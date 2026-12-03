@@ -1,0 +1,4 @@
+Source extract (prepared from the fetched document)
+2006-12-31 | Aggregate personal injury payments since inception; PDF page 13 | $575,393,617.51
+2006-12-31 | Net assets available for payment of claims; PDF page 36 | $705,846,896
+Original SHA-256: 6d4bb4f36bf85a1a859c99f7444e4d668df6e9341649398ecc497613383ac36b

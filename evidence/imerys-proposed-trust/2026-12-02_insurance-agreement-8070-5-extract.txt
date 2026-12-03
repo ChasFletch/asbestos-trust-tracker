@@ -1,0 +1,7 @@
+Imerys proposed trust
+Public-source extract. Only the cited financial facts and dates are transcribed.
+
+D. Del. 19-10289, Doc 8070-5, filed January 20, 2026. Section 5.11 (PDF page 29) sets an aggregate J&J and Red River insurance-payment obligation of $280,000,000 under the agreement, with trust, escrow and designated account destinations as applicable.
+
+Source: https://storage.courtlistener.com/recap/gov.uscourts.deb.175856/gov.uscourts.deb.175856.8070.5.pdf
+Original SHA-256: 03d1f9c60d2ee69c024dd502f4abe33cdcf4fdfe4befe794f26f9387353207bd

@@ -62,7 +62,10 @@ describe("J.T. Thorpe September 2026 payment-percentage release", () => {
 
     expect(sitemap).toContain("https://asbestostrusts.org/news/jt-thorpe-payment-percentage-review-september-2026");
     expect(detailPage).toContain('paymentPctImplementationStatus === "announced_pending_implementation"');
-    expect(detailPage).toContain("hasImplementedPaymentRate");
+    const timeline = JSON.parse(readFileSync("client/src/data/trustLedgerIndex.json", "utf8")).history["J.T. Thorpe Settlement Trust (CA)"] ?? [];
+    expect(timeline).not.toContainEqual(expect.objectContaining({
+      percentage: "53.7", scope: expect.stringMatching(/^(?:effective|implemented)/i),
+    }));
     expect(detailPage).toContain("Payment notice dated:");
     expect(trustList).toContain("announced · implementation pending");
     expect(csvRoute).toContain('"paymentPctImplementationStatus"');

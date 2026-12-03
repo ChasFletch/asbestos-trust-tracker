@@ -1,0 +1,8 @@
+Manville Personal Injury Settlement Trust
+Public-source extract. Only the cited financial facts and dates are transcribed.
+
+S.D.N.Y. 82-11656, Doc 4480, filed July 27, 2026. For June 30, page 6 reports net claimants’ equity of $570,516,505. Exhibit III (page 19) lists $5,343,613,806 in total Trust liquidated claims and $16,420,048 in unpaid offers. The liquidated series includes unpaid claims.
+Pages 13–14 give the initial 10% TDP implemented February 21, 1995, the decrease to 5% in June 2001, concurrence for 7.5% in early March 2008, 6.25% in August 2014, 5.1% in November 2016 and 4.3% effective April 28, 2020. Approval of 5.1% followed on February 15, 2021. The trust reported approximately $5.6 million in retroactive payments at the end of that month.
+
+Source: https://mantrust.claimsres.com/wp-content/uploads/2026/08/2nd-Q-2026.pdf
+Original SHA-256: 2fb10922d57e587f7bb8255cb9b6ae12db17fec89803f07a570d02132c6178be

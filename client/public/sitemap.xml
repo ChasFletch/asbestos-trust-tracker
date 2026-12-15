@@ -133,6 +133,13 @@
     <priority>0.7</priority>
   </url>
 
+  <url>
+    <loc>https://asbestostrusts.org/trusts/uniroyal-asbestos-personal-injury-trust</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- Trust detail pages (55 trusts) -->
   <url>
     <loc>https://asbestostrusts.org/trusts/narco-asbestos-trust</loc>

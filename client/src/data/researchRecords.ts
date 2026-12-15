@@ -1,3 +1,4 @@
+import uniroyalRecordMarkdown from "./research-records/uniroyal-confirmed-plan-record.md?raw";
 import imerysRecordMarkdown from "./research-records/imerys-proposed-trust-record.md?raw";
 import imerysSourcesMarkdown from "./research-records/imerys-sources.md?raw";
 import imerysStatusMarkdown from "./research-records/imerys-status-note.md?raw";
@@ -14,7 +15,7 @@ export type ResearchRecordSourceFile = {
 export type ResearchRecord = {
   slug: string;
   title: string;
-  recordKind: "bankruptcy-estate" | "proposed-trust";
+  recordKind: "bankruptcy-estate" | "proposed-trust" | "confirmed-plan";
   statusLabel: string;
   statusAsOf: string;
   publishedAt: string;
@@ -61,6 +62,14 @@ const IMERYS_SOURCE_FILES = [
   },
 ] as const;
 
+const UNIROYAL_SOURCE_FILES = [
+  {
+    label: "Published record with references (Markdown)",
+    href: "/research-records/uniroyal-confirmed-plan-record.md",
+    sha256: "b516c3721436800b18a1bda1b5084027bf76547457106354a7fcaae878bbfb1a",
+  },
+] as const;
+
 export const RESEARCH_RECORDS: readonly ResearchRecord[] = [
   {
     slug: "whittaker-clark-daniels-bankruptcy-estate",
@@ -88,6 +97,19 @@ export const RESEARCH_RECORDS: readonly ResearchRecord[] = [
     markdown: imerysRecordMarkdown,
     sourceFiles: IMERYS_SOURCE_FILES,
   },
+  {
+    slug: "uniroyal-asbestos-personal-injury-trust",
+    title: "Uniroyal Asbestos Personal Injury Trust — confirmed-plan record",
+    recordKind: "confirmed-plan",
+    statusLabel: "Confirmed plan / effective November 30, 2026 — operations not verified",
+    statusAsOf: "2026-12-09",
+    publishedAt: "2026-12-14",
+    sourceCutoffAt: "2026-12-09",
+    seoDescription: "A source-linked Uniroyal confirmed-plan record: effective November 30, 2026; operating status, claims opening and payment percentage unverified. Plan commitments are not verified receipts or current trust assets.",
+    keywords: "Uniroyal Asbestos Personal Injury Trust, Uniroyal Holding, Great Hill Corporation, confirmed plan, November 30 2026 effective date",
+    markdown: uniroyalRecordMarkdown,
+    sourceFiles: UNIROYAL_SOURCE_FILES,
+  },
 ] as const;
 
 export const RESEARCH_RECORDS_BY_SLUG: Readonly<Record<string, ResearchRecord>> = Object.fromEntries(
@@ -108,5 +130,8 @@ export const RESEARCH_RECORD_SOURCE_TEXT = {
     record: imerysRecordMarkdown,
     sources: imerysSourcesMarkdown,
     status: imerysStatusMarkdown,
+  },
+  "uniroyal-asbestos-personal-injury-trust": {
+    record: uniroyalRecordMarkdown,
   },
 } as const;

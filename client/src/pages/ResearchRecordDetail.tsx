@@ -28,7 +28,7 @@ function removeFrontMatter(markdown: string) {
 
 export default function ResearchRecordDetail({ record }: { record: ResearchRecord }) {
   useDocumentTitle(record.title);
-  const recordTypeLabel = record.recordKind === "bankruptcy-estate" ? "Bankruptcy estate record" : "Proposed trust record";
+  const recordTypeLabel = record.recordKind === "bankruptcy-estate" ? "Bankruptcy estate record" : record.recordKind === "confirmed-plan" ? "Confirmed-plan record" : "Proposed trust record";
 
   return (
     <article className="container max-w-4xl py-8" data-research-record={record.slug}>
@@ -69,7 +69,9 @@ export default function ResearchRecordDetail({ record }: { record: ResearchRecor
         <div className="flex items-start gap-2.5">
           <FileCheck2 size={17} className="mt-0.5 shrink-0 text-primary" aria-hidden="true" />
           <p>
-            The exact reviewed source record is rendered below. Its companion claim-to-source register and status note are published unchanged in the source package so readers can inspect the cited document map and review-era status boundaries.
+            {record.recordKind === "confirmed-plan"
+              ? "The approved record is rendered below. Its Markdown copy, including references, is available in the source package."
+              : "The exact reviewed source record is rendered below. Its companion claim-to-source register and status note are published unchanged in the source package so readers can inspect the cited document map and review-era status boundaries."}
           </p>
         </div>
       </div>

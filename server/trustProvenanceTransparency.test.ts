@@ -219,9 +219,10 @@ describe("trust provenance transparency", () => {
     for (const block of operatingBlocks) {
       expect(block).toContain("<lastmod>2026-10-17</lastmod>");
     }
-    expect(nonOperatingBlocks).toHaveLength(2);
+    expect(nonOperatingBlocks).toHaveLength(3);
     expect(nonOperatingBlocks.join("\n")).toContain("whittaker-clark-daniels-bankruptcy-estate");
     expect(nonOperatingBlocks.join("\n")).toContain("imerys-talc-america-proposed-trust");
+    expect(nonOperatingBlocks.join("\n")).toContain("uniroyal-asbestos-personal-injury-trust");
     expect(nonOperatingBlocks.join("\n")).toContain("<lastmod>2026-10-26</lastmod>");
   });
 });

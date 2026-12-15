@@ -52,7 +52,7 @@ const IMERYS_SOURCE_FILES = [
   {
     label: "Claim-to-source register (Markdown)",
     href: "/research-records/imerys-sources.md",
-    sha256: "fb90df3a8a269e72f8c7114c73f5eee406f2139626223e711ee916c6aa189c07",
+    sha256: "73987dec09316712c90870f2925f21093648a841550c7d4ffd42b293bb5667ab",
   },
   {
     label: "Status note (Markdown)",

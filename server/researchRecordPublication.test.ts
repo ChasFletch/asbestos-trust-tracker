@@ -10,7 +10,7 @@ const expectedHashes = {
   "whittaker-sources.md": "7f36e163fff4c857e0d5e32065c21a8f3e3ab4440d217862ba98947f41266788",
   "whittaker-status-note.md": "853a52aef8e2fe588a71e8b1f3c713b68510d5e0266aa22fe7b8af5725a03746",
   "imerys-proposed-trust-record.md": "e1f5bfac46de0c0691cdb33f6800aa23cefc7c30b2fdc1fbe5adfc80a129f4d6",
-  "imerys-sources.md": "fb90df3a8a269e72f8c7114c73f5eee406f2139626223e711ee916c6aa189c07",
+  "imerys-sources.md": "73987dec09316712c90870f2925f21093648a841550c7d4ffd42b293bb5667ab",
   "imerys-status-note.md": "032c1fe8206cddf8282188728a58782c43b2d8cc285a75709aa451f671117d50",
 } as const;
 

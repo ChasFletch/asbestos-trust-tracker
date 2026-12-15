@@ -736,6 +736,11 @@ export default function Trusts() {
         <span className="shrink-0">Data as of {jsonData.asOf}</span>
       )}
     </div>
+
+      <section className="mt-10 max-w-3xl" aria-labelledby="support-beyond-trust-data-heading">
+        <h2 id="support-beyond-trust-data-heading" className="font-display text-xl font-bold text-foreground">Support beyond trust data</h2>
+        <p className="mt-1.5 text-sm leading-6 text-muted-foreground">This database documents asbestos bankruptcy trusts; it does not provide patient support. For caregiver, financial, insurance, hospice, and counseling resources, see the{" "}<a href="https://aosw.org/patients-caregivers/resources/" className="text-primary hover:underline">Association of Oncology Social Work — Resources for Patients & Families</a>. AOSW maintains that external library; AsbestosTrusts.org does not control or endorse the organizations it lists.</p>
+      </section>
   </div>
   {sourceModal && (
     <SourceDocModal

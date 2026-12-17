@@ -1,0 +1,3 @@
+Source extract (prepared from the fetched document)
+Source reports 62.0%. Trustee resolution.
+Original SHA-256: 654177b504eecae1c4e30d1b6b5f92f741fc163fd5e74ff059d5e3fb7df5882f

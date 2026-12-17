@@ -1,0 +1,4 @@
+Public-source retrieval did not return the requested document.
+HTTP status: 404
+Outcome: HTTPError
+Response body and request identifiers omitted.

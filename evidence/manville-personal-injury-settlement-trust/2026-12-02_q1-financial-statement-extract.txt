@@ -1,0 +1,7 @@
+Manville Personal Injury Settlement Trust
+Public-source extract. Only the cited financial facts and dates are transcribed.
+
+S.D.N.Y. 82-11656, Doc 4479. The March 31, 2026 statement reports net claimants’ equity of $539,264,338. Exhibit III reports $5,329,722,253 in total Trust liquidated claims. This series includes unpaid offers.
+
+Source: https://mantrust.claimsres.com/wp-content/uploads/2026/05/1st-Quarter-2026.pdf
+Original SHA-256: c647217983d2ee1409ab854de636d34987848204a245a23912e2f1af1b2c4db2

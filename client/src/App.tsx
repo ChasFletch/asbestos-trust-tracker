@@ -1,5 +1,6 @@
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
+import Data from "@/pages/Data";
 import NotFound from "@/pages/NotFound";
 import { Route, Switch, useLocation } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
@@ -32,6 +33,7 @@ function Router() {
       <Route path="/news/:slug" component={NewsDetail} />
       <Route path="/news" component={News} />
       <Route path="/methodology" component={Methodology} />
+      <Route path="/data" component={Data} />
       <Route path="/provenance" component={FigureProvenance} />
       <Route path="/source-recovery" component={SourceRecovery} />
       <Route path="/admin/source-monitor" component={AdminSourceRecoveryMonitor} />

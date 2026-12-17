@@ -8,6 +8,8 @@ import { BarChart, Bar, XAxis, YAxis, Tooltip as RechartsTooltip, Cell, Responsi
 import { SourceDocModal } from "@/components/SourceDocModal";
 import { RESEARCH_RECORDS } from "@/data/researchRecords";
 
+import { CoverageSentence } from "./Data";
+
 type SortKey = "name" | "paymentPercentage" | "netAssets" | "status" | "confidence" | "established";
 type SortDir = "asc" | "desc";
 
@@ -274,8 +276,9 @@ export default function Trusts() {
           <h1 className="font-display font-bold uppercase tracking-wider text-2xl mb-2">
             Asbestos Trust Fund Database
           </h1>
+          <CoverageSentence />
           <p className="text-sm text-muted-foreground max-w-2xl">
-            All {merged.length} documented U.S. asbestos bankruptcy trusts. Payment percentages, net assets, and source confidence ratings.{" "}
+            Payment percentages, net assets, and source confidence ratings.{" "}
             Source classifications: <span className="badge-source-a px-1 rounded text-xs font-mono">(a)</span> filed court document ·{" "}
             <span className="badge-source-b px-1 rounded text-xs font-mono">(b)</span> secondary citing primary ·{" "}
             <span className="badge-source-c px-1 rounded text-xs font-mono">(c)</span> estimate.

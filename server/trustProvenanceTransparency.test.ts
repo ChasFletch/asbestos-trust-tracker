@@ -68,7 +68,6 @@ describe("trust provenance transparency", () => {
       "DII Industries (Halliburton/Harbison-Walker)",
       "Thorpe Insulation Company Asbestos Settlement Trust",
       "Plant Asbestos Settlement Trust",
-      "Bondex (Specialty Products Holding Corp.) Trust",
       "Flintkote Asbestos Trust",
       "H.K. Porter Asbestos Trust",
     ]);
@@ -82,24 +81,25 @@ describe("trust provenance transparency", () => {
     expect(trustsSource).toContain("paymentPercentageDate(trust)");
   });
 
-  it("preserves only three explicit unresolved source-status holds", () => {
+  it("leaves no recorded rate without a linked source after the December 2026 source audit", () => {
     const withoutSourceUrl = figures.trusts.filter((item) =>
       item.paymentPercentage !== null &&
       item.paymentPercentage !== undefined &&
       !item.paymentPercentageSourceUrl
     );
 
-    expect(withoutSourceUrl.map((item) => [item.name, item.paymentPctSourceStatus])).toEqual([
-      ["NGC Bodily Injury Trust (National Gypsum)", "not_established"],
-      ["Christy Refractories Asbestos PI Trust", "conflict_unresolved"],
-      ["Shook & Fletcher Asbestos Settlement Trust", "not_established"],
-    ]);
-    expect(trust("Christy Refractories Asbestos PI Trust").paymentPercentageSource).toContain("conflict unresolved");
+    expect(withoutSourceUrl.map((item) => [item.name, item.paymentPctSourceStatus])).toEqual([]);
+    const christy = trust("Christy Refractories Asbestos PI Trust");
+    expect(christy.paymentPercentage).toBe(35);
+    expect(christy.paymentPctEffective).toBe("2026-11-02");
+    expect(christy.paymentPercentageSource).toContain("set the Payment Percentage at 35%");
+    expect(trust("NGC Bodily Injury Trust (National Gypsum)").paymentPercentageSourceUrl).toContain("ngcbitrust.org");
+    expect(trust("Shook & Fletcher Asbestos Settlement Trust").paymentPercentageSourceUrl).toContain("claimsres.com");
   });
 
   it("maps recovered official sources without erasing historical-only and qualified-rate limits", () => {
     const sourceMapped = figures.trusts.filter((item) => item.paymentPercentage != null && item.paymentPercentageSourceUrl);
-    expect(sourceMapped).toHaveLength(45);
+    expect(sourceMapped).toHaveLength(49);
 
     const maremont = trust("Maremont Asbestos PI Trust");
     expect(maremont.paymentPercentage).toBe(34);
@@ -114,16 +114,25 @@ describe("trust provenance transparency", () => {
     expect(usg.paymentPctImplementationStatus).toBe("proposed_pending_tac_fcr_consent");
     expect(usg.paymentPercentageSourceUrl).toContain("USG.-Payment-Percentage-Notice.6.30.26");
 
+    // Bondex, Hercules and UGL left this list on 2026-12-25, when a dated official
+    // statement of each current rate was verified.
     for (const name of [
-      "Bondex (Specialty Products Holding Corp.) Trust",
       "G-I Holdings (GAF) Asbestos PI Settlement Trust",
-      "Hercules Chemical Co. Asbestos Settlement Trust",
-      "United Gilsonite (UGL) Asbestos PI Trust",
       "United States Mineral Products Company Asbestos PI Settlement Trust",
     ]) {
       const item = trust(name);
       expect(item.paymentPctHistoricalNote).toContain("historical");
       expect(item.paymentPctSourceStatus).toBe("historical_only");
+    }
+    for (const name of [
+      "Bondex (Specialty Products Holding Corp.) Trust",
+      "Hercules Chemical Co. Asbestos Settlement Trust",
+      "United Gilsonite (UGL) Asbestos PI Trust",
+    ]) {
+      const item = trust(name);
+      expect(item.paymentPctSourceStatus).toBe("established");
+      expect(item.paymentPctEffective).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(item.paymentPctHistoricalNote).toBeUndefined();
     }
     expect(trust("H.K. Porter Asbestos Trust").paymentPctSourceStatus).toBe("established");
     expect(trustDetailSource).toContain("payment cycle {trust.paymentPctPaymentCycle}");
@@ -200,7 +209,7 @@ describe("trust provenance transparency", () => {
     expect(trustDetailSource).toContain("Also known as:");
     expect(trustsSource).toContain("trust.commonName ?");
     expect(prefetchSource).toContain('"alternateName": commonName');
-    expect(prefetchSource).toContain('"dateModified": "2026-10-17"');
+    expect(prefetchSource).toContain('"dateModified": "2026-12-25"');
     expect(routerSource).toContain("commonName:");
     expect(csvSource).toContain('"commonName"');
     expect(csvSource).toContain('"paymentPctSourceStatus"');
@@ -217,7 +226,7 @@ describe("trust provenance transparency", () => {
 
     expect(operatingBlocks).toHaveLength(55);
     for (const block of operatingBlocks) {
-      expect(block).toContain("<lastmod>2026-10-17</lastmod>");
+      expect(block).toContain("<lastmod>2026-12-25</lastmod>");
     }
     expect(nonOperatingBlocks).toHaveLength(3);
     expect(nonOperatingBlocks.join("\n")).toContain("whittaker-clark-daniels-bankruptcy-estate");

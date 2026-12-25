@@ -12,7 +12,7 @@ export default function About() {
 
       <div className="space-y-8 text-sm leading-relaxed text-muted-foreground">
         <p>
-          For more than a decade, the "$30 billion in asbestos trust funds" figure has been repeated across law firm websites, Wikipedia, news articles, and legal scholarship — almost always without a primary source citation, and almost always wrong. The figure traces to a 2011 GAO report on total trust capitalization since 1988, not a current balance. It has been cited, recited, and eventually detached from its origin entirely.
+          For more than a decade, the "$30 billion in asbestos trust funds" figure has been repeated across law firm websites, Wikipedia, news articles, and legal scholarship — almost always without a primary source citation, and almost always wrong. The closest documented origin is a 2012–2013 consulting snapshot that added roughly $18 billion in confirmed trust assets to $11–12 billion in funding proposed for trusts that did not yet exist — never a current balance (see the methodology page for the full source trail). It has been cited, recited, and eventually detached from its origin entirely.
         </p>
         <p>
           AsbestosTrusts.org was built to replace that folklore with a primary-sourced, regularly updated, methodologically transparent public record. Every figure in our database is classified by source confidence — filed court document, secondary source citing primary, or estimate — and the methodology for our aggregate calculation is published in full.

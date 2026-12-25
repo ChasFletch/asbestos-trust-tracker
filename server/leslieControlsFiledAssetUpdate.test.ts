@@ -13,7 +13,7 @@ describe("Leslie Controls FY2025 filed asset update", () => {
 
   it("records the filed FY2025 net-claimants-equity figure without inventing a payment effective day", () => {
     expect(leslie).toMatchObject({
-      netAssets: 63969328,
+      netAssets: 61972844,
       assetsAsOf: "2025-12-31",
       assetsBasisUrl: sourcePdf,
       confidence: "filed",
@@ -34,16 +34,17 @@ describe("Leslie Controls FY2025 filed asset update", () => {
       .filter((trust) => trust.netAssets != null && trust.status !== "closed")
       .reduce((total, trust) => total + (trust.netAssets ?? 0), 0);
 
-    // The asset floor is unchanged, while the canonical tracker snapshot moved
-    // forward when later payment-rate updates are recorded (Armstrong 2026-10-05; reconciliation release 2026-10-08).
-    expect(trustFigures.asOf).toBe("2026-10-08");
-    expect(assetSum).toBe(16097458607);
-    expect(trustFigures.aggregate.remainingAssetsPoint).toBe(16097458607);
-    expect(trustFigures.aggregate.remainingAssetsLow).toBe(16097458607);
-    expect(trustFigures.aggregate.remainingAssetsHigh).toBe(21821068941);
-    expect(trustFigures.aggregate.trustsWithFigures).toBe(44);
-    expect(trustFigures.aggregate.remainingAssetsPointMethodology).toContain("20 from filed");
-    expect(trustFigures.aggregate.remainingAssetsPointMethodology).toContain("$8,282,454,424");
+    // December 25, 2026 source audit: Leslie corrected to the FY2025 column
+    // ($61,972,844, not the $63,969,328 comparative), UGL updated, and THAN and
+    // Duro Dyne added from filed FY2024 reports.
+    expect(trustFigures.asOf).toBe("2026-12-25");
+    expect(assetSum).toBe(16373087546);
+    expect(trustFigures.aggregate.remainingAssetsPoint).toBe(16373087546);
+    expect(trustFigures.aggregate.remainingAssetsLow).toBe(16373087546);
+    expect(trustFigures.aggregate.remainingAssetsHigh).toBe(22096697880);
+    expect(trustFigures.aggregate.trustsWithFigures).toBe(46);
+    expect(trustFigures.aggregate.remainingAssetsPointMethodology).toContain("23 from filed");
+    expect(trustFigures.aggregate.remainingAssetsPointMethodology).toContain("$8,574,128,184");
   });
 
   it("exposes a direct annual-report link and public provenance trail", () => {
@@ -57,14 +58,22 @@ describe("Leslie Controls FY2025 filed asset update", () => {
       evidenceClass: "a",
     }));
 
+    const correction = figureProvenance.find((entry) => entry.id === "2026-12-25-source-audit-asset-floor");
+    expect(correction).toMatchObject({
+      priorValue: "$16,097,458,607 across 44 records",
+      currentValue: "$16,373,087,546 across 46 records",
+    });
+    expect(correction?.explanation).toContain("corrected from $63,969,328 to $61,972,844");
+    expect(leslie?.note).toContain("12/31/2024 comparative");
+
     const methodology = readFileSync(resolve(root, "client/src/pages/Methodology.tsx"), "utf8");
     const llms = readFileSync(resolve(root, "client/public/llms.txt"), "utf8");
     const corrections = readFileSync(resolve(root, "client/src/pages/Corrections.tsx"), "utf8");
     const trustDetail = readFileSync(resolve(root, "client/src/pages/TrustDetail.tsx"), "utf8");
-    expect(methodology).toContain("$16,097,458,607");
-    expect(methodology).toContain("44 of the tracker&apos;s 54 active records");
-    expect(llms).toContain("2026-09-24");
-    expect(llms).toContain("$16,097,458,607");
+    expect(methodology).toContain("$16,373,087,546");
+    expect(methodology).toContain("46 of the tracker&apos;s 53 active records");
+    expect(llms).toContain("2026-12-25");
+    expect(llms).toContain("$16,373,087,546");
     expect(corrections).toContain("Leslie Controls, Inc. Asbestos Personal Injury Trust");
     expect(trustDetail).toContain("About Leslie Controls' July 2025 payment-cycle qualification");
     expect(trustDetail).toContain("The July 14, 2025 notice confirms the 6.25% rate");

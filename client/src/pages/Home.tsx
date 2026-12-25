@@ -157,7 +157,7 @@ export default function Home() {
       target: tf.length > 0 ? trustsWithFigures.length : 43,
       icon: BookOpen,
       tooltip:
-        "This site tracks 55 identified trust records: 54 are active, including one in active deferral, and one is closed. Forty-three active records have publicly documented asset figures. GAO-11-819’s approximately 60 figure refers to trusts established historically, not the current active count.",
+        "This site tracks 55 identified trust records: 53 are active, including one in active deferral, and two are closed. Forty-six active records have publicly documented asset figures. GAO-11-819’s approximately 60 figure refers to trusts established historically, not the current active count.",
     },
   ] as const;
 

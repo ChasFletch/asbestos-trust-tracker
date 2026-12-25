@@ -50,8 +50,20 @@ function trimSummaryAtSentenceBoundary(text: string, preferredLength = PREFERRED
   return text.slice(0, boundary.index + boundary[0].length).trim();
 }
 
+const NEWS_DRAFT_CATEGORY_ALIASES: Record<string, string> = {
+  payment_percentage_change: "payment_change",
+  percentage_cut: "payment_change",
+  percentage_increase: "payment_change",
+  litigation: "court_filing",
+  plan_confirmation: "court_filing",
+  future_trust: "trust_news",
+  governance: "system_update",
+};
+
+const unquoteDraftValue = (value: string) => value.trim().replace(/^["']|["']$/g, "");
+
 export function parseNewsDraft(fileName: string, text: string): NewsDraft {
-  const lines = text.split("\n");
+  const lines = text.replace(/\r\n/g, "\n").split("\n");
   let title = fileName
     .replace(/^\d{4}-\d{2}-\d{2}-/, "")
     .replace(/\.md$/, "")
@@ -59,27 +71,56 @@ export function parseNewsDraft(fileName: string, text: string): NewsDraft {
   let date = fileName.substring(0, 10);
   let category = "system_update";
   let url: string | undefined;
-  let bodyStart = 0;
+  let hasTitle = false;
+  let cursor = 0;
 
-  for (let i = 0; i < Math.min(lines.length, 15); i++) {
-    const line = lines[i].trim();
-    if (!line) {
-      if (bodyStart > 0) {
-        bodyStart = i + 1;
-        break;
+  const applyMeta = (key: string, rawValue: string): boolean => {
+    const value = unquoteDraftValue(rawValue);
+    if (!value) return true;
+    if (key === "title") { title = value; hasTitle = true; }
+    else if (key === "date") date = value;
+    else if (key === "category") category = value;
+    else if (key === "type") category = NEWS_DRAFT_CATEGORY_ALIASES[value] ?? value;
+    else if (key === "url") url = value;
+    else return false;
+    return true;
+  };
+
+  // Some drafts open with a YAML front-matter block (--- … ---) rather than the
+  // "# Title / date: / category: / url:" header. Read it as metadata so the card
+  // never falls back to the filename slug or shows metadata as its summary.
+  if (lines[0]?.trim() === "---") {
+    const end = lines.findIndex((line, index) => index > 0 && line.trim() === "---");
+    if (end > 0) {
+      for (const raw of lines.slice(1, end)) {
+        const match = /^([A-Za-z_]+):\s*(.*)$/.exec(raw.trim());
+        if (match) applyMeta(match[1], match[2]);
       }
+      cursor = end + 1;
+    }
+  }
+
+  // Header block: an optional "# Title" plus date/category/url lines, with or
+  // without blank lines between them. The body starts at the first other line.
+  let sawHeading = false;
+  for (; cursor < lines.length; cursor++) {
+    const line = lines[cursor].trim();
+    if (!line) continue;
+    if (!sawHeading && line.startsWith("# ")) {
+      sawHeading = true;
+      if (!hasTitle) title = line.slice(2).trim();
       continue;
     }
-    if (line.startsWith("# ")) title = line.slice(2).trim();
-    else if (line.startsWith("date:")) date = line.slice(5).trim().replace(/^["']|["']$/g, "");
-    else if (line.startsWith("category:")) category = line.slice(9).trim().replace(/^["']|["']$/g, "");
-    else if (line.startsWith("url:")) url = line.slice(4).trim().replace(/^["']|["']$/g, "");
-    bodyStart = i + 1;
+    const match = /^(date|category|url):\s*(.*)$/.exec(line);
+    if (match) { applyMeta(match[1], match[2]); continue; }
+    break;
   }
+  const bodyStart = cursor;
 
   const firstParagraph = (lines.slice(bodyStart).join("\n").trim().split(/\n\n/)[0] ?? "")
     .replace(/^#+\s*/gm, "")
     .replace(/\*\*/g, "")
+    .replace(/(^|[^*\w])\*([^*\n]+)\*(?!\w)/g, "$1$2")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .trim();
   const summary = trimSummaryAtSentenceBoundary(firstParagraph);

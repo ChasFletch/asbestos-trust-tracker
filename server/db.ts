@@ -122,6 +122,14 @@ export const NARCO_CORRECTED_TITLE = "Honeywell Pays $1.327 Billion to NARCO Tru
 export const NARCO_CORRECTED_SUMMARY = "On January 30, 2023, Honeywell paid $1,327,153,783 to the NARCO Asbestos Trust in connection with the closing of the amended buyout agreement. The Trust's FY2022 financial statements separately reported $280,710,185 in net claimants' equity as of December 31, 2022; that historical balance is not a current balance.";
 export const NARCO_CORRECTED_SOURCE = "NARCO Asbestos Trust, Notice of Closing on NARCO Asbestos Trust Amended Buyout Agreement (January 30, 2023)";
 
+export const WRG_FY2025_NEWS_TITLE = "W.R. Grace Trust Files FY2025 Annual Report — April 29, 2026";
+export const WRG_OBSOLETE_SUMMARY = "The WRG Asbestos PI Trust filed its FY2025 annual report on April 29, 2026 (Bankr. D. Del. 01-01139, Doc 33347). The trust maintains a 100% payment percentage.";
+export const WRG_CORRECTED_SUMMARY = "The WRG Asbestos PI Trust filed its FY2025 annual report on April 29, 2026 (Bankr. D. Del. 01-01139, Doc 33347).";
+
+export function shouldCorrectWrgAnnualReportSummary(item: { title: string; summary: string | null }) {
+  return item.title === WRG_FY2025_NEWS_TITLE && item.summary === WRG_OBSOLETE_SUMMARY;
+}
+
 export function shouldCorrectBAndWHomepageSummary(item: { id: number; summary: string | null }) {
   return item.id === BW_HOMEPAGE_NEWS_ID && item.summary === BW_OBSOLETE_RECENCY_SUMMARY;
 }
@@ -179,12 +187,25 @@ async function correctApgAndNarcoArchiveRecords(db: NonNullable<Awaited<ReturnTy
     ));
 }
 
+async function correctWrgAnnualReportSummary(db: NonNullable<Awaited<ReturnType<typeof getDb>>>) {
+  // Remove-only correction: the legacy seed row said the trust "maintains a 100%
+  // payment percentage", which the tracker's own W.R. Grace record (30.1%)
+  // contradicts. Exact title-and-text match, so later edits are never overwritten.
+  await db.update(newsItems)
+    .set({ summary: WRG_CORRECTED_SUMMARY })
+    .where(and(
+      eq(newsItems.title, WRG_FY2025_NEWS_TITLE),
+      eq(newsItems.summary, WRG_OBSOLETE_SUMMARY),
+    ));
+}
+
 export async function getVisibleNews(limit = 20, category?: string) {
   const db = await getDb();
   // A missing database is not an authoritative empty News feed.
   if (!db) throw new Error("News database unavailable");
   await correctBAndWHomepageSummary(db);
   await correctApgAndNarcoArchiveRecords(db);
+  await correctWrgAnnualReportSummary(db);
   const conditions = [eq(newsItems.isVisible, true)];
   if (category) conditions.push(eq(newsItems.category, category as any));
   return db.select().from(newsItems)

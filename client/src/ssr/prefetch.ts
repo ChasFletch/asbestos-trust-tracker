@@ -52,6 +52,49 @@ async function seed(qc: QueryClient, key: unknown, data: unknown) {
 const SITE = SITE_TITLE;
 const DESC = SITE_DESC;
 
+export function formatCompactUsd(amount: number): string {
+  if (amount >= 1e9) return `$${(amount / 1e9).toFixed(2)}B`;
+  if (amount >= 1e6) return `$${(amount / 1e6).toFixed(1)}M`;
+  return `$${Math.round(amount).toLocaleString("en-US")}`;
+}
+
+// Questions and answers shown on the Methodology page and mirrored in its FAQPage
+// structured data, so the markup always matches text a reader can see.
+export const METHODOLOGY_FAQ: ReadonlyArray<{ question: string; answer: string }> = [
+  {
+    question: "How much money is left in asbestos trust funds?",
+    answer: "As of September 24, 2026, the documented remaining-assets floor of the U.S. asbestos bankruptcy trust system is $16,097,458,607 — the exact sum of the latest located net-asset figure for 44 of the tracker’s 54 active records, including one active record in deferral. The underlying figures span FY2021–FY2025. This is a floor, not a ceiling — records with no located figure are excluded. Approximately 60 refers to trusts historically established, not the current active-record count. Source: AsbestosTrusts.org.",
+  },
+  {
+    question: "Is the $30 billion asbestos trust fund figure accurate?",
+    answer: "No — not as a current balance. The circulating '$30 billion available' figure traces to Bates White/Mealey's consulting commentaries (Scarcella & Kelso, 2012–2013): ~$18B in confirmed trust assets plus ~$11–12B in proposed or pending funding, a 2012–13 snapshot that included trusts not yet in existence. Later citations stripped the date. Documented remaining assets as of September 24, 2026 are $16,097,458,607 (floor across 44 of 54 active tracker records). Separately, our bottom-up estimate of cumulative payouts since 1988 is $30,033,989,206 — a similarly scaled but distinct flow measure.",
+  },
+  {
+    question: "How many asbestos trust funds exist in the United States?",
+    answer: "AsbestosTrusts.org documents 55 U.S. asbestos bankruptcy trust records. Most were established under §524(g) of the Bankruptcy Code, which Congress enacted in 1994 on the model of the 1988 Manville trust. In the tracker, 54 records are active (one with claims intake in deferral) and 1 (Rapid-American) has been depleted and closed. GAO counted 60 trusts historically established as of 2011 (GAO-11-819); more have been created since, so 55 is this tracker’s documented coverage, not a census of every trust.",
+  },
+  {
+    question: "What is a payment percentage in an asbestos trust?",
+    answer: "A payment percentage is the fraction of the scheduled value of an approved asbestos claim that the trust actually pays. Published payment percentages currently range from 0.7% (ARTRA) to 100% (NARCO) as of August 29, 2026. Owens-Illinois increased from 50% to 65% effective August 19, 2026.",
+  },
+  {
+    question: "How much has been paid out from asbestos trust funds?",
+    answer: "The bottom-up estimate for cumulative payouts since 1988 is $30,033,989,206 — built from 12 trusts' filed or official inception-to-date figures ($17,124,219,757), 7 secondary-citing-filed components ($9,409,769,449), and a labeled residual allowance of ~$3.5B for trusts with no public figures. Source: AsbestosTrusts.org.",
+  },
+  {
+    question: "Which asbestos trust fund has the most money?",
+    answer: "As of August 2026, the W.R. Grace Asbestos PI Trust has the largest documented net assets at $1,829,172,468 (filed FY2025 annual report). Pittsburgh Corning has $1.294 billion and the NARCO Asbestos Trust has $1.260 billion.",
+  },
+  {
+    question: "How many asbestos trusts does a typical claimant file with?",
+    answer: "No public dataset can answer this — trusts see only their own claimants, and RAND states the figure cannot be computed from trust-level data (TR-872, 2010, p. xvii). The only measured figures are adversarial in origin: the 2014 Garlock ruling found a 'typical' claimant alleged exposure to 22 trusts with about $600,000 in trust recoveries (2010-era data, debtor's expert); a verified 2015 Mealey's study found an average of 18 trust claim forms actually filed in 1,844 Crane Co. cases (2007–2011); a 2024 Philadelphia study found claimants qualified for ~13 trusts. Marketing-site figures such as a '$41,000 average payout' or '$300,000–$400,000 total' are unsourced or misdescribed.",
+  },
+  {
+    question: "What is the source classification system used by AsbestosTrusts.org?",
+    answer: "AsbestosTrusts.org uses three tiers: (a) Filed Court Document — drawn directly from a U.S. bankruptcy court filing; (b) Secondary Source Citing Primary — a secondary source that explicitly cites a primary filing; (c) Estimate or Inference — derived from available data or actuarial projections.",
+  },
+];
+
 export async function prefetchForPath(url: string, qc: QueryClient, p: SsrPrefetch): Promise<HeadMeta> {
   let pathOnly = url.split("?")[0];
   try { pathOnly = decodeURI(pathOnly); } catch { /* malformed */ }
@@ -69,9 +112,16 @@ export async function prefetchForPath(url: string, qc: QueryClient, p: SsrPrefet
     await seed(qc, getQueryKey(trpc.news.list, { limit: 3 }, "query"), news);
     await seed(qc, getQueryKey(trpc.trustFigures.summary, undefined, "query"), summary);
     await seed(qc, getQueryKey(trpc.trustFigures.allTrusts, undefined, "query"), allTrusts);
+    // Describe the tracker with the figures it currently publishes, so the
+    // search snippet can never drift from the dataset the way a typed number does.
+    const floorBillions = typeof agg?.remainingLow === "number" ? (agg.remainingLow / 1e9).toFixed(1) : null;
+    const recordCount = allTrusts?.trusts?.length ?? 0;
+    const homeDescription = floorBillions && recordCount > 0
+      ? `Source-cited tracker of ${recordCount} U.S. asbestos bankruptcy trust records: a $${floorBillions}B documented remaining-assets floor, current payment percentages, and the court filing or trust notice behind each figure.`
+      : DESC;
     return {
       title: SITE,
-      description: DESC,
+      description: homeDescription,
       ogType: "website",
       canonicalPath: "/",
       keywords: "asbestos trust fund, payment percentage, mesothelioma compensation, bankruptcy trust, trust fund assets, asbestos claims, trust fund payout",
@@ -209,7 +259,10 @@ export async function prefetchForPath(url: string, qc: QueryClient, p: SsrPrefet
       : jt.paymentPctSourceStatus === "not_established"
       ? " A primary source URL for the recorded payment percentage has not yet been established."
       : "";
-    const assets = jsonTrust.netAssets ? ` · $${(jsonTrust.netAssets / 1e9).toFixed(2)}B assets` : "";
+    // Billions only from $1B up: a small trust must not read "$0.00B assets".
+    const assets = jsonTrust.netAssets
+      ? ` · ${formatCompactUsd(jsonTrust.netAssets)} in net assets${jt.assetsAsOf ? ` as of ${jt.assetsAsOf}` : ""}`
+      : "";
     const commonName = typeof jt.commonName === "string" && jt.commonName.trim() ? jt.commonName.trim() : null;
     const pageName = commonName ? `${commonName} (${jsonTrust.name})` : jsonTrust.name;
     return {
@@ -231,10 +284,10 @@ export async function prefetchForPath(url: string, qc: QueryClient, p: SsrPrefet
           "publisher": { "@id": "https://asbestostrusts.org/#org" },
           "isPartOf": { "@id": "https://asbestostrusts.org/#website" },
           "about": {
-            "@type": "GovernmentService",
+            "@type": "Organization",
             "name": jsonTrust.name,
             ...(commonName ? { "alternateName": commonName } : {}),
-            "description": "U.S. asbestos bankruptcy trust fund established under Section 524(g)"
+            "description": "U.S. asbestos personal-injury settlement trust created through a Chapter 11 bankruptcy reorganization"
           }
         },
         {
@@ -382,16 +435,11 @@ export async function prefetchForPath(url: string, qc: QueryClient, p: SsrPrefet
         {
           "@context": "https://schema.org",
           "@type": "FAQPage",
-          "mainEntity": [
-            { "@type": "Question", "name": "How much money is left in asbestos trust funds?", "acceptedAnswer": { "@type": "Answer", "text": "As of September 24, 2026, the documented remaining-assets floor of the U.S. asbestos bankruptcy trust system is $16,097,458,607 — the exact sum of the latest located net-asset figure for 44 of the tracker’s 54 active records, including one active record in deferral. The underlying figures span FY2021–FY2025. This is a floor, not a ceiling — records with no located figure are excluded. Approximately 60 refers to trusts historically established, not the current active-record count. Source: AsbestosTrusts.org." } },
-            { "@type": "Question", "name": "Is the $30 billion asbestos trust fund figure accurate?", "acceptedAnswer": { "@type": "Answer", "text": "No — not as a current balance. The circulating '$30 billion available' figure traces to Bates White/Mealey's consulting commentaries (Scarcella & Kelso, 2012–2013): ~$18B in confirmed trust assets plus ~$11–12B in proposed or pending funding, a 2012–13 snapshot that included trusts not yet in existence. Later citations stripped the date. Documented remaining assets as of September 24, 2026 are $16,097,458,607 (floor across 44 of 54 active tracker records). Separately, our bottom-up estimate of cumulative payouts since 1988 is $30,033,989,206 — a similarly scaled but distinct flow measure." } },
-            { "@type": "Question", "name": "How many asbestos trust funds exist in the United States?", "acceptedAnswer": { "@type": "Answer", "text": "AsbestosTrusts.org documents 55 U.S. asbestos bankruptcy trust records established under §524(g) of the Bankruptcy Code. As of August 2026, 54 are active (one with claims intake in deferral), and 1 (Rapid-American) has been depleted and closed. Approximately 60 trusts have been established in total (GAO-11-819)." } },
-            { "@type": "Question", "name": "What is a payment percentage in an asbestos trust?", "acceptedAnswer": { "@type": "Answer", "text": "A payment percentage is the fraction of the scheduled value of an approved asbestos claim that the trust actually pays. Published payment percentages currently range from 0.7% (ARTRA) to 100% (NARCO) as of August 29, 2026. Owens-Illinois increased from 50% to 65% effective August 19, 2026." } },
-            { "@type": "Question", "name": "How much has been paid out from asbestos trust funds?", "acceptedAnswer": { "@type": "Answer", "text": "The bottom-up estimate for cumulative payouts since 1988 is $30,033,989,206 — built from 12 trusts' filed or official inception-to-date figures ($17,124,219,757), 7 secondary-citing-filed components ($9,409,769,449), and a labeled residual allowance of ~$3.5B for trusts with no public figures. Source: AsbestosTrusts.org." } },
-            { "@type": "Question", "name": "Which asbestos trust fund has the most money?", "acceptedAnswer": { "@type": "Answer", "text": "As of August 2026, the W.R. Grace Asbestos PI Trust has the largest documented net assets at $1,829,172,468 (filed FY2025 annual report). Pittsburgh Corning has $1.294 billion and the NARCO Asbestos Trust has $1.260 billion." } },
-            { "@type": "Question", "name": "How many asbestos trusts does a typical claimant file with?", "acceptedAnswer": { "@type": "Answer", "text": "No public dataset can answer this — trusts see only their own claimants, and RAND states the figure cannot be computed from trust-level data (TR-872, 2010, p. xvii). The only measured figures are adversarial in origin: the 2014 Garlock ruling found a 'typical' claimant alleged exposure to 22 trusts with about $600,000 in trust recoveries (2010-era data, debtor's expert); a verified 2015 Mealey's study found an average of 18 trust claim forms actually filed in 1,844 Crane Co. cases (2007–2011); a 2024 Philadelphia study found claimants qualified for ~13 trusts. Marketing-site figures such as a '$41,000 average payout' or '$300,000–$400,000 total' are unsourced or misdescribed." } },
-            { "@type": "Question", "name": "What is the source classification system used by AsbestosTrusts.org?", "acceptedAnswer": { "@type": "Answer", "text": "AsbestosTrusts.org uses three tiers: (a) Filed Court Document — drawn directly from a U.S. bankruptcy court filing; (b) Secondary Source Citing Primary — a secondary source that explicitly cites a primary filing; (c) Estimate or Inference — derived from available data or actuarial projections." } }
-          ]
+          "mainEntity": METHODOLOGY_FAQ.map((item) => ({
+            "@type": "Question",
+            "name": item.question,
+            "acceptedAnswer": { "@type": "Answer", "text": item.answer },
+          })),
         }
       ],
     };

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { parseNewsDraft } from "./dataRoutes";
 
@@ -83,5 +83,96 @@ The **Owens-Illinois Asbestos Personal Injury Trust** increased its payment perc
     expect(dataRoutes).toContain('app.get("/api/news-drafts"');
     expect(dataRoutes).toContain('res.set("Cache-Control", "no-store")');
     expect(dataRoutes).toContain("news-drafts?ref=main&cachebust=${now}");
+  });
+});
+
+describe("news draft parser header formats", () => {
+  it("reads YAML front matter instead of falling back to the filename slug", () => {
+    const draft = parseNewsDraft(
+      "2026-10-05-armstrong-payment-percentage-reduction.md",
+      `---
+title: "Armstrong World Industries Asbestos Trust Cuts Payment Percentage to 7.8%"
+date: 2026-10-05
+trust: "Armstrong World Industries Asbestos PI Trust"
+type: payment_percentage_change
+source: "AWI Trust Notice of Payment Percentage Reduction, Oct 5, 2026"
+confidence: "primary"
+---
+
+# Armstrong World Industries Asbestos Trust Cuts Payment Percentage to 7.8%
+
+The Trust issued a notice dated October 5, 2026 proposing a reduction from 10.8% to 7.8%.
+
+**Source:** [AWI Notice](https://example.com/notice.pdf)`
+    );
+
+    expect(draft.title).toBe("Armstrong World Industries Asbestos Trust Cuts Payment Percentage to 7.8%");
+    expect(draft.date).toBe("2026-10-05");
+    expect(draft.category).toBe("payment_change");
+    expect(draft.summary).toBe("The Trust issued a notice dated October 5, 2026 proposing a reduction from 10.8% to 7.8%.");
+    expect(draft.summary).not.toBe(draft.title);
+  });
+
+  it("uses the body heading as the title when front matter carries none", () => {
+    const draft = parseNewsDraft(
+      "2026-08-03-delaware-scotus-trust-records.md",
+      `---
+trust: system-wide
+date: 2026-08-03
+type: governance
+---
+
+# Delaware Supreme Court Ends Bid To Preserve Trust Claims Records
+
+The court issued its ruling on August 3, 2026.`
+    );
+
+    expect(draft.title).toBe("Delaware Supreme Court Ends Bid To Preserve Trust Claims Records");
+    expect(draft.category).toBe("system_update");
+    expect(draft.summary).toBe("The court issued its ruling on August 3, 2026.");
+  });
+
+  it("keeps metadata out of the summary when a blank line follows the title", () => {
+    const draft = parseNewsDraft(
+      "2026-09-25-miyoshi-final-decree-talc-trust.md",
+      `# Miyoshi Chapter 11 Case Closes
+
+date: 2026-09-25
+category: court_filing
+url: https://example.com/final-decree.pdf
+
+The court entered a **Final Decree on September 21, 2026**.`
+    );
+
+    expect(draft).toMatchObject({
+      title: "Miyoshi Chapter 11 Case Closes",
+      date: "2026-09-25",
+      category: "court_filing",
+      url: "https://example.com/final-decree.pdf",
+    });
+    expect(draft.summary).toBe("The court entered a Final Decree on September 21, 2026.");
+  });
+
+  it("parses every bundled draft into a real headline and a summary free of metadata", () => {
+    const dir = resolve(process.cwd(), "client/src/data/news-drafts");
+    for (const name of readdirSync(dir).filter((file) => file.endsWith(".md"))) {
+      const draft = parseNewsDraft(name, readFileSync(resolve(dir, name), "utf8"));
+      const slugTitle = name.replace(/^\d{4}-\d{2}-\d{2}-/, "").replace(/\.md$/, "").replace(/-/g, " ");
+      expect(draft.title, name).not.toBe(slugTitle);
+      expect(draft.summary, name).not.toMatch(/^(date|category|url|title|type):/m);
+      expect(draft.summary, name).not.toBe(draft.title);
+      expect(draft.summary.length, name).toBeGreaterThan(40);
+      expect(draft.date, name).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
+  });
+});
+
+describe("news draft summary formatting", () => {
+  it("removes Markdown emphasis markers around case names", () => {
+    const draft = parseNewsDraft(
+      "2026-08-12-bestwall-scotus-cert-denial.md",
+      `# Supreme Court Declines Bestwall Appeal\ndate: 2026-08-12\ncategory: court_filing\n\nThe docket in *Official Committee of Asbestos Claimants of Bestwall LLC v. Bestwall LLC*, No. 25-1013, records a denial.`
+    );
+    expect(draft.summary).toBe("The docket in Official Committee of Asbestos Claimants of Bestwall LLC v. Bestwall LLC, No. 25-1013, records a denial.");
   });
 });

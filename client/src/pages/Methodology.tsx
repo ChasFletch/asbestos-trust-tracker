@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { METHODOLOGY_FAQ } from "@/ssr/prefetch";
 
 export default function Methodology() {
 
@@ -147,7 +148,7 @@ export default function Methodology() {
             {[
               { gap: "PACER-only or unavailable documents", detail: "W.R. Grace, DII Industries, and Babcock & Wilcox filings have been pulled and documented. Pittsburgh Corning's relevant filings currently return a court-side 'document not available' response. Celotex FY2025 annual-report documents return an account-access restriction." },
               { gap: "Unpublished or unretrieved balances", detail: "Some active trusts publish a current payment percentage but no retrievable current balance. These records remain visible and are labeled 'not published' rather than silently treated as zero. They are excluded from the documented-assets floor." },
-              { gap: "Delticus / Bendix", detail: "The Delticus trust (Honeywell / Bendix) is administered by Third Point / Delticus and does not publish public financial statements. Its $1.6B figure is from a 2021 secondary source." },
+              { gap: "Delticus / Bendix (not a bankruptcy trust)", detail: "On October 1, 2025, Honeywell announced that it had divested its legacy Bendix asbestos liabilities to Delticus, a corporate liability-acquisition platform, with approximately $1.68 billion in cash contributed to a newly established structure. That structure is not a bankruptcy trust, files no annual report with a bankruptcy court, and is not counted in this tracker's records or totals." },
               { gap: "Pre-1995 Manville data", detail: "Manville Trust payment percentage history prior to 1995 (the 100% era, 1988–1994) is not documented in current public filings." },
             ].map((g) => (
               <div key={g.gap} className="p-3 rounded border border-border/40 bg-card/30">
@@ -300,6 +301,21 @@ export default function Methodology() {
                 </tr>
               </tbody>
             </table>
+          </div>
+        </section>
+
+        {/* Frequently asked questions — the same text carried in the page's FAQPage structured data */}
+        <section id="faq">
+          <h2 className="font-display font-bold uppercase tracking-wider text-base mb-4 text-foreground">
+            Frequently Asked Questions
+          </h2>
+          <div className="space-y-3">
+            {METHODOLOGY_FAQ.map((item) => (
+              <div key={item.question} className="p-3 rounded border border-border/40 bg-card/30">
+                <h3 className="font-medium text-foreground text-sm mb-1">{item.question}</h3>
+                <p className="text-xs text-muted-foreground">{item.answer}</p>
+              </div>
+            ))}
           </div>
         </section>
 

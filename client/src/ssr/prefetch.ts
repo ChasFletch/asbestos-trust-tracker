@@ -63,19 +63,19 @@ export function formatCompactUsd(amount: number): string {
 export const METHODOLOGY_FAQ: ReadonlyArray<{ question: string; answer: string }> = [
   {
     question: "How much money is left in asbestos trust funds?",
-    answer: "As of September 24, 2026, the documented remaining-assets floor of the U.S. asbestos bankruptcy trust system is $16,097,458,607 — the exact sum of the latest located net-asset figure for 44 of the tracker’s 54 active records, including one active record in deferral. The underlying figures span FY2021–FY2025. This is a floor, not a ceiling — records with no located figure are excluded. Approximately 60 refers to trusts historically established, not the current active-record count. Source: AsbestosTrusts.org.",
+    answer: "As of December 25, 2026, the documented remaining-assets floor of the U.S. asbestos bankruptcy trust system is $16,373,087,546 — the exact sum of the latest located net-asset figure for 46 of the tracker’s 53 active records, including one active record in deferral. The underlying figures span FY2021–FY2026. This is a floor, not a ceiling — records with no located figure are excluded. Approximately 60 refers to trusts historically established, not the current active-record count. Source: AsbestosTrusts.org.",
   },
   {
     question: "Is the $30 billion asbestos trust fund figure accurate?",
-    answer: "No — not as a current balance. The circulating '$30 billion available' figure traces to Bates White/Mealey's consulting commentaries (Scarcella & Kelso, 2012–2013): ~$18B in confirmed trust assets plus ~$11–12B in proposed or pending funding, a 2012–13 snapshot that included trusts not yet in existence. Later citations stripped the date. Documented remaining assets as of September 24, 2026 are $16,097,458,607 (floor across 44 of 54 active tracker records). Separately, our bottom-up estimate of cumulative payouts since 1988 is $30,033,989,206 — a similarly scaled but distinct flow measure.",
+    answer: "No — not as a current balance. The circulating '$30 billion available' figure traces to Bates White/Mealey's consulting commentaries (Scarcella & Kelso, 2012–2013): ~$18B in confirmed trust assets plus ~$11–12B in proposed or pending funding, a 2012–13 snapshot that included trusts not yet in existence. Later citations stripped the date. Documented remaining assets as of December 25, 2026 are $16,373,087,546 (floor across 46 of 53 active tracker records). Separately, our bottom-up estimate of cumulative payouts since 1988 is $30,033,989,206 — a similarly scaled but distinct flow measure.",
   },
   {
     question: "How many asbestos trust funds exist in the United States?",
-    answer: "AsbestosTrusts.org documents 55 U.S. asbestos bankruptcy trust records. Most were established under §524(g) of the Bankruptcy Code, which Congress enacted in 1994 on the model of the 1988 Manville trust. In the tracker, 54 records are active (one with claims intake in deferral) and 1 (Rapid-American) has been depleted and closed. GAO counted 60 trusts historically established as of 2011 (GAO-11-819); more have been created since, so 55 is this tracker’s documented coverage, not a census of every trust.",
+    answer: "AsbestosTrusts.org documents 55 U.S. asbestos bankruptcy trust records. Most were established under §524(g) of the Bankruptcy Code, which Congress enacted in 1994 on the model of the 1988 Manville trust. In the tracker, 53 active records remain (one with claims intake in deferral) and 2 (Rapid-American and A&I Corporation) are closed. GAO counted 60 trusts historically established as of 2011 (GAO-11-819); more have been created since, so 55 is this tracker’s documented coverage, not a census of every trust.",
   },
   {
     question: "What is a payment percentage in an asbestos trust?",
-    answer: "A payment percentage is the fraction of the scheduled value of an approved asbestos claim that the trust actually pays. Published payment percentages currently range from 0.7% (ARTRA) to 100% (NARCO) as of August 29, 2026. Owens-Illinois increased from 50% to 65% effective August 19, 2026.",
+    answer: "A payment percentage is the fraction of the scheduled value of an approved asbestos claim that the trust actually pays. Published payment percentages currently range from 0.7% (ARTRA) to 100% (NARCO) as of December 25, 2026. Trusts move in both directions: in late 2026 Eagle-Picher increased from 35% to 37% (effective December 1) while Christy Refractories reduced from 55% to 35% (effective November 2).",
   },
   {
     question: "How much has been paid out from asbestos trust funds?",
@@ -83,7 +83,7 @@ export const METHODOLOGY_FAQ: ReadonlyArray<{ question: string; answer: string }
   },
   {
     question: "Which asbestos trust fund has the most money?",
-    answer: "As of August 2026, the W.R. Grace Asbestos PI Trust has the largest documented net assets at $1,829,172,468 (filed FY2025 annual report). Pittsburgh Corning has $1.294 billion and the NARCO Asbestos Trust has $1.260 billion.",
+    answer: "As of December 2026, the W.R. Grace Asbestos PI Trust has the largest documented net assets at $1,829,172,468 (filed FY2025 annual report). Pittsburgh Corning has $1.294 billion and the NARCO Asbestos Trust has $1.260 billion.",
   },
   {
     question: "How many asbestos trusts does a typical claimant file with?",
@@ -279,7 +279,7 @@ export async function prefetchForPath(url: string, qc: QueryClient, p: SsrPrefet
           "description": `${jsonTrust.name} asbestos trust fund data${pct}${assets}.${sourceDescription}`,
           "url": `https://asbestostrusts.org/trusts/${canonicalSlug}`,
           "mainEntityOfPage": `https://asbestostrusts.org/trusts/${canonicalSlug}`,
-          "dateModified": "2026-10-17",
+          "dateModified": "2026-12-25",
           "author": { "@id": "https://asbestostrusts.org/#org" },
           "publisher": { "@id": "https://asbestostrusts.org/#org" },
           "isPartOf": { "@id": "https://asbestostrusts.org/#website" },

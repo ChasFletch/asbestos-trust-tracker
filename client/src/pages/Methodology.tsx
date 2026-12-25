@@ -83,7 +83,7 @@ export default function Methodology() {
             <li>Trusts with no available net asset figure are excluded from the aggregate but are listed in the database with their known payment percentage data.</li>
           </ol>
           <div className="mt-4 p-3 rounded border border-primary/20 bg-primary/5 text-xs text-muted-foreground">
-            <strong className="text-foreground">Current aggregate as-of note:</strong> As of September 24, 2026, the documented asset floor is <strong className="text-foreground">$16,097,458,607</strong> across 44 of the tracker&apos;s 54 active records, including one active record in deferral. The underlying dates are mixed, spanning FY2021–FY2025. Trusts whose balance is not publicly reported are retained in the database but excluded from the sum, so this is a <em>documented floor</em>, not a current census or an actuarial projection. The separate approximately 60 figure is a historical estimate of trusts established, not the active-record denominator.
+            <strong className="text-foreground">Current aggregate as-of note:</strong> As of December 25, 2026, the documented asset floor is <strong className="text-foreground">$16,373,087,546</strong> across 46 of the tracker&apos;s 53 active records, including one active record in deferral. The underlying dates are mixed, spanning FY2021–FY2026. Trusts whose balance is not publicly reported are retained in the database but excluded from the sum, so this is a <em>documented floor</em>, not a current census or an actuarial projection. The separate approximately 60 figure is a historical estimate of trusts established, not the active-record denominator.
           </div>
         </section>
 
@@ -111,7 +111,7 @@ export default function Methodology() {
             The tracker therefore does not treat "$30 billion available" as a sourceable fact. It is best understood as a stale marketing shorthand that has lost the underlying measure and date. It also must not be confused with this site&apos;s separate bottom-up estimate of <em>cumulative payouts</em> since 1988: $30,033,989,206 measures payments made or liquidated under the source series, not assets remaining.
           </p>
           <p className="text-muted-foreground">
-            Our documented floor for remaining assets is <strong className="text-foreground">$16,097,458,607</strong>. It is a current-project calculation from the individually cited figures displayed in this database. It covers 44 of the tracker&apos;s 54 active records, not the approximately 60 trusts historically established nationwide. It is a floor, not a ceiling: no-balance records and unavailable or sealed filings are excluded, and the underlying reports have mixed as-of dates.
+            Our documented floor for remaining assets is <strong className="text-foreground">$16,373,087,546</strong>. It is a current-project calculation from the individually cited figures displayed in this database. It covers 46 of the tracker&apos;s 53 active records, not the approximately 60 trusts historically established nationwide. It is a floor, not a ceiling: no-balance records and unavailable or sealed filings are excluded, and the underlying reports have mixed as-of dates.
           </p>
         </section>
 
@@ -298,6 +298,16 @@ export default function Methodology() {
                   <td className="py-2 pr-4 text-muted-foreground">2026-09-03</td>
                   <td className="py-2 pr-4 font-mono text-foreground">$16,033,489,279</td>
                   <td className="py-2 text-muted-foreground">ABB Lummus FY2025 filed annual report added $14,960,830 to the documented remaining-assets floor, increasing coverage from 42 to 43 active tracker records. The active-record denominator is 54, including one active record in deferral; the separate approximately 60 figure refers to trusts historically established.</td>
+                </tr>
+                <tr>
+                  <td className="py-2 pr-4 text-muted-foreground">2026-09-24</td>
+                  <td className="py-2 pr-4 font-mono text-foreground">$16,097,458,607</td>
+                  <td className="py-2 text-muted-foreground">Leslie Controls added from its filed FY2025 statements, increasing coverage to 44 active tracker records. The amount entered ($63,969,328) was the statement&apos;s 12/31/2024 comparative column; see the 2026-12-25 correction.</td>
+                </tr>
+                <tr>
+                  <td className="py-2 pr-4 text-muted-foreground">2026-12-25</td>
+                  <td className="py-2 pr-4 font-mono text-foreground">$16,373,087,546</td>
+                  <td className="py-2 text-muted-foreground">Source audit. Leslie Controls corrected to $61,972,844 (FY2025 column). United Gilsonite updated from an FY2022 secondary figure to its filed FY2025 figure ($12,880,342). First located figures added for T H Agriculture &amp; Nutrition ($233,635,441, FY2024 filed) and Duro Dyne ($47,154,461, FY2024 filed). A&amp;I Corporation reclassified as closed on its own final-payment notice. Coverage is 46 of 53 active tracker records.</td>
                 </tr>
               </tbody>
             </table>

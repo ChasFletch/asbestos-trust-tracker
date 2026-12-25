@@ -72,9 +72,9 @@ function mergeTrust(jsonTrust: any, dbTrust?: any, history?: any[]) {
     administrator: (jsonTrust as any).administrator ?? dbTrust?.administrator ?? null,
     court: (jsonTrust as any).court ?? dbTrust?.court ?? null,
     docket: (jsonTrust as any).docket ?? dbTrust?.docket ?? null,
-    website: jsonTrust.name === "W.R. Grace Asbestos PI Trust"
-      ? (jsonTrust as any).website ?? null
-      : dbTrust?.website ?? (jsonTrust as any).website ?? null,
+    // The reviewed dataset is authoritative for the official-site link; the
+    // database value is only a fallback for records the dataset leaves blank.
+    website: (jsonTrust as any).website ?? dbTrust?.website ?? null,
     // ── Financials: JSON is authoritative ──
     paymentPct: jsonTrust.paymentPercentage ?? null,
     paymentPctFB: (jsonTrust as any).paymentPercentageFB ?? null,

@@ -26,6 +26,49 @@ const changelogUrl = `${repo}/blob/main/docs/figure-provenance-changelog.md`;
 
 export const figureProvenance: FigureProvenanceEntry[] = [
   {
+    id: "2026-12-25-source-audit-asset-floor",
+    date: "2026-12-25",
+    category: "assets",
+    figure: "Documented remaining-assets floor",
+    priorValue: "$16,097,458,607 across 44 records",
+    currentValue: "$16,373,087,546 across 46 records",
+    headline: "A source audit corrected one figure, updated one, and added two previously unquantified trusts.",
+    explanation:
+      "Leslie Controls was corrected from $63,969,328 to $61,972,844: the earlier entry had taken the December 31, 2024 comparative column of the FY2025 statement. United Gilsonite moved from an FY2022 secondary figure ($16,044,821) to its filed FY2025 figure ($12,880,342). T H Agriculture & Nutrition ($233,635,441) and Duro Dyne ($47,154,461) gained their first located figures, each from a filed FY2024 report; their FY2025 exhibits are docketed but not freely retrievable. A&I Corporation was reclassified as closed on its own final-payment notice, so the active-record count is 53. The aggregate remains a mixed-date floor, not a current census of all U.S. asbestos trust assets.",
+    sources: [
+      {
+        label: "Leslie Controls FY2025 special-purpose financial statements",
+        url: "https://leslie.mfrclaims.com/assets/documents/resources/LESLIE%20CONTROLS%20TRUST_Annual%20_Report_2025.pdf",
+        evidenceClass: "a",
+        detail: "Bankr. D. Del. 10-12199 (CSS), Doc 825; filed April 20, 2026. Net claimants’ equity: $61,972,844 at December 31, 2025; $63,969,328 at December 31, 2024.",
+      },
+      {
+        label: "United Gilsonite (UGL) FY2025 annual report and financial statements",
+        url: "https://www.ugltrust.com/documents/UGL-Trust-Annual-Report-and-Financial-Statements-2025-filed.pdf",
+        evidenceClass: "a",
+        detail: "Bankr. M.D. Pa. 5:11-bk-02032, Doc 2418-1; filed April 21, 2026. Net claimants’ equity: $12,880,342 at December 31, 2025.",
+      },
+      {
+        label: "T H Agriculture & Nutrition FY2024 special-purpose financial statements",
+        url: "https://www.thanasbestostrust.com/assets/uploadedFiles/26cdf035-dd56-4d0b-8e8d-f60873ed9ece.pdf",
+        evidenceClass: "a",
+        detail: "Bankr. S.D.N.Y. 08-14692, Doc 667-1; filed April 29, 2025; Exhibit A page 6 of 16. Net claimants’ equity: $233,635,441 at December 31, 2024.",
+      },
+      {
+        label: "Duro Dyne FY2024 annual report",
+        url: "https://storage.courtlistener.com/recap/gov.uscourts.njb.1025673/gov.uscourts.njb.1025673.1473.0.pdf",
+        evidenceClass: "a",
+        detail: "Bankr. D.N.J. 18-27963, Doc 1473; filed April 28, 2025; page 13 of 23. Net claimants’ equity: $47,154,461 at December 31, 2024.",
+      },
+      {
+        label: "A&I Corporation notice regarding final payments",
+        url: "https://www.aisettlement.com/assets/documents/resources/AI-Notice-re-final-payments.pdf",
+        evidenceClass: "a",
+        detail: "Trustee notice dated September 1, 2020: petition to terminate on exhaustion of funds filed May 9, 2019; final prorated distribution July 8, 2020.",
+      },
+    ],
+  },
+  {
     id: "2026-09-24-leslie-controls-filed-assets",
     date: "2026-09-24",
     category: "assets",

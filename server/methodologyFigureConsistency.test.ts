@@ -13,13 +13,13 @@ describe("methodology figure consistency", () => {
 
   it("publishes the current documented floor and active tracker denominator across reader and crawler content", () => {
     for (const source of [methodology, prefetch, llms]) {
-      expect(source).toContain("$16,097,458,607");
-      expect(source).toContain("44");
-      expect(source).toContain("54 active");
+      expect(source).toContain("$16,373,087,546");
+      expect(source).toContain("46");
+      expect(source).toContain("53 active");
     }
 
-    expect(methodology).toContain("As of September 24, 2026, the documented asset floor is");
-    expect(methodology).not.toContain("As of August 29, 2026, the documented asset floor is");
+    expect(methodology).toContain("As of December 25, 2026, the documented asset floor is");
+    expect(methodology).not.toContain("As of September 24, 2026, the documented asset floor is");
     expect(prefetch).not.toContain("$16,018,528,449");
     expect(llms).not.toContain("$16,018,528,449");
   });
@@ -31,9 +31,9 @@ describe("methodology figure consistency", () => {
   });
 
   it("uses distinct canonical fields for active tracker records and the historical total-established estimate", () => {
-    expect(trustFigures.aggregate.activeTrustsTracked).toBe(54);
+    expect(trustFigures.aggregate.activeTrustsTracked).toBe(53);
     expect(trustFigures.aggregate.trustsHistoricallyEstablishedEstimated).toBe(60);
     expect((trustFigures.aggregate as Record<string, unknown>).activeTrustsEstimated).toBeUndefined();
-    expect(trustFigures.trusts.filter((trust) => trust.status === "active" || trust.status === "active_deferral")).toHaveLength(54);
+    expect(trustFigures.trusts.filter((trust) => trust.status === "active" || trust.status === "active_deferral")).toHaveLength(53);
   });
 });

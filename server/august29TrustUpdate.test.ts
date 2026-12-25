@@ -57,11 +57,11 @@ describe("August 29, 2026 primary-source trust update", () => {
   });
 
   it("reconciles current aggregate and bottom-up payout totals", () => {
-    // The aggregate assets were last revised on September 24; the broader
-    // tracker snapshot advanced on October 5 for a payment-notice update.
-    expect(trustFigures.asOf).toBe("2026-10-08");
-    expect(trustFigures.aggregate.remainingAssetsPointAsOf).toBe("2026-09-24");
-    expect(trustFigures.aggregate.remainingAssetsPoint).toBe(16097458607);
+    // The aggregate assets and the tracker snapshot were both revised by the
+    // December 25, 2026 source audit.
+    expect(trustFigures.asOf).toBe("2026-12-25");
+    expect(trustFigures.aggregate.remainingAssetsPointAsOf).toBe("2026-12-25");
+    expect(trustFigures.aggregate.remainingAssetsPoint).toBe(16373087546);
     expect(trustFigures.aggregate.cumulativePayoutsBottomUp).toBe(30033989206);
     expect(trustFigures.aggregate.cumulativePayoutsBottomUpFiled).toBe(17124219757);
     expect(trustFigures.bottomUpPayouts.headlineTotal).toBe(30033989206);
@@ -82,12 +82,12 @@ describe("August 29, 2026 primary-source trust update", () => {
   });
 
   it("keeps crawler-facing canonical figures and the payment-percentage range current", () => {
-    expect(llms).toContain("$16,097,458,607");
-    expect(llms).toContain("44 of 54 active tracker records");
+    expect(llms).toContain("$16,373,087,546");
+    expect(llms).toContain("46 of 53 active tracker records");
     expect(llms).toContain("$30,033,989,206");
     expect(llms).toContain("0.7% (ARTRA) to 100% (NARCO)");
     expect(llms).not.toContain("100% (NARCO; Paddock)");
-    expect(prefetch).toContain("Owens-Illinois increased from 50% to 65% effective August 19, 2026");
+    expect(prefetch).toContain("Eagle-Picher increased from 35% to 37% (effective December 1)");
     expect(prefetch).toContain("$17,124,219,757");
   });
 });

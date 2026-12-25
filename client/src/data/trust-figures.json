@@ -1,15 +1,15 @@
 {
   "schema": "asbestos-trust-figures/v1.1",
-  "asOf": "2026-10-08",
+  "asOf": "2026-12-25",
   "aggregate": {
-    "remainingAssetsPoint": 16097458607,
-    "remainingAssetsLow": 16097458607,
-    "remainingAssetsHigh": 21821068941,
-    "remainingAssetsPointAsOf": "2026-09-24",
+    "remainingAssetsPoint": 16373087546,
+    "remainingAssetsLow": 16373087546,
+    "remainingAssetsHigh": 22096697880,
+    "remainingAssetsPointAsOf": "2026-12-25",
     "cumulativePayoutsPoint": 24000000000,
     "cumulativePayoutsLow": 17500000000,
-    "trustsWithFigures": 44,
-    "activeTrustsTracked": 54,
+    "trustsWithFigures": 46,
+    "activeTrustsTracked": 53,
     "trustsHistoricallyEstablishedEstimated": 60,
     "cumulativePayoutsDocumented": 17124219757,
     "cumulativePayoutsEstimatedRemainder": 6875780243,
@@ -25,10 +25,10 @@
       "cumulativePayoutsLabel": "paid to claimants (bottom-up: $17.12B filed + $9.41B secondary-citing-filed + ~$3.5B estimated for ~25 undocumented trusts)",
       "legacyPoint": "cumulativePayoutsPoint = 24000000000 (round estimate, superseded 2026-07-29)"
     },
-    "remainingAssetsPointMethodology": "Exact arithmetic sum of the latest located figure for each of 44 active trust records: 20 from filed annual reports/quarterly filings totaling $8,282,454,424, plus 24 from credible secondary compilations of trust annual reports (mostly FY2021-2022 as-of dates) totaling $7,815,004,183. This is a DOCUMENTED FLOOR, not a census: trusts with no retrievable figure are excluded, and several secondary figures are dated 2021-2022, so the true current balance is higher."
+    "remainingAssetsPointMethodology": "Exact arithmetic sum of the latest located figure for each of 46 active trust records: 23 from filed annual reports/quarterly filings totaling $8,574,128,184, plus 23 from credible secondary compilations of trust annual reports (mostly FY2021-2022 as-of dates) totaling $7,798,959,362. This is a DOCUMENTED FLOOR, not a census: trusts with no retrievable figure are excluded, and several secondary figures are dated 2021-2022, so the true current balance may differ."
   },
   "methodology": {
-    "remainingAssetsPoint": "Exact arithmetic sum of the latest located figure for each of 44 active trust records: 20 from filed annual reports/quarterly filings totaling $8,282,454,424, plus 24 from credible secondary compilations of trust annual reports (mostly FY2021-2022 as-of dates) totaling $7,815,004,183. This is a DOCUMENTED FLOOR, not a census: trusts with no retrievable figure are excluded, and several secondary figures are dated 2021-2022, so the true current balance is higher.",
+    "remainingAssetsPoint": "Exact arithmetic sum of the latest located figure for each of 46 active trust records: 23 from filed annual reports/quarterly filings totaling $8,574,128,184, plus 23 from credible secondary compilations of trust annual reports (mostly FY2021-2022 as-of dates) totaling $7,798,959,362. This is a DOCUMENTED FLOOR, not a census: trusts with no retrievable figure are excluded, and several secondary figures are dated 2021-2022, so the true current balance may differ.",
     "remainingAssetsHigh": "Upper bound consistent with: (a) ILR 'Dubious Distribution' (2018) ~$25B assets + ~$2B deferred obligations at YE2016, (b) >$1.5B of deferred obligations since funded (Honeywell $1.325B Jan 2023, RPM/Bondex, Western completed 2024), (c) net depletion of roughly $0.5B/yr since 2016, (d) PACER-only trusts carried at last-known values. Yields low-to-mid $20Bs; $22.5B is the midpoint estimate.",
     "cumulativePayoutsPoint": "Current bottom-up decomposition as of 2026-08-29: $30,033,989,206 total. The filed/source-linked tier is $17,124,219,757 across 12 trust figures, including Babcock & Wilcox at approximately $1,978,300,000 through 2023-12-31. The Manville component uses the quarterly report’s cumulative-liquidated-claims series and explicitly retains that source convention. The qualified secondary-citing-filed tier is $9,409,769,449 across 7 components. The remaining approximately $3.5B is a labeled residual allowance for trusts without a public cumulative-payment figure. Historic source dates are not homogenized: older filed figures remain floors where payments continued after their as-of date. Pittsburgh Corning remains secondary pending an accessible filed report; Celotex retains its filed FY2006 PI-pool figure plus a qualified post-2006 secondary-growth component because its FY2025 report is account-restricted.",
     "cumulativePayoutsCurrent": "As of 2026-08-29, the tracker’s current bottom-up payout estimate is $30,033,989,206: $17,124,219,757 across 12 filed/source-linked trust figures, $9,409,769,449 across 7 qualified secondary-citing-filed components, and a labeled ~$3.5B residual allowance. The Manville component retains the tracker’s existing liquidated-value convention, while the Q2 2026 filing separately reports unpaid claims. Babcock & Wilcox is included in the filed tier at approximately $1,978,300,000 through 12/31/2023, calculated from the two inception-to-date payment amounts in its FY2023 Annual Report and Account (E.D. La. 00-10992 Doc 7876-1). This current record supersedes the earlier B&W secondary-floor treatment in the historical payout methodology narrative above.",
@@ -55,7 +55,7 @@
       "administrator": "DCPF",
       "court": "Bankr. W.D. Pa.",
       "docket": "02-20198",
-      "website": "https://www.narcotrust.com",
+      "website": "https://www.narcoasbestostrust.org",
       "direction": "stable",
       "reportingFrequency": "annual",
       "paymentPctSourceStatus": "established",
@@ -116,7 +116,7 @@
       "assetsBasisUrl": "/manus-storage/Manville-Q2-2026-Financial-Statements-Doc4480_0eacb16f.pdf",
       "established": 1988,
       "company": "Johns-Manville Corporation",
-      "administrator": "Manville Trust (self-administered)",
+      "administrator": "Claims Resolution Management Corporation (CRMC)",
       "court": "S.D.N.Y.",
       "docket": "82-11656",
       "website": "https://mantrust.claimsres.com",
@@ -139,7 +139,7 @@
       "established": 2004,
       "assetsBasisUrl": "https://www.wastrust.com/wp-content/uploads/2026/05/1944-WAST-Annual-Report-2025-v3-For-Filing.pdf",
       "company": "Western Asbestos Company / Western MacArthur",
-      "administrator": "CPF",
+      "administrator": "Self-administered (shared Reno, NV trust office)",
       "court": "Bankr. N.D. Cal.",
       "docket": "02-46284",
       "website": "https://www.wastrust.com",
@@ -168,7 +168,7 @@
       "established": 2010,
       "assetsBasisUrl": "https://www.tistrust.com/wp-content/uploads/2026/05/242-TIST-Annual-Report-2025-v3-For-Filing.pdf",
       "company": "Thorpe Insulation Company",
-      "administrator": "CPF",
+      "administrator": "Self-administered (shared Reno, NV trust office)",
       "court": "Bankr. C.D. Cal.",
       "docket": "07-19271",
       "website": "https://www.tistrust.com",
@@ -195,7 +195,7 @@
       "established": 2009,
       "assetsBasisUrl": "https://www.pastrust.com/wp-content/uploads/2026/05/3050-PAST-Annual-Report-2025-v3-For-FIling.pdf",
       "company": "Plant Insulation Company",
-      "administrator": "CPF",
+      "administrator": "Self-administered (shared Reno, NV trust office)",
       "court": "Bankr. N.D. Cal.",
       "docket": "95-46678",
       "website": "https://www.pastrust.com",
@@ -230,7 +230,7 @@
       "established": 2007,
       "assetsBasisUrl": "https://www.jttstrust.com/wp-content/uploads/2026/05/1901-JTTS-Annual-Report-2025-v3-For-Filing.pdf",
       "company": "J.T. Thorpe Company (California)",
-      "administrator": "CPF",
+      "administrator": "Self-administered (shared Reno, NV trust office)",
       "court": "Bankr. C.D. Cal.",
       "docket": "02-14538",
       "website": "https://www.jttstrust.com",
@@ -253,8 +253,8 @@
       "company": "Maremont Corporation",
       "administrator": "Verus LLC",
       "court": "Bankr. D. Del.",
-      "docket": "16-10266",
-      "website": "https://www.maremontasbestostrust.com",
+      "docket": "19-10118",
+      "website": "https://maremont.mfrclaims.com",
       "direction": "stable",
       "reportingFrequency": "annual",
       "paymentPctSourceStatus": "established",
@@ -283,7 +283,7 @@
       "cumulativePaidSourceUrlNote": "CourtListener search for D. Minn. 05-30073 — returns docket entries; use to locate the filed annual report",
       "established": 2011,
       "company": "API, Inc.",
-      "administrator": "DCPF",
+      "administrator": "A.P.I., Inc. Asbestos Settlement Trust (processed by the Trustee)",
       "court": "Bankr. D. Minn.",
       "docket": "05-30073",
       "direction": "stable",
@@ -294,7 +294,8 @@
       "paymentPctConfidence": "filed",
       "paymentPercentageSource": "API, Inc. Asbestos Settlement Trust, Notices from the Trustee (2026-09-01): the Payment Sum Percentage of the Allowed Liquidated Value of approved Claims has been set at 44%, effective for all Claims approved on or after September 1, 2026; Enhanced Claims continue to be accepted and approved without that adjustment.",
       "paymentPercentageSourceUrl": "https://apiincasbestossettlementtrust.com/notices-from-the-trustee/",
-      "paymentPctScopeNote": "44% Payment Sum Percentage of Allowed Liquidated Value for Claims approved on or after September 1, 2026. Enhanced Claims have distinct treatment and are not covered by this general rate. The Trust also authorized a supplemental distribution to bring prior approved Claims to the 44% level."
+      "paymentPctScopeNote": "44% Payment Sum Percentage of Allowed Liquidated Value for Claims approved on or after September 1, 2026. Enhanced Claims have distinct treatment and are not covered by this general rate. The Trust also authorized a supplemental distribution to bring prior approved Claims to the 44% level.",
+      "website": "https://apiincasbestossettlementtrust.com"
     },
     {
       "name": "W.R. Grace Asbestos PI Trust",
@@ -484,7 +485,7 @@
       "established": 2006,
       "company": "Owens Corning / Fibreboard Corporation",
       "administrator": "DCPF",
-      "court": "Bankr. N.D. Ohio",
+      "court": "Bankr. D. Del.",
       "docket": "00-03837",
       "website": "https://www.ocfbasbestostrust.com",
       "paymentPctEffective": "2026-06-30",
@@ -573,19 +574,17 @@
       "cumulativePaidSource": null,
       "established": 2013,
       "company": "Bondex International / Specialty Products Holding Corp.",
-      "administrator": "Verus LLC",
+      "administrator": "Claims Processing Facility, Inc.",
       "court": "Bankr. D. Del.",
       "docket": "10-11779",
-      "website": "https://www.bondexasbestostrust.com",
+      "website": "https://www.cpf-inc.com/trusts/bondex-trust",
       "direction": "stable",
       "reportingFrequency": "annual",
-      "paymentPctSourceStatus": "historical_only",
-      "paymentPercentageSource": "Notice Regarding Reconsidered Payment Percentage – The Bondex Asbestos Personal Injury Trust (c/o Wilmington Trust Company), posted by the Claims Processing Facility",
-      "paymentPctTimingStatus": "not_established",
-      "paymentPctTimingNote": "An effective date or as-of date for the recorded payment percentage has not yet been established.",
-      "paymentPercentageSourceUrl": "https://www.cpf-inc.com/api/files/1/6/Bondex_Payment_Percentage_Increase_Notice.pdf",
+      "paymentPctSourceStatus": "established",
+      "paymentPercentageSource": "Claims Processing Facility, Inc., Bondex payment percent change notice: ‘approved an increase of the Payment Percentage from 22% to 29.5%, with the increase to become effective on January 4, 2024.’",
+      "paymentPercentageSourceUrl": "https://www.cpf-inc.com/bondex-payment-percent-change",
       "paymentPctHistoricalSourceUrl": "https://www.cpf-inc.com/api/files/1/6/Bondex_Payment_Percentage_Increase_Notice.pdf",
-      "paymentPctHistoricalNote": "The linked official document establishes a historical payment-rate event but does not independently establish the trust’s current payment percentage."
+      "paymentPctEffective": "2024-01-04"
     },
     {
       "name": "Flintkote Asbestos Trust",
@@ -601,7 +600,7 @@
       "cumulativePaidSource": null,
       "established": 2012,
       "company": "Flintkote Company",
-      "administrator": "Verus LLC",
+      "administrator": "DCPF",
       "court": "Bankr. D. Del.",
       "docket": "04-11300",
       "website": "https://www.flintkoteasbestostrust.com",
@@ -631,7 +630,7 @@
       "cumulativePaidSource": null,
       "established": 2020,
       "company": "Paddock Enterprises LLC (Owens-Illinois subsidiary)",
-      "administrator": "Verus LLC",
+      "administrator": "DCPF",
       "court": "Bankr. D. Del.",
       "docket": "20-10028",
       "website": "https://www.oiasbestospersonalinjurytrust.com",
@@ -660,7 +659,7 @@
       "administrator": "Verus LLC",
       "court": "Bankr. S.D.N.Y.",
       "docket": "04-15739",
-      "website": "https://www.quigleyasbestostrust.com",
+      "website": "https://www.quigleytrust.com",
       "paymentPctEffective": "2025-10-30",
       "direction": "stable",
       "reportingFrequency": "annual",
@@ -835,7 +834,7 @@
       "administrator": "Verus LLC",
       "court": "Bankr. D. Del.",
       "docket": "03-10495",
-      "website": "https://www.cetrust.com",
+      "website": "https://www.cetrust.org",
       "paymentPctImplementationStatus": "proposed_pending_tac_fcr_consent",
       "paymentPctImplementationNote": "The notice describes 15.3% as proposed and applied to Payment Queue claims under TDP §4.3 while TAC/FCR consent remains pending; it identifies 20% as the adopted rate.",
       "direction": "stable",
@@ -861,7 +860,7 @@
       "note": "No live official trust website located and no Wayback captures of report PDFs (verified 2026-07-27); a '~$310M paid since establishment' figure circulates on law-firm sites citing a 2022 report but is class-(c) and unusable - cumulativePaid stays null pending PACER",
       "established": 1998,
       "company": "Fuller-Austin Insulation Company",
-      "administrator": "CPF",
+      "administrator": "Verus Claims Services, LLC",
       "court": "Bankr. C.D. Cal.",
       "docket": "98-22217",
       "direction": "stable",
@@ -869,7 +868,8 @@
       "paymentPctEffective": "2026-04-01",
       "paymentPctSourceStatus": "established",
       "paymentPercentageSource": "FAST Payment Sum Percentage Increase to 45% and Supplemental Payment (Notices page label: 'FA PSP Increase 45 Announcement')",
-      "paymentPercentageSourceUrl": "https://www.fulleraustintrust.org/assets/documents/Notices/FA_PSP_Increase_45_Announcement.pdf"
+      "paymentPercentageSourceUrl": "https://www.fulleraustintrust.org/assets/documents/Notices/FA_PSP_Increase_45_Announcement.pdf",
+      "website": "https://www.fulleraustintrust.org"
     },
     {
       "name": "Kaiser Asbestos PI Trust",
@@ -948,7 +948,7 @@
       "administrator": "Verus LLC",
       "court": "Bankr. D.N.J.",
       "docket": "01-30135",
-      "website": "https://www.giasbestostrust.com",
+      "website": "https://www.g-itrust.com",
       "direction": "stable",
       "reportingFrequency": "annual",
       "paymentPctSourceStatus": "historical_only",
@@ -968,7 +968,7 @@
       "netAssets": 298142186,
       "assetsAsOf": "2022-12-31",
       "assetsBasis": "assets per FY2022 annual report (secondary compilation)",
-      "paymentPercentage": null,
+      "paymentPercentage": 37,
       "status": "active",
       "confidence": "secondary",
       "cumulativePaid": null,
@@ -976,18 +976,19 @@
       "cumulativePaidSource": null,
       "established": 1996,
       "company": "Eagle-Picher Industries Inc.",
-      "administrator": "Verus LLC",
+      "administrator": "Claims Processing Facility, Inc.",
       "court": "Bankr. S.D. Ohio",
       "docket": "91-00100",
-      "website": "https://www.eaglepicherasbestostrust.com",
-      "direction": "stable",
+      "website": "https://www.cpf-inc.com/trusts/epi-trust",
+      "direction": "up",
       "reportingFrequency": "annual",
-      "paymentPctAsOf": "2026-10-07",
-      "paymentPctAvailability": "not_publicly_reported",
-      "paymentPctAvailabilityNote": "The accessible official administrator page (Claims Processing Facility, EPI Trust), reviewed October 7, 2026, does not publish a current payment percentage. The previously displayed 35% is not supported by a current official notice, and historical 33% material is not current-rate proof. No rate is inferred.",
-      "paymentPercentageSource": "Claims Processing Facility — EPI Trust page, reviewed October 7, 2026: no current payment percentage is published.",
-      "paymentPercentageSourceUrl": "https://www.cpf-inc.com/trusts/epi-trust/",
-      "note": "Current payment percentage not publicly reported: the official administrator page reviewed 10/7/2026 publishes no current rate. The previously displayed 35% (eff. 2023-11-01) was unsupported and has been withdrawn; historical 33% material is not current-rate proof."
+      "paymentPctAsOf": "2026-12-01",
+      "paymentPercentageSource": "Claims Processing Facility, Inc., ‘EPI Payment Percent Change 2026’: ‘The Trustees of the Eagle-Picher Personal Injury Settlement Trust have approved an increase of the Payment Percentage from 35% to 37%, with the increase to become effective on December 1, 2026.’",
+      "paymentPercentageSourceUrl": "https://www.cpf-inc.com/epi-payment-percent-change-2026",
+      "note": "Payment percentage 37% effective 2026-12-01 per the claims processor's official notice, which also states the prior rate was 35%. The tracker showed no rate from 2026-10-08 to 2026-12-25 because no current official statement was then accessible.",
+      "paymentPctEffective": "2026-12-01",
+      "paymentPctNoticePublishedAt": "2026-12-01",
+      "paymentPctConfidence": "filed"
     },
     {
       "name": "Yarway Asbestos PI Trust",
@@ -1005,7 +1006,7 @@
       "administrator": "Verus LLC",
       "court": "Bankr. D. Del.",
       "docket": "13-11025",
-      "website": "https://www.yarwayasbestostrust.com",
+      "website": "https://www.yarwaytrust.com",
       "direction": "stable",
       "reportingFrequency": "annual",
       "paymentPctEffective": "2024-05-01",
@@ -1047,7 +1048,8 @@
         }
       ],
       "paymentPctSourceStatus": "established",
-      "paymentPercentageSourceUrl": "https://apg.mfrclaims.com/assets/documents/resources/APG%20Trust%20Notice%20of%20Payment%20Percentage%20Increase%20(April%2013%202026).pdf"
+      "paymentPercentageSourceUrl": "https://apg.mfrclaims.com/assets/documents/resources/APG%20Trust%20Notice%20of%20Payment%20Percentage%20Increase%20(April%2013%202026).pdf",
+      "website": "https://apg.mfrclaims.com"
     },
     {
       "name": "NGC Bodily Injury Trust (National Gypsum)",
@@ -1065,12 +1067,13 @@
       "administrator": "Verus LLC",
       "court": "Bankr. N.D. Tex.",
       "docket": "90-37213",
-      "website": "https://www.ngcasbestostrust.com",
+      "website": "https://www.ngcbitrust.org",
       "direction": "stable",
       "reportingFrequency": "annual",
       "paymentPctEffective": "2023-01-19",
-      "paymentPctSourceStatus": "not_established",
-      "paymentPercentageSource": "A primary source URL for the recorded payment percentage has not yet been established."
+      "paymentPctSourceStatus": "established",
+      "paymentPercentageSource": "NGC Bodily Injury Trust notice: the Trustees ‘voted unanimously to increase the PSP to 45% … The PSP increase became effective January 19, 2023.’",
+      "paymentPercentageSourceUrl": "https://www.ngcbitrust.org/assets/documents/Notices/NGCBIT_Pmt_Percentage_Increase_45.pdf"
     },
     {
       "name": "Congoleum Plan Trust",
@@ -1089,7 +1092,7 @@
       "administrator": "Verus LLC",
       "court": "Bankr. D.N.J.",
       "docket": "03-51524",
-      "website": "https://www.congoleumplantrust.com",
+      "website": "https://www.congoleumtrust.com",
       "direction": "stable",
       "reportingFrequency": "annual",
       "paymentPctEffective": "2023-10-12",
@@ -1112,7 +1115,7 @@
       "cumulativePaidSourceUrl": "/manus-storage/mlc-fy2025-ar-main_353a1a96.pdf",
       "established": 2011,
       "company": "Motors Liquidation Company (General Motors)",
-      "administrator": "Verus LLC",
+      "administrator": "Claims Resolution Management Corporation (CRMC)",
       "court": "Bankr. S.D.N.Y.",
       "docket": "09-50026",
       "direction": "stable",
@@ -1124,14 +1127,15 @@
       "paymentPercentageSourceUrl": "https://www.claimsres.com/wp-content/uploads/December-3-2025-Payment-Percentage-Notice-MLC-Trust-4915-8509-0686.pdf",
       "paymentPctNoticePublishedAt": "2025-12-03",
       "paymentPctImplementationStatus": "proposed_pending_tac_fcr_consent",
-      "paymentPctImplementationNote": "The notice describes 10.3% as the payment percentage applied during the TAC/FCR consent process; if it is not adopted, supplemental payment is contemplated."
+      "paymentPctImplementationNote": "The notice describes 10.3% as the payment percentage applied during the TAC/FCR consent process; if it is not adopted, supplemental payment is contemplated.",
+      "website": "https://www.claimsres.com/documents/mlc/"
     },
     {
       "name": "ACandS Asbestos Settlement Trust",
       "netAssets": 136046285,
       "assetsAsOf": "2022-12-31",
       "assetsBasis": "assets per FY2022 annual report (secondary compilation)",
-      "paymentPercentage": 2.89,
+      "paymentPercentage": 2.43,
       "status": "active",
       "confidence": "secondary",
       "cumulativePaid": null,
@@ -1140,20 +1144,22 @@
       "note": "Trust website (acandsasbestostrust.com) posts only the FY2013 annual report (verified 2026-07-27) - 13 years stale and contains no cumulative-paid line; cumulativePaid stays null",
       "established": 2002,
       "company": "ACandS Inc.",
-      "administrator": "Verus LLC",
+      "administrator": "Verus Claims Services, LLC",
       "court": "Bankr. D. Del.",
       "docket": "02-12687",
-      "direction": "stable",
+      "direction": "down",
       "reportingFrequency": "annual",
       "paymentPctSourceStatus": "qualified",
-      "paymentPercentageSource": "ACandS ASBESTOS SETTLEMENT TRUST NOTICE (posted as \"ACandS May 2026 Notice Regarding Payment Percentage Reduction\")",
-      "paymentPercentageSourceUrl": "https://www.acandsasbestostrust.com/assets/uploadedFiles/308c0849-826e-4c47-83ba-f74daeb899d6.pdf",
-      "paymentPctNoticePublishedAt": "2026-05-11",
+      "paymentPercentageSource": "ACandS Asbestos Settlement Trust Notice dated December 16, 2026: ‘the Trustee has now determined that the payment percentage should be decreased to 2.43%. The Trustee has requested that the TAC and FCR consent to this adjustment … from today (the “Proposal Date”) forward, the Trust will begin to pay claims at the proposed 2.43%’",
+      "paymentPercentageSourceUrl": "https://www.acandsasbestostrust.com/assets/uploadedFiles/ACandS%20Trust%20Notice%20of%20Payment%20Percentage%20Reduction%20(December%2016%202026).pdf",
+      "paymentPctNoticePublishedAt": "2026-12-16",
       "paymentPctTimingStatus": "not_established",
-      "paymentPctTimingNote": "May 11, 2026 is the Proposal Date, not an adopted effective date for 2.89%.",
+      "paymentPctTimingNote": "December 16, 2026 is the Proposal Date, not an adopted effective date for 2.43%.",
       "paymentPctImplementationStatus": "proposed_pending_tac_fcr_consent",
-      "paymentPctImplementationNote": "The Trust began paying most claims at proposed 2.89% while TAC/FCR consent is pending; timely released claims retain the 3.2% rate, subject to the notice’s exceptions.",
-      "paymentPctScopeNote": "The May 2026 notice states that 2.89% is proposed and consent-pending; it preserves 3.2% for qualifying releases and separate treatment for certain court/probate approvals."
+      "paymentPctImplementationNote": "The Trust began paying claims at the proposed 2.43% on December 16, 2026 while TAC/FCR consent is pending; releases transmitted before that date (or within 30 days of receipt) are paid at 2.89%, subject to the notice’s exceptions.",
+      "paymentPctScopeNote": "The December 16, 2026 notice states that 2.43% is proposed and consent-pending; it preserves 2.89% for qualifying releases and separate treatment for certain court/probate approvals. If a higher percentage is adopted, the Trust will make supplemental payments.",
+      "paymentPctAsOf": "2026-12-16",
+      "website": "https://www.acandsasbestostrust.com"
     },
     {
       "name": "J.T. Thorpe Company Successor Trust (TX)",
@@ -1172,7 +1178,8 @@
       "court": "Bankr. S.D. Tex.",
       "docket": "02-40018",
       "direction": "stable",
-      "reportingFrequency": "annual"
+      "reportingFrequency": "annual",
+      "website": "https://thorpe.mfrclaims.com"
     },
     {
       "name": "Kaiser Gypsum Asbestos PI Trust",
@@ -1198,7 +1205,7 @@
       "administrator": "Verus LLC",
       "court": "Bankr. W.D.N.C.",
       "docket": "16-31602",
-      "website": "https://www.kaisergypsumasbestostrust.com",
+      "website": "https://www.kaisergypsumtrust.org",
       "direction": "stable",
       "reportingFrequency": "annual",
       "assetsBasisUrl": "https://www.kaisergypsumtrust.org/assets/uploadedFiles/a1e0a334-68b1-4aa1-896d-141665c68f70.pdf",
@@ -1282,7 +1289,8 @@
       "court": "Bankr. D. Md.",
       "docket": "02-54152",
       "direction": "stable",
-      "reportingFrequency": "annual"
+      "reportingFrequency": "annual",
+      "website": "https://www.porterhaydentrust.com"
     },
     {
       "name": "Raytech (Raymark) Trust",
@@ -1297,7 +1305,7 @@
       "cumulativePaidSource": null,
       "established": 1998,
       "company": "Raytech Corporation (Raymark Industries)",
-      "administrator": "Verus LLC",
+      "administrator": "Claims Processing Facility, Inc.",
       "court": "Bankr. D. Conn.",
       "docket": "89-20419",
       "direction": "stable",
@@ -1308,7 +1316,8 @@
       "paymentPctConfidence": "filed",
       "paymentPercentageSource": "Raytech Corporation Asbestos PI Settlement Trust, Notice of Pro-Rata Percentage Increase (dated 2024-11-19): with TAC and Legal Representative consent, the Trustees increased the Pro-rata Percentage to 1.35% effective November 14, 2024.",
       "paymentPercentageSourceUrl": "https://www.cpf-inc.com/api/files/media/Raytech%20Trust%20Notice%20of%20Payment%20Percentage%20Increase%2011_2024%20%284%29.pdf",
-      "note": "Pro-rata Percentage 1.35% effective 11/14/2024 per the official administrator notice dated 11/19/2024."
+      "note": "Pro-rata Percentage 1.35% effective 11/14/2024 per the official administrator notice dated 11/19/2024.",
+      "website": "https://www.cpf-inc.com/trusts/raytech-trust"
     },
     {
       "name": "Keene Creditors Trust",
@@ -1323,7 +1332,7 @@
       "cumulativePaidSource": null,
       "established": 1996,
       "company": "Keene Corporation",
-      "administrator": "Verus LLC",
+      "administrator": "Claims Processing Facility, Inc.",
       "court": "Bankr. S.D.N.Y.",
       "docket": "93-46090",
       "direction": "stable",
@@ -1334,7 +1343,8 @@
       "paymentPctConfidence": "filed",
       "paymentPercentageSource": "Keene Creditors Trust, Notice of Payment Percentage Increase (dated 2024-10-28): with Trust Advisory Committee consent, the Trustee increased the payment percentage to 1.05% effective October 24, 2024.",
       "paymentPercentageSourceUrl": "https://www.cpf-inc.com/api/files/media/Keene_Trust_Notice_of_Payment_Percentage_Increase_2024%20%284%29.pdf",
-      "note": "Payment percentage 1.05% effective 10/24/2024 per the official administrator notice dated 10/28/2024."
+      "note": "Payment percentage 1.05% effective 10/24/2024 per the official administrator notice dated 10/28/2024.",
+      "website": "https://www.cpf-inc.com/trusts/keene-trust"
     },
     {
       "name": "H.K. Porter Asbestos Trust",
@@ -1367,7 +1377,7 @@
       "netAssets": 12641969,
       "assetsAsOf": "2022-12-31",
       "assetsBasis": "assets per FY2022 annual report (secondary compilation)",
-      "paymentPercentage": 55,
+      "paymentPercentage": 35,
       "status": "active",
       "confidence": "secondary",
       "cumulativePaid": null,
@@ -1375,16 +1385,20 @@
       "cumulativePaidSource": null,
       "established": 2008,
       "company": "Christy Refractories Company LLC",
-      "administrator": "Verus LLC",
+      "administrator": "Verus Claims Services, LLC",
       "court": "Bankr. E.D. Mo.",
       "docket": "08-41019",
-      "direction": "stable",
+      "direction": "down",
       "reportingFrequency": "annual",
-      "paymentPctEffective": "2022-10-31",
-      "paymentPctSourceStatus": "conflict_unresolved",
-      "paymentPercentageSource": "Primary-source conflict unresolved; current rate not established.",
+      "paymentPctEffective": "2026-11-02",
+      "paymentPctSourceStatus": "established",
+      "paymentPercentageSource": "Christy Refractories Asbestos Personal Injury Trust, Notice Regarding Payment Percentage (posted on the trust's Resources page as updated 12-15-2026): ‘Pursuant to TDP Section 4.2, effective as of November 2, 2026, the Trust, with the consent of the Asbestos PI Trust Advisory Committee (“TAC”) and the Future Claimants’ Representative (“FCR”), set the Payment Percentage at 35%.’",
       "paymentPctHistoricalSourceUrl": "https://www.christy-trust.com/assets/uploadedFiles/785b9715-5a18-4486-80af-acbcc2c4b0cb.pdf",
-      "paymentPctHistoricalNote": "The linked January 2023 official notice records a historical 40% to 55% change, but another official procedure states that 40% is current. The conflict is unresolved, so no current-rate source mapping is shown."
+      "paymentPctAsOf": "2026-11-02",
+      "paymentPctConfidence": "filed",
+      "paymentPercentageSourceUrl": "https://www.christy-trust.com/assets/uploadedFiles/Christy%20Trust_Notice%20regarding%20Payment%20Percentage%20(12-15-2026)%20(1).pdf",
+      "website": "https://www.christy-trust.com",
+      "note": "Payment percentage 35% effective 2026-11-02 (TAC/FCR consent) per the trust's notice; the prior 55% ran from 2022-10-31. Separately, an April 17, 2026 trust notice describes a Limited Liquidity Period through 2026-12-31 in which qualifying claimants are paid 50% of the post-percentage amount, with the balance expected in January 2027."
     },
     {
       "name": "A-Best Products Asbestos Trust",
@@ -1409,7 +1423,8 @@
       "paymentPctAvailabilityNote": "The latest official document located (2020) announced the Trustee's intended action to reduce the payment percentage from 21% to 18% on or about September 1, 2020; it is not a post-effective implementation confirmation, and no later official implementation notice or current rate statement was found. No rate is inferred.",
       "paymentPercentageSource": "A-Best Asbestos Settlement Trust, Notice of Trustee Action to Adjust Payment Percentage (2020): notice of intended action to decrease 21% to 18% effective on or about September 1, 2020, subject to a written-response process; not a post-effective confirmation.",
       "paymentPercentageSourceUrl": "https://www.abestasbestostrust.com/assets/documents/resources/Notice-of-Trustee-Action-to-Reduce-Payment-Percentage-2020.pdf",
-      "note": "Current payment percentage not publicly reported. The previously displayed 18% came from a 2020 notice of intended Trustee action (21% to 18% on or about 9/1/2020), not a post-effective implementation confirmation."
+      "note": "Current payment percentage not publicly reported. The previously displayed 18% came from a 2020 notice of intended Trustee action (21% to 18% on or about 9/1/2020), not a post-effective implementation confirmation.",
+      "website": "https://www.abestasbestostrust.com"
     },
     {
       "name": "ARTRA 524(g) Asbestos Trust",
@@ -1434,7 +1449,8 @@
       "administrator": "Verus Claims Services",
       "direction": "up",
       "reportingFrequency": "annual",
-      "added": "2026-08-12"
+      "added": "2026-08-12",
+      "website": "https://www.artratrust.com"
     },
     {
       "name": "Rapid-American Asbestos PI Trust",
@@ -1444,17 +1460,18 @@
       "paymentPercentage": null,
       "status": "closed",
       "confidence": "filed",
-      "note": "Stopped accepting claims 6/6/2025, depleted; liquidating trust established Nov 2022; excluded from floor sum",
+      "note": "Liquidating trust, closed to new claims: the Trust Filing Deadline was November 28, 2023, and the deadline to return releases was June 6, 2025 (August 6, 2025 with an approved extension), per the trust's own notices. No final pro-rata percentage or termination notice has been located.",
       "cumulativePaid": null,
       "cumulativePaidAsOf": null,
       "cumulativePaidSource": null,
       "established": 2013,
       "company": "Rapid-American Corporation",
-      "administrator": "Verus LLC",
+      "administrator": "DCPF",
       "court": "Bankr. S.D.N.Y.",
       "docket": "13-10687",
       "direction": "stable",
-      "reportingFrequency": "annual"
+      "reportingFrequency": "annual",
+      "website": "https://www.rapidamericanasbestostrust.com"
     },
     {
       "name": "A & I Corporation Asbestos Bodily Injury Trust",
@@ -1462,15 +1479,17 @@
       "assetsAsOf": null,
       "paymentPercentage": null,
       "paymentPctAsOf": "2026-06-07",
-      "status": "active",
+      "status": "closed",
       "confidence": "secondary",
-      "note": "Current payment-rate field remains unreported. HISTORICAL FINAL DISTRIBUTION ONLY (not a current rate): 8.46% prorated final distribution on 7/8/2020 after funds were exhausted, per the official 9/1/2020 Notice Regarding Final Payments. Dissolution trust under West Virginia state-court supervision — NOT a 524(g) bankruptcy trust; it paid Scheduled Payments per disease class. The spreadsheet's '1' is not a percentage.",
+      "note": "Funds exhausted. The Trustee's September 1, 2020 notice states that a Petition to Terminate the Trust upon Exhaustion of Funds was filed May 9, 2019 and that the final claims distribution was made July 8, 2020, prorated at 8.46%; claims were paid at 100% of liquidated value before that. Formal court termination has not been located.",
       "evidence": "CORRECTED after an initial CDX query wrongly returned zero captures; a retry found captures through 2026-06-07. The official trust site (Wayback capture 2026-06-07) describes an operating trust and — importantly — one that is NOT a bankruptcy 524(g) trust: \"The A&I Corporation Asbestos Bodily Injury",
       "sourceUrl": "https://web.archive.org/web/20260607234806id_/https://www.aisettlement.com/",
       "sourceType": "official_trust_website",
       "added": "2026-08-12",
       "paymentPctHistoricalNote": "Historical final distribution — not an operating payment rate: after the Trust reported its funds were exhausted, the final claims distribution on July 8, 2020 prorated remaining valid claims at 8.46% (official Notice Regarding Final Payments, September 1, 2020). Claims had previously been paid at 100% of liquidated value.",
-      "paymentPctHistoricalSourceUrl": "https://www.aisettlement.com/assets/documents/resources/AI-Notice-re-final-payments.pdf"
+      "paymentPctHistoricalSourceUrl": "https://www.aisettlement.com/assets/documents/resources/AI-Notice-re-final-payments.pdf",
+      "administrator": "Verus Claims Services, LLC",
+      "website": "https://www.aisettlement.com"
     },
     {
       "name": "Burns and Roe Personal Injury Settlement Trust",
@@ -1490,7 +1509,9 @@
       "paymentPctConfidence": "filed",
       "paymentPercentageSource": "Burns and Roe Asbestos PI Settlement Trust, Payment Percentage Adjustment (dated 2024-03-13): with Future Claimants' Representative and Trust Advisory Committee consent, the Trustee adjusted the Payment Percentage to 36.87% effective March 13, 2024.",
       "paymentPercentageSourceUrl": "https://www.burnsandroetrust.com/assets/uploadedFiles/ca37d73b-c3d2-4897-9201-607bce86df54.pdf",
-      "paymentPctScopeNote": "36.87% applies generally to Trust Claims. Exception: Disease Level I cash-discount claims are excluded from the payment percentage and are paid at Scheduled Value."
+      "paymentPctScopeNote": "36.87% applies generally to Trust Claims. Exception: Disease Level I cash-discount claims are excluded from the payment percentage and are paid at Scheduled Value.",
+      "website": "https://www.burnsandroetrust.com",
+      "administrator": "Verus Claims Services, LLC"
     },
     {
       "name": "C.E. Thurston & Sons Asbestos Trust",
@@ -1508,16 +1529,18 @@
       "evidence": "Administrator Claims Resolution Management Corp maintains a live documents page for the trust (fetched 2026-08-12), including a \"Representatives of Thurston Trust\" sheet updated 03/16/2026 naming Trustee Mark M. Gleason and Director C. Scott Hymes. Current claim forms, TDP Revision 1b and an approve",
       "sourceUrl": "https://www.claimsres.com/documents/c-e-thurston/",
       "sourceType": "official_trust_administrator",
-      "added": "2026-08-12"
+      "added": "2026-08-12",
+      "website": "https://www.thurstonasbestostrust.com",
+      "administrator": "Claims Resolution Management Corporation (CRMC)"
     },
     {
       "name": "Duro Dyne Asbestos Personal Injury Trust",
-      "netAssets": null,
-      "assetsAsOf": null,
+      "netAssets": 47154461,
+      "assetsAsOf": "2024-12-31",
       "paymentPercentage": 20,
       "paymentPctAsOf": "2026-07-10",
       "status": "active",
-      "confidence": "secondary",
+      "confidence": "filed",
       "note": "Track as ACTIVE (open to claims since 2021-09-20). Current applied rate 20% per the official 7/10/2026 notice; 40% is proposed only and is not published as the operating rate. The earlier HTML-commented 28.4% remains unpublished and unused.",
       "evidence": "CORRECTED after an initial CDX query wrongly returned zero captures; a retry found a 2021-11-30 capture. The official trust site states: \"The Trust began accepting claims on 09/20/2021. A $50 filing fee is required for ALL claims.\" Administered by MFR Claims Processing, Newtown PA. This supersedes t",
       "sourceUrl": "https://web.archive.org/web/20211130144422id_/http://durodyneasbestostrust.com/",
@@ -1527,11 +1550,16 @@
       "paymentPctConfidence": "filed",
       "paymentPercentageSource": "Duro Dyne Asbestos PI Trust, Notice Regarding Payment Percentage (dated 2026-07-10): the Payment Percentage currently applied to claims paid by the Trust is 20%; the Trustee is reconsidering it under TDP §4.3 and the proposed Payment Percentage is 40%, subject to TAC and Future Claimants' Representative consent under TDP §4.2.",
       "paymentPercentageSourceUrl": "https://durodyne.mfrclaims.com/assets/documents/resources/DuroDyne_Notice%20Regarding%20Payment%20Percentage%20%287-10-2026%29.pdf",
-      "paymentPctScopeNote": "20% is the current rate applied to paid claims. 40% is only a proposed rate under reconsideration (requires TAC and Future Claimants' Representative consent) and is not the operating rate."
+      "paymentPctScopeNote": "20% is the current rate applied to paid claims. 40% is only a proposed rate under reconsideration (requires TAC and Future Claimants' Representative consent) and is not the operating rate.",
+      "assetsBasis": "net claimants' equity, audited special-purpose statement, FY2024 annual report, Bankr. D.N.J. 18-27963 Doc 1473, filed 04/28/2025, p. 13 of 23; the FY2025 report (Doc 1475, filed 2026-04-27) was not retrievable without PACER",
+      "assetsBasisUrl": "https://storage.courtlistener.com/recap/gov.uscourts.njb.1025673/gov.uscourts.njb.1025673.1473.0.pdf",
+      "netAssetsConfidence": "filed",
+      "administrator": "Verus Claims Services, LLC",
+      "website": "https://durodyne.mfrclaims.com"
     },
     {
       "name": "Leslie Controls, Inc. Asbestos Personal Injury Trust",
-      "netAssets": 63969328,
+      "netAssets": 61972844,
       "assetsAsOf": "2025-12-31",
       "assetsBasis": "net claimants' equity, audited special-purpose statement, FY2025 financial statements, Bankr. D. Del. 10-12199 (CSS) Doc 825, filed 04/20/2026, Statement of Net Claimants' Equity p. 4",
       "assetsBasisUrl": "https://leslie.mfrclaims.com/assets/documents/resources/LESLIE%20CONTROLS%20TRUST_Annual%20_Report_2025.pdf",
@@ -1544,11 +1572,13 @@
       "paymentPctConfidence": "filed",
       "paymentPercentageSource": "Leslie Controls, Inc. Asbestos Personal Injury Trust, ‘Notice Regarding Payment Percentage’ (2025-07-14): effective with the July 2025 payment of claims, the percentage increased from 5.0% to 6.25%; the notice describes supplemental payments for prior 5.0% payments as soon as practicable.",
       "paymentPercentageSourceUrl": "https://leslie.mfrclaims.com/assets/documents/resources/Notice%20regarding%20Payment%20Percentage%20%287-14-25%29.pdf",
-      "note": "FY2025 filed financial statements report $63,969,328 in net claimants' equity as of 12/31/2025 (Doc 825, Statement of Net Claimants' Equity p. 4). Payment percentage is 6.25% under the trust's July 14, 2025 official notice; no exact calendar effective day is stated beyond the July 2025 payment cycle.",
+      "note": "FY2025 filed financial statements report $61,972,844 in net claimants' equity as of 12/31/2025 (Doc 825, Statement of Net Claimants' Equity p. 4); $63,969,328 is the same statement's 12/31/2024 comparative and was published here in error from 2026-09-24 until corrected 2026-12-25. Payment percentage is 6.25% under the trust's July 14, 2025 official notice; no exact calendar effective day is stated beyond the July 2025 payment cycle.",
       "evidence": "Officially posted court-filed FY2025 financial statements, Bankr. D. Del. Case 10-12199 (CSS), Doc 825, filed 2026-04-20. The audited Statement of Net Claimants' Equity reports $63,969,328 as of 2025-12-31. The Trust's own 2025-07-14 notice states that the payment percentage increased from 5.0% to 6.25% effective with the July 2025 payment of claims.",
       "sourceUrl": "https://leslie.mfrclaims.com/assets/documents/resources/LESLIE%20CONTROLS%20TRUST_Annual%20_Report_2025.pdf",
       "sourceType": "court_filed_document",
-      "added": "2026-08-12"
+      "added": "2026-08-12",
+      "administrator": "Verus Claims Services, LLC",
+      "website": "https://leslie.mfrclaims.com"
     },
     {
       "name": "ABB Lummus Global Inc. 524(g) Asbestos PI Trust",
@@ -1566,7 +1596,9 @@
       "added": "2026-08-12",
       "paymentPctSourceStatus": "established",
       "paymentPercentageSource": "Notice Regarding Payment Percentage – ABB Lummus Global Inc. 524(g) Asbestos PI Trust (listed on the trust's Notices page as 'Notice Regarding Trust Payment Percentage 01-22-2024')",
-      "paymentPercentageSourceUrl": "https://www.abblummustrust.org/assets/uploadedFiles/34ed7cf8-61ba-464b-93fc-9851a0670df7.pdf"
+      "paymentPercentageSourceUrl": "https://www.abblummustrust.org/assets/uploadedFiles/34ed7cf8-61ba-464b-93fc-9851a0670df7.pdf",
+      "website": "https://www.abblummustrust.org",
+      "administrator": "Verus Claims Services, LLC"
     },
     {
       "name": "Shook & Fletcher Asbestos Settlement Trust",
@@ -1578,13 +1610,17 @@
       "paymentPctAsOf": "2025-05-30",
       "status": "active",
       "confidence": "secondary",
-      "note": "Track as ACTIVE at 58% as of 2025-05-30 (notice posted 2025-05-30; PDF filename dated 250602). Spreadsheet's 50% is superseded. Flag that the figure was read from the page image, not a text layer.",
+      "note": "58% effective immediately on 2025-05-30 per the trust's notice (text verified 2026-12-25); claims are processed by CRMC. No annual report or financial statement has been located.",
       "evidence": "Administrator CRMC posted \"Shook & Fletcher Asbestos Settlement Trust May 21, 2026 Notice to Claimants and Claimants' Counsel of Amended Section 5.4\" — an announcement dated within three months of retrieval. The trust's Notice to Claimants and Claimants' Counsel dated May 30, 2025 is headed \"Payment",
       "sourceUrl": "https://www.claimsres.com/wp-content/uploads/SHK-payment-notice-250602.pdf",
       "sourceType": "official_trust_administrator",
       "added": "2026-08-12",
-      "paymentPctSourceStatus": "not_established",
-      "paymentPercentageSource": "A primary source URL for the recorded payment percentage has not yet been established."
+      "paymentPctSourceStatus": "established",
+      "paymentPercentageSource": "Shook & Fletcher Asbestos Settlement Trust, Notice to Claimants and Claimants’ Counsel dated May 30, 2025: ‘Effective immediately, the Trustee, with the consent of the Trust Advisory Committee (the TAC) and the Futures Representative (the FR) … has increased the payment percentage from 50% to 58%.’",
+      "paymentPctEffective": "2025-05-30",
+      "paymentPercentageSourceUrl": "https://www.claimsres.com/wp-content/uploads/SHK-payment-notice-250602.pdf",
+      "website": "https://www.claimsres.com/documents/shook-fletcher/",
+      "administrator": "Claims Resolution Management Corporation (CRMC)"
     },
     {
       "name": "Brauer 524(g) Asbestos Trust (Brauer Supply Company)",
@@ -1602,17 +1638,19 @@
       "paymentPctEffective": "2023-04-01",
       "paymentPctConfidence": "filed",
       "paymentPercentageSource": "Brauer 524(g) Asbestos Trust, Resolution of the Trustee, Trust Advisory Committee, and Futures Representative: payment percentage set at 9.5% effective April 1, 2023.",
-      "paymentPercentageSourceUrl": "https://www.brauertrust.com/assets/uploadedFiles/a661c741-38a2-4760-bc79-6876c8b169fd.pdf"
+      "paymentPercentageSourceUrl": "https://www.brauertrust.com/assets/uploadedFiles/a661c741-38a2-4760-bc79-6876c8b169fd.pdf",
+      "website": "https://www.brauertrust.com",
+      "administrator": "Verus Claims Services, LLC"
     },
     {
       "name": "T H Agriculture & Nutrition, L.L.C. Asbestos Personal Injury Trust (THAN)",
-      "netAssets": null,
-      "assetsAsOf": null,
+      "netAssets": 233635441,
+      "assetsAsOf": "2024-12-31",
       "paymentPercentage": 16.3,
       "paymentPctAsOf": "2026-09-01",
       "status": "active",
       "confidence": "filed",
-      "note": "Payment Percentage for FIFO Payment Queue claims increased from 15% (as of 2020-04-22) to 16.3% effective 9/1/2026 per the Trust's official notice; prior 15% payments receive supplemental payments under TDP §4.3. FY2023 is the newest annual report posted; pull FY2024/FY2025 from the SDNY docket for current net assets.",
+      "note": "Payment Percentage for FIFO Payment Queue claims increased from 15% (as of 2020-04-22) to 16.3% effective 9/1/2026 per the Trust's official notice; prior 15% payments receive supplemental payments under TDP §4.3. The FY2024 report (Doc 667-1) is the newest posted on the trust's site and supplies the net-assets figure; the FY2025 exhibit (Doc 668-1) is docketed but not freely retrievable.",
       "evidence": "Official trust site live as of the 2026-01-13 Wayback capture. The court-filed FY2023 annual report (Bankr. S.D.N.Y., Case No. 08-14692 (REG), Doc 666, filed 04/30/24) confirms the trust's separate identity and origin: \"On November 24, 2008, T H Agriculture & Nutrition, L.L.C. ... filed a petition f",
       "sourceUrl": "https://web.archive.org/web/20260113070233id_/https://www.thanasbestostrust.com/assets/uploadedFiles/751077d8-fd36-48bf-9a79-e817980e6975.pdf",
       "sourceType": "court_filed_document",
@@ -1623,7 +1661,12 @@
       "paymentPercentageSourceUrl": "https://www.thanasbestostrust.com/assets/uploadedFiles/ff70ae1e-c348-4494-81d4-790125ea7b4d.pdf",
       "paymentPctScopeNote": "16.3% applies to claims in the FIFO Payment Queue, effective September 1, 2026. Claims previously paid at the prior 15% Payment Percentage receive supplemental payments under TDP §4.3.",
       "commonName": "TH",
-      "shortName": "THAN Asbestos Trust"
+      "shortName": "THAN Asbestos Trust",
+      "assetsBasis": "net claimants' equity, audited special-purpose statement, FY2024 financial statements, Bankr. S.D.N.Y. 08-14692 Doc 667-1, filed 04/29/2025, Exhibit A p. 6 of 16; the FY2025 exhibit (Doc 668-1, filed 2026-04-29) was not retrievable without PACER",
+      "assetsBasisUrl": "https://www.thanasbestostrust.com/assets/uploadedFiles/26cdf035-dd56-4d0b-8e8d-f60873ed9ece.pdf",
+      "netAssetsConfidence": "filed",
+      "administrator": "Verus Claims Services, LLC",
+      "website": "https://www.thanasbestostrust.com"
     },
     {
       "name": "United States Mineral Products Company Asbestos PI Settlement Trust",
@@ -1642,7 +1685,9 @@
       "paymentPercentageSource": "Notice of Payment Percentage Increase – Trustees of the United States Mineral Products Company Asbestos Personal Injury Settlement Trust",
       "paymentPercentageSourceUrl": "https://www.usmineraltrust.com/assets/uploadedFiles/52425ec6-8db4-490d-902e-a643e4b50707.pdf",
       "paymentPctHistoricalSourceUrl": "https://www.usmineraltrust.com/assets/uploadedFiles/52425ec6-8db4-490d-902e-a643e4b50707.pdf",
-      "paymentPctHistoricalNote": "The linked official document establishes a historical payment-rate event but does not independently establish the trust’s current payment percentage."
+      "paymentPctHistoricalNote": "The linked official document establishes a historical payment-rate event but does not independently establish the trust’s current payment percentage.",
+      "website": "https://www.usmineraltrust.com",
+      "administrator": "Verus Claims Services, LLC"
     },
     {
       "name": "Hercules Chemical Co. Asbestos Settlement Trust",
@@ -1665,41 +1710,133 @@
       "paymentPctEffective": "2022-10-17",
       "note": "2.0% effective 10/17/2022 per trust site (research corpus dim08; hercules.mfrclaims.com).",
       "added": "2026-08-16",
-      "paymentPctSourceStatus": "historical_only",
-      "paymentPercentageSource": "Resolution of the Hercules Chemical Company, Inc. Asbestos Trust (file \"Resolution re Adjustment of Payment Percentage.pdf\"; site label \"Letter from Trustee regarding Payment Percentage Change (10/17/2022)\")",
-      "paymentPercentageSourceUrl": "https://hercules.mfrclaims.com/assets/documents/resources/Resolution%20re%20Adjustment%20of%20Payment%20Percentage.pdf",
+      "paymentPctSourceStatus": "established",
+      "paymentPercentageSource": "Hercules Chemical Company, Inc. Asbestos Trust homepage (loaded 2026-12-25): ‘Current Payment Percentage is 2.0% - Effective 10/17/2022’",
+      "paymentPercentageSourceUrl": "https://hercules.mfrclaims.com/",
       "paymentPctHistoricalSourceUrl": "https://hercules.mfrclaims.com/assets/documents/resources/Resolution%20re%20Adjustment%20of%20Payment%20Percentage.pdf",
-      "paymentPctHistoricalNote": "The linked official document establishes a historical payment-rate event but does not independently establish the trust’s current payment percentage."
+      "website": "https://hercules.mfrclaims.com"
     },
     {
       "name": "United Gilsonite (UGL) Asbestos PI Trust",
-      "netAssets": 16044821,
-      "assetsAsOf": "2022-12-31",
-      "assetsBasis": "assets per FY2022 annual report (secondary compilation, research corpus dim08)",
+      "netAssets": 12880342,
+      "assetsAsOf": "2025-12-31",
+      "assetsBasis": "net claimants' equity, audited special-purpose statement, FY2025 annual report and financial statements, Bankr. M.D. Pa. 5:11-bk-02032 Doc 2418-1, filed 04/21/2026",
       "paymentPercentage": 3.35,
       "status": "active",
-      "confidence": "secondary",
+      "confidence": "filed",
       "cumulativePaid": null,
       "cumulativePaidAsOf": null,
       "cumulativePaidSource": null,
       "established": null,
       "company": "United Gilsonite Laboratories",
-      "administrator": "Verus LLC",
+      "administrator": "Claims Processing Facility, Inc.",
       "court": null,
       "docket": null,
       "direction": "stable",
       "reportingFrequency": "annual",
       "paymentPctEffective": "2024-04-11",
-      "note": "3.35% effective 2024-04-11 for standard claims; 11% for released claims (research corpus dim08; ugltrust.com).",
+      "note": "3.35% effective 2024-04-11 for standard claims, restated in the filed FY2025 annual report; 11% for released claims (ugltrust.com).",
       "added": "2026-08-16",
-      "paymentPctSourceStatus": "historical_only",
-      "paymentPercentageSource": "Notice Regarding Payment Percentage – United Gilsonite Laboratories Asbestos Personal Injury Trust",
-      "paymentPercentageSourceUrl": "https://www.ugltrust.com/documents/UGL-Trust-Notice-Regarding-Payment-Percentage-9-26-2024.pdf",
+      "paymentPctSourceStatus": "established",
+      "paymentPercentageSource": "United Gilsonite Laboratories Asbestos Personal Injury Trust, FY2025 Annual Report and Financial Statements (M.D. Pa. 5:11-bk-02032 Doc 2418-1, filed 2026-04-21), Note 1: ‘Effective April 11, 2024, the Trust, with the consent of the Trust Advisory Committee and the Future Claimants' Representative, set the Payment Percentage at 3.35%.’",
+      "paymentPercentageSourceUrl": "https://www.ugltrust.com/documents/UGL-Trust-Annual-Report-and-Financial-Statements-2025-filed.pdf",
       "paymentPctHistoricalSourceUrl": "https://www.ugltrust.com/documents/UGL-Trust-Notice-Regarding-Payment-Percentage-9-26-2024.pdf",
-      "paymentPctHistoricalNote": "The linked official document establishes a historical payment-rate event but does not independently establish the trust’s current payment percentage."
+      "assetsBasisUrl": "https://www.ugltrust.com/documents/UGL-Trust-Annual-Report-and-Financial-Statements-2025-filed.pdf",
+      "netAssetsConfidence": "filed",
+      "website": "https://www.ugltrust.com"
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-25",
+      "type": "correction",
+      "trust": "Leslie Controls, Inc. Asbestos Personal Injury Trust",
+      "detail": "Net claimants' equity corrected from $63,969,328 to $61,972,844 as of 2025-12-31. The earlier value was the 12/31/2024 comparative column of the same statement ('Net claimants' equity | $ 61,972,844 | $ 63,969,328'; 'Beginning of year | 63,969,328 … End of year | $ 61,972,844').",
+      "source": "Leslie Controls, Inc. Asbestos PI Trust FY2025 special-purpose financial statements, Bankr. D. Del. 10-12199 Doc 825 (filed 2026-04-20)",
+      "sourceUrl": "https://leslie.mfrclaims.com/assets/documents/resources/LESLIE%20CONTROLS%20TRUST_Annual%20_Report_2025.pdf",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "annual_report",
+      "trust": "United Gilsonite (UGL) Asbestos PI Trust",
+      "detail": "Net claimants' equity updated from $16,044,821 (FY2022, secondary compilation) to $12,880,342 as of 2025-12-31 from the filed FY2025 statements ('Net claimants' equity | $ 12,880,342 | $ 13,417,491'). The same report restates the 3.35% payment percentage effective April 11, 2024. Claims administrator corrected to Claims Processing Facility, Inc.",
+      "source": "UGL Asbestos PI Trust FY2025 Annual Report and Financial Statements, Bankr. M.D. Pa. 5:11-bk-02032 Doc 2418-1 (filed 2026-04-21)",
+      "sourceUrl": "https://www.ugltrust.com/documents/UGL-Trust-Annual-Report-and-Financial-Statements-2025-filed.pdf",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "financial_report",
+      "trust": "T H Agriculture & Nutrition, L.L.C. Asbestos Personal Injury Trust (THAN)",
+      "detail": "Added $233,635,441 in audited net claimants' equity as of 2024-12-31 ('Net claimants' equity | $ 233,635,441 | $ 239,233,232'). This is the newest report posted on the trust's own site; the FY2025 exhibit is docketed (Doc 668-1) but PACER-only.",
+      "source": "T H Agriculture & Nutrition, L.L.C. Asbestos PI Trust FY2024 special-purpose financial statements, Bankr. S.D.N.Y. 08-14692 Doc 667-1 (filed 2025-04-29)",
+      "sourceUrl": "https://www.thanasbestostrust.com/assets/uploadedFiles/26cdf035-dd56-4d0b-8e8d-f60873ed9ece.pdf",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "financial_report",
+      "trust": "Duro Dyne Asbestos Personal Injury Trust",
+      "detail": "Added $47,154,461 in audited net claimants' equity as of 2024-12-31 ('Net claimants' equity | $ 47,154,461 | $ 45,296,340'). The FY2025 report is docketed (Doc 1475) but PACER-only.",
+      "source": "Duro Dyne Asbestos PI Trust FY2024 Annual Report, Bankr. D.N.J. 18-27963 Doc 1473 (filed 2025-04-28)",
+      "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.njb.1025673/gov.uscourts.njb.1025673.1473.0.pdf",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "payment_percentage_change",
+      "trust": "ACandS Asbestos Settlement Trust",
+      "detail": "Proposed interim payment percentage reduced from 2.89% to 2.43%. The Trust pays at 2.43% from the December 16, 2026 Proposal Date while TAC/FCR consent is pending; it follows the Trustee's October 20, 2026 reconsideration notice.",
+      "source": "ACandS Asbestos Settlement Trust, Notice dated December 16, 2026",
+      "sourceUrl": "https://www.acandsasbestostrust.com/assets/uploadedFiles/ACandS%20Trust%20Notice%20of%20Payment%20Percentage%20Reduction%20(December%2016%202026).pdf",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "payment_percentage_change",
+      "trust": "Eagle-Picher Industries PI Settlement Trust",
+      "detail": "Payment percentage recorded at 37%, effective December 1, 2026 (increase from 35% per the notice). The record previously showed no publicly reported rate.",
+      "source": "Claims Processing Facility, Inc., EPI Payment Percent Change 2026 (posted 2026-12-01)",
+      "sourceUrl": "https://www.cpf-inc.com/epi-payment-percent-change-2026",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "percentage_cut",
+      "trust": "Christy Refractories Asbestos PI Trust",
+      "detail": "Payment percentage reduced from 55% to 35%, effective November 2, 2026, with TAC and FCR consent. This also resolves the record's earlier 'primary-source conflict' flag.",
+      "source": "Christy Refractories Asbestos PI Trust, Notice Regarding Payment Percentage (updated 2026-12-15)",
+      "sourceUrl": "https://www.christy-trust.com/assets/uploadedFiles/Christy%20Trust_Notice%20regarding%20Payment%20Percentage%20(12-15-2026)%20(1).pdf",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "closure",
+      "trust": "A & I Corporation Asbestos Bodily Injury Trust",
+      "detail": "Status corrected from active to closed. The Trustee's notice states: ‘the Trustee filed a Petition to Terminate the Trust upon Exhaustion of Funds on May 9, 2019. By the time of the final claims distribution on July 8, 2020, it was necessary to prorate the remaining valid claims. This resulted in the percentage paid to each claimant of 8.46%.’",
+      "source": "A&I Corporation Asbestos Bodily Injury Trust, Notice Regarding Final Payments (2020-09-01)",
+      "sourceUrl": "https://www.aisettlement.com/assets/documents/resources/AI-Notice-re-final-payments.pdf",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "correction",
+      "trust": "Multiple trusts — official website links",
+      "detail": "Official-website links corrected or added after loading each site on 2026-12-25. Several published links did not resolve, one led to a parked placeholder (Combustion Engineering), and one led to a law firm's marketing site (Quigley). NARCO Asbestos Trust: https://www.narcotrust.com → https://www.narcoasbestostrust.org; API, Inc. Asbestos Settlement Trust: none → https://apiincasbestossettlementtrust.com; Maremont Asbestos PI Trust: https://www.maremontasbestostrust.com → https://maremont.mfrclaims.com; Bondex (Specialty Products Holding Corp.) Trust: https://www.bondexasbestostrust.com → https://www.cpf-inc.com/trusts/bondex-trust; Quigley Company Asbestos PI Trust: https://www.quigleyasbestostrust.com → https://www.quigleytrust.com; Combustion Engineering 524(g) Asbestos PI Trust: https://www.cetrust.com → https://www.cetrust.org; G-I Holdings (GAF) Asbestos PI Settlement Trust: https://www.giasbestostrust.com → https://www.g-itrust.com; Yarway Asbestos PI Trust: https://www.yarwayasbestostrust.com → https://www.yarwaytrust.com; A.P. Green (APG) Asbestos Trust: none → https://apg.mfrclaims.com; NGC Bodily Injury Trust (National Gypsum): https://www.ngcasbestostrust.com → https://www.ngcbitrust.org; Congoleum Plan Trust: https://www.congoleumplantrust.com → https://www.congoleumtrust.com; Motors Liquidation Co. (GM) Asbestos PI Trust: none → https://www.claimsres.com/documents/mlc/; Kaiser Gypsum Asbestos PI Trust: https://www.kaisergypsumasbestostrust.com → https://www.kaisergypsumtrust.org; ARTRA 524(g) Asbestos Trust: none → https://www.artratrust.com; Burns and Roe Personal Injury Settlement Trust: none → https://www.burnsandroetrust.com; ABB Lummus Global Inc. 524(g) Asbestos PI Trust: none → https://www.abblummustrust.org; Brauer 524(g) Asbestos Trust (Brauer Supply Company): none → https://www.brauertrust.com; United States Mineral Products Company Asbestos PI Settlement Trust: none → https://www.usmineraltrust.com; Hercules Chemical Co. Asbestos Settlement Trust: none → https://hercules.mfrclaims.com; Fuller-Austin Asbestos Settlement Trust: none → https://www.fulleraustintrust.org; Eagle-Picher Industries PI Settlement Trust: https://www.eaglepicherasbestostrust.com → https://www.cpf-inc.com/trusts/epi-trust; J.T. Thorpe Company Successor Trust (TX): none → https://thorpe.mfrclaims.com; Porter Hayden Bodily Injury Trust: none → https://www.porterhaydentrust.com; Raytech (Raymark) Trust: none → https://www.cpf-inc.com/trusts/raytech-trust; Keene Creditors Trust: none → https://www.cpf-inc.com/trusts/keene-trust; A-Best Products Asbestos Trust: none → https://www.abestasbestostrust.com; Rapid-American Asbestos PI Trust: none → https://www.rapidamericanasbestostrust.com; C.E. Thurston & Sons Asbestos Trust: none → https://www.thurstonasbestostrust.com; Shook & Fletcher Asbestos Settlement Trust: none → https://www.claimsres.com/documents/shook-fletcher/.",
+      "source": "Each trust's or claims processor's own website, loaded 2026-12-25",
+      "sourceUrl": "https://verusllc.com/active-engagement/",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "correction",
+      "trust": "Multiple trusts — claims administrator",
+      "detail": "Claims-administrator field corrected or added from each trust's or processor's own contact page: API, Inc. Asbestos Settlement Trust: DCPF → A.P.I., Inc. Asbestos Settlement Trust (processed by the Trustee); Flintkote Asbestos Trust: Verus LLC → DCPF; Paddock Enterprises (Owens-Illinois) Asbestos Trust: Verus LLC → DCPF; Bondex (Specialty Products Holding Corp.) Trust: Verus LLC → Claims Processing Facility, Inc.; Motors Liquidation Co. (GM) Asbestos PI Trust: Verus LLC → Claims Resolution Management Corporation (CRMC); Manville Personal Injury Settlement Trust: Manville Trust (self-administered) → Claims Resolution Management Corporation (CRMC); Burns and Roe Personal Injury Settlement Trust: none → Verus Claims Services, LLC; ABB Lummus Global Inc. 524(g) Asbestos PI Trust: none → Verus Claims Services, LLC; Brauer 524(g) Asbestos Trust (Brauer Supply Company): none → Verus Claims Services, LLC; United States Mineral Products Company Asbestos PI Settlement Trust: none → Verus Claims Services, LLC; Western Asbestos Settlement Trust: CPF → Self-administered (shared Reno, NV trust office); Thorpe Insulation Company Asbestos Settlement Trust: CPF → Self-administered (shared Reno, NV trust office); Plant Asbestos Settlement Trust: CPF → Self-administered (shared Reno, NV trust office); J.T. Thorpe Settlement Trust (CA): CPF → Self-administered (shared Reno, NV trust office); Fuller-Austin Asbestos Settlement Trust: CPF → Verus Claims Services, LLC; Raytech (Raymark) Trust: Verus LLC → Claims Processing Facility, Inc.; Keene Creditors Trust: Verus LLC → Claims Processing Facility, Inc.; Rapid-American Asbestos PI Trust: Verus LLC → DCPF; C.E. Thurston & Sons Asbestos Trust: none → Claims Resolution Management Corporation (CRMC); Shook & Fletcher Asbestos Settlement Trust: none → Claims Resolution Management Corporation (CRMC).",
+      "source": "Trust and claims-processor contact pages, loaded 2026-12-25",
+      "sourceUrl": "https://www.cpf-inc.com/",
+      "confidence": "primary"
+    },
     {
       "date": "2026-10-08",
       "type": "payment_percentage_change",

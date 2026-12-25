@@ -287,9 +287,7 @@ export default function TrustDetail() {
         administrator: (jsonTrust as any)?.administrator ?? dbTrust?.administrator ?? null,
         court: (jsonTrust as any)?.court ?? dbTrust?.court ?? null,
         docket: (jsonTrust as any)?.docket ?? dbTrust?.docket ?? null,
-        website: jsonTrust.name === "W.R. Grace Asbestos PI Trust"
-          ? (jsonTrust as any)?.website ?? null
-          : dbTrust?.website ?? (jsonTrust as any)?.website ?? null,
+        website: (jsonTrust as any)?.website ?? dbTrust?.website ?? null,
         scheduledValues: (jsonTrust as any)?.scheduledValues ?? null,
         hasDiseaseLevelScheduledValueMatrix: (jsonTrust as any)?.hasDiseaseLevelScheduledValueMatrix ?? null,
         paymentPercentageBasisLabel: (jsonTrust as any)?.paymentPercentageBasisLabel ?? null,

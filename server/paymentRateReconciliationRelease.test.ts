@@ -56,7 +56,13 @@ describe("2026-10-08 bounded payment-rate reconciliation release", () => {
     expect(ai.paymentPctHistoricalNote).toContain("not an operating payment rate");
     expect(ai.paymentPctHistoricalNote).toContain("8.46%");
 
-    for (const name of ["Eagle-Picher Industries PI Settlement Trust", "A-Best Products Asbestos Trust"]) {
+    // Eagle-Picher's rate was restored on 2026-12-25 from the processor's December 1, 2026 notice.
+    const eaglePicher = trust("Eagle-Picher Industries PI Settlement Trust");
+    expect(eaglePicher.paymentPercentage).toBe(37);
+    expect(eaglePicher.paymentPctEffective).toBe("2026-12-01");
+    expect(eaglePicher.paymentPercentageSourceUrl).toBe("https://www.cpf-inc.com/epi-payment-percent-change-2026");
+
+    for (const name of ["A-Best Products Asbestos Trust"]) {
       const t = trust(name);
       expect(t.paymentPercentage).toBeNull();
       expect(t.paymentPctAvailability).toBe("not_publicly_reported");

@@ -71,7 +71,7 @@ export default function ResearchRecordDetail({ record }: { record: ResearchRecor
           <p>
             {record.recordKind === "confirmed-plan"
               ? "The approved record is rendered below. Its Markdown copy, including references, is available in the source package."
-              : "The exact reviewed source record is rendered below. Its companion claim-to-source register and status note are published unchanged in the source package so readers can inspect the cited document map and review-era status boundaries."}
+              : "The published record is rendered below, including its dated publication-metadata correction. The companion claim-to-source register and status note preserve the historical source-review snapshot; their draft-stage workflow statements are historical, not current release holds."}
           </p>
         </div>
       </div>
@@ -85,7 +85,7 @@ export default function ResearchRecordDetail({ record }: { record: ResearchRecor
           <FileText size={19} className="mt-0.5 shrink-0 text-primary" aria-hidden="true" />
           <div>
             <h2 id="source-package-heading" className="font-serif text-xl font-semibold text-foreground">Published source package</h2>
-            <p className="mt-1 text-sm leading-6 text-muted-foreground">Each file below is the exact reviewed Markdown artifact retained for this publication. SHA-256 is provided for reproducible verification.</p>
+            <p className="mt-1 text-sm leading-6 text-muted-foreground">{record.recordKind === "confirmed-plan" ? "Each file below is the exact reviewed Markdown artifact retained for this publication. SHA-256 is provided for reproducible verification." : "Each file below is a published Markdown artifact for this record. Dated corrections are recorded in the record body; companion source registers and status notes retain their historical source-review snapshot. SHA-256 is provided for reproducible verification."}</p>
           </div>
         </div>
         <ul className="mt-5 divide-y divide-border/60 rounded-lg border border-border/60 bg-background/40">

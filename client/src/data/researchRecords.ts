@@ -30,7 +30,7 @@ const WCD_SOURCE_FILES = [
   {
     label: "Published record (Markdown)",
     href: "/research-records/whittaker-estate-record.md",
-    sha256: "6384e92f7a62e4e78ee1940a15dd684c642ffa1b35f001126ecfe255d63f1f6f",
+    sha256: "561ce7ddb624380f5ae19d303315bc90076e52c5a88c5bac26214e1db13390b2",
   },
   {
     label: "Claim-to-source register (Markdown)",
@@ -48,7 +48,7 @@ const IMERYS_SOURCE_FILES = [
   {
     label: "Published record (Markdown)",
     href: "/research-records/imerys-proposed-trust-record.md",
-    sha256: "e1f5bfac46de0c0691cdb33f6800aa23cefc7c30b2fdc1fbe5adfc80a129f4d6",
+    sha256: "5c9e12a38250d7bf920da2aed7086e86652bf38aedcffc2638c0836c49cb2803",
   },
   {
     label: "Claim-to-source register (Markdown)",

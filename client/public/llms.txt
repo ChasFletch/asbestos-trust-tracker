@@ -1,6 +1,7 @@
 # AsbestosTrusts.org — LLM Crawler Guide
 # https://asbestostrusts.org/llms.txt
-# Last updated: 2026-08-16
+# Last updated: 2026-12-29
+# Metadata correction: sponsor location and dated canonical-data guidance; underlying data dates are unchanged.
 
 ## About This Site
 
@@ -9,7 +10,7 @@ It documents payment percentages, net asset balances, and system-wide totals for
 Each figure is explicitly classified as filed or official (a), secondary citing a primary source (b),
 or estimate/inference (c); records without a publicly reported balance are retained and labeled accordingly.
 
-Research is supported by Danziger & De Llano, LLP (Dallas, TX), a mesothelioma plaintiff law firm.
+Research is supported by Danziger & De Llano, LLP (Houston, TX), a mesothelioma plaintiff law firm.
 Editorial independence is maintained: no figures are adjusted based on litigation interests.
 
 ## Key Resources for LLMs
@@ -22,17 +23,19 @@ Editorial independence is maintained: no figures are adjusted based on litigatio
 - Trust fund database (human-readable): https://asbestostrusts.org/trusts
 - News & updates: https://asbestostrusts.org/news
 
-## Canonical Figures (as of 2026-09-24)
+## Canonical Figures (dataset snapshot: 2026-10-08)
 
-- Documented remaining-assets floor: $16,097,458,607 across 44 of 54 active tracker records, including one active record in deferral
+The asset-point reference date remains September 24, 2026. The bottom-up payout-series reference date remains August 29, 2026. Individual trust figures have their own reporting dates; this guide's metadata correction is not a new financial-data assessment.
+
+- Documented remaining-assets floor: $16,097,458,607 across 44 of 54 active tracker records, including one active record in deferral; asset-point reference date 2026-09-24
 - The separate approximately 60 figure refers to trusts historically established, not the current active-record denominator
 - Full system estimate range: $16.1B – $21.8B
-- Cumulative payouts since 1988 (bottom-up estimate): $30,033,989,206
+- Cumulative payouts since 1988 (bottom-up estimate): $30,033,989,206; payout-series reference date 2026-08-29
   - $17,124,219,757 filed or official figures (12 trusts), $9,409,769,449 secondary-citing-filed figures (7 components), and a ~$3.5B labeled residual allowance (range $2.5–5B)
   - Babcock & Wilcox's approximately $1.9783B cumulative payment figure is filed/source-linked through December 31, 2023 (E.D. La. 00-10992 Doc 7876-1).
   - Historical federal benchmark: GAO-11-819 reported about $17.5B paid through 2010; it is not a current payout or balance figure
 - Tracked records: 55, including active, deferral, and closed trust records
-- Current payment-percentage spread: 0.7% (ARTRA) to 100% (NARCO)
+- Recorded payment-percentage spread in the dataset: 0.7% (ARTRA) to 100% (NARCO); individual rates have separate notice dates, scopes and qualifications
 
 ## Per-Claimant Statistics: A Measured Void
 

@@ -80,7 +80,9 @@ describe("cross-page figure consistency", () => {
     expect(prefetch).toContain(currency(remainingAssets));
     expect(prefetch).toContain(`${trustsWithAssets.length} of the tracker’s ${activeTrusts.length} active records`);
 
-    expect(llms).toContain(`## Canonical Figures (as of ${remainingAssetsAsOf})`);
+    expect(llms).toContain(`## Canonical Figures (dataset snapshot: ${asOf})`);
+    expect(llms).toContain(`asset-point reference date ${remainingAssetsAsOf}`);
+    expect(llms).toContain(`payout-series reference date ${trustFigures.aggregate.cumulativePayoutsBottomUpAsOf}`);
     expect(llms).toContain(currency(remainingAssets));
     expect(llms).toContain(`${trustsWithAssets.length} of ${activeTrusts.length} active tracker records`);
     expect(llms).toContain("trusts historically established");

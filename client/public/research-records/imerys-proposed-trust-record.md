@@ -1,17 +1,19 @@
 ---
 work_order: WO-TRUSTS-20261014-IMERYS
 project_id: mNNW3KK7DmhctdgeFD3z8Q
-version: 1.0-draft
+version: 1.0 (metadata correction 2026-12-29)
 proposed_slug: imerys-talc-america-proposed-trust
 record_type: proposed_trust
-publication_status: draft_only
+publication_status: published
 status_baseline_as_of: 2026-10-09
 sources_checked_at: 2026-10-14 (docket refresh 2026-10-26, ANCHOR; see status refresh block)
 latest_primary_event_verified_at: 2026-10-09
 plan_version_located: Imerys D.I. 8070, filed 2026-01-20
 research_prepared_by: Manus
-published_at: null
-reviewed_at: null
+published_at: 2026-10-26
+metadata_corrected_on: 2026-12-29
+editorial_review_status: CLEO-approved for the October 26 publication
+legal_review_completed: false
 legal_reviewers: []
 ---
 
@@ -117,21 +119,14 @@ Facility and contamination-science narratives are outside this bankruptcy record
 
 **Research and draft prepared by:** Manus, October 14, 2026. Automation assisted document discovery, extraction and drafting; it is not qualified legal review.
 
-**Review status, October 26, 2026:** ANCHOR edit completed (docket refresh; no other substantive change); CLEO final QA pending; Charles publication gate pending. No article-specific legal review has been performed or attributed. No public publication date exists.
+**Review and publication:** ANCHOR edit completed October 26, 2026; the CLEO-approved, Charles-authorized record was published October 26, 2026. No attorney is credited as reviewing this specific record. **Publication metadata corrected:** December 29, 2026. This correction is not a new editorial or legal review.
 
 **Disclosure:** AsbestosTrusts.org is funded by Danziger & De Llano, LLP. This publication is general research, not legal advice.
 
 **Version 1.0-draft — October 14, 2026:** New proposed-trust record. Corrects the research lead’s implied October 2026 date to January 21, 2021; replaces the undocketed landing-page plan pointer with the latest filed package located, D.I. 8070; preserves all proposed pools separately. These are draft-source reconciliations, not changes to a previously published Imerys page.
 
----
 
-### Non-public implementation handoff
-
-Proposed route convention: `/trusts/imerys-talc-america-proposed-trust` (uncreated). The live detail layout was inspected, but current source code and later build/task records were not available. Preserve its snapshot, Primary Source Documents, Trust Details, Recent Events, and provenance sections where compatible. Do not inherit an operating-trust badge or generic legal-review team as proof of review.
-
-Keep `paymentPercent`, `netAssets`, `established`, `cumulativePaid`, `effectiveDate`, and operational portal fields **null**, with explanatory unknown/not-established labels. Keep proposed funding in a separate typed collection with document date, source, unit and conditions. Exclude this record from operating-trust counts, current-assets sums, payment-percentage summaries, and payout totals.
-
-After review, confirmation, affirmation, effectiveness, funded assets and operations must each be evidenced separately before conversion to an active trust record. Confirmation alone must not automatically populate operations or asset fields. Preserve this draft’s version history and the filed proposed-name history. Future implementation requires cross-page figure/count consistency checks; no implementation or site tests were performed in this draft task. No publication, deployment, merge, site-main commit, public preview or new schedule is authorized by this handoff.
+**Metadata correction — December 29, 2026:** The published record incorrectly retained prepublication text saying that CLEO QA and the Charles publication gate were pending and that no publication date existed. The publication-status fields and attribution paragraph now reflect the completed October 26 publication. An implementation-only handoff was removed from the public record and retained privately. The original publication date, October 26 source cut-off, proposed-plan analysis, citations, and exclusion from operating-trust aggregates are unchanged.
 
 ## References
 

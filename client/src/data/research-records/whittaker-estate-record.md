@@ -2,8 +2,8 @@
 work_order: WO-TRUSTS-20261021-WCD
 project_id: mNNW3KK7DmhctdgeFD3z8Q
 site: AsbestosTrusts.org
-version: 1.1-draft (ANCHOR edit 2026-10-26)
-publication_status: draft-only
+version: 1.1 (ANCHOR edit 2026-10-26; metadata correction 2026-12-29)
+publication_status: published
 review_tier: 2
 prepared_by: Manus
 prepared_on: 2026-10-21
@@ -20,7 +20,8 @@ trust_cumulative_paid: null
 trust_claims_portal: null
 include_in_operating_trust_aggregates: false
 legal_review_completed: false
-publication_date: null
+publication_date: 2026-10-26
+metadata_corrected_on: 2026-12-29
 ---
 
 # Whittaker, Clark & Daniels, Inc. — bankruptcy estate
@@ -105,13 +106,15 @@ The unresolved steps at the October 26, 2026 check are the Supreme Court petitio
 
 **Danziger & De Llano Research Desk**
 
-**Research prepared by:** Manus, using official court and case-agent sources. **Prepared:** October 21, 2026. **Version:** 1.1-draft. **Review status:** ANCHOR edit completed October 26, 2026; CLEO final QA, Charles publication gate, and qualified legal-context review have not been completed or documented for this draft. No attorney is named as having reviewed it. **Publication date:** none; this is an unpublished Tier 2 draft.
+**Research prepared by:** Manus, using official court and case-agent sources. **Prepared:** October 21, 2026. **Source version:** 1.1, October 26, 2026. **Review and publication:** ANCHOR edit completed October 26, 2026; the CLEO-approved, Charles-authorized record was published October 26, 2026. No attorney is credited as reviewing this specific record. **Publication metadata corrected:** December 29, 2026. This correction is not a new editorial or legal review.
 
 **Disclosure:** AsbestosTrusts.org is funded by Danziger & De Llano, LLP. This publication is general research, not legal advice.
 
 **Draft history — October 21, 2026:** New estate record prepared; no existing public record was changed. The supplied premise that opposition briefs in both Supreme Court petitions were due November 6 was corrected: that deadline applies only to No. 26-263. The source map documents this correction and the historical plaintiff-count distinction. Before any later publication, refresh the dated status fields and route the complete draft through the required review pipeline.
 
 **Draft history — October 26, 2026 (ANCHOR edit):** Status refreshed. The Bankruptcy Court granted the Estate Claims Settlement motion in its October 22, 2026 memorandum opinion (Docket 3013); the settlement section, lead, unresolved-steps list, and timeline now say so, and record that no order had been entered as of the October 26 docket check. Supreme Court docket statuses and the case-agent hearing listing were re-checked October 26 and are unchanged. No other substantive change.
+
+**Metadata correction — December 29, 2026:** The published record incorrectly retained prepublication text saying that CLEO QA and the Charles publication gate were incomplete and that the record was unpublished. The publication-status fields and attribution paragraph now reflect the completed October 26 publication. The original publication date, October 26 source cut-off, court analysis, citations, and exclusion from operating-trust aggregates are unchanged.
 
 ## References
 

@@ -28,7 +28,11 @@ describe("Armstrong October 2026 payment percentage disclosure", () => {
     expect(detail).toContain('trust.paymentPctImplementationStatus === "proposed_pending_tac_fcr_consent"');
     expect(detail).toContain("Interim rate; consent pending.");
     expect(detail).toContain('"proposal dated" : "effective"');
-    expect(detail).toContain("hasImplementedPaymentRate");
+    const timeline = JSON.parse(read("client/src/data/trustLedgerIndex.json")).history["Armstrong World Industries Asbestos PI Trust"];
+    expect(timeline).toContainEqual(expect.objectContaining({
+      date: "2026-10-05", percentage: "7.8", scope: expect.stringContaining("Interim"),
+      url: expect.stringContaining("AWI-Notice-re-Payment-Percentage-Reduction"),
+    }));
     expect(prefetch).toContain("proposed ${jsonTrust.paymentPercentage}% interim payment rate (TAC/FCR consent pending)");
   });
 });

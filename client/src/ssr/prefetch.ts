@@ -3,6 +3,7 @@ import { getQueryKey } from "@trpc/react-query";
 import type { inferRouterOutputs } from "@trpc/server";
 import { trpc } from "@/lib/trpc";
 import { SITE_NAME, SITE_TITLE, SITE_DESC } from "@shared/const";
+import ledger from "@/data/trustLedgerIndex.json";
 import type { AppRouter } from "../../../server/routers";
 import { NEWS_BRIEFS_BY_SLUG } from "@/data/newsBriefs";
 import { getRelatedReportIdsForTrust } from "@/data/reportRelations";
@@ -121,7 +122,7 @@ export async function prefetchForPath(url: string, qc: QueryClient, p: SsrPrefet
     await seed(qc, getQueryKey(trpc.trusts.list, undefined, "query"), trusts);
     return {
       title: `Trust Fund Data · ${SITE_NAME}`,
-      description: "Primary-sourced data on all active U.S. asbestos bankruptcy trust funds — net assets, payment percentages, cumulative payouts, and court docket references.",
+      description: "Net assets, payment percentages, cumulative payouts and source records for the U.S. asbestos bankruptcy trusts covered by the tracker.",
       ogType: "website",
       canonicalPath: "/trusts",
       keywords: "asbestos trust fund data, payment percentage table, trust fund net assets, bankruptcy trust list, asbestos claims database",
@@ -394,6 +395,26 @@ export async function prefetchForPath(url: string, qc: QueryClient, p: SsrPrefet
           ]
         }
       ],
+    };
+  }
+  if (clean === "/data") {
+    const title = "Trust figure dataset";
+    const description = "Recorded U.S. asbestos trust figures with field-level source evidence, dates, and verification outcomes.";
+    return {
+      title: title + " · " + SITE_NAME,
+      description,
+      canonicalPath: "/data",
+      jsonLd: {
+        "@context": "https://schema.org",
+        "@type": "Dataset",
+        name: title,
+        description,
+        url: "https://asbestostrusts.org/data",
+        license: null, // Dataset-specific rights are undetermined.
+        dateModified: ledger.modified,
+        creator: { "@type": "Organization", name: "AsbestosTrusts.org", url: "https://asbestostrusts.org" },
+        distribution: { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: "https://asbestostrusts.org/data/trust_figures.csv" },
+      },
     };
   }
   if (clean === "/provenance") {

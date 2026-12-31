@@ -1,0 +1,4 @@
+Source extract (prepared from the fetched document)
+2014-12-31 | Cumulative TDP-claim payments only; annual report Exhibit 1.B, PDF page 34 | $1,600,408,304
+2014-12-31 | Net assets available for claims, fiscal 2014; PDF page 17 | $1,804,856,377
+Original SHA-256: b1461402cb17141d6698aaef4ae99ff61dd27eea0a17ed4e04f08ea7a906b672

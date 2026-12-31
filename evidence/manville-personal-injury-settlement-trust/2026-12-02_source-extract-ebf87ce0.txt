@@ -1,0 +1,4 @@
+Source extract (prepared from the fetched document)
+C.E. Thurston TDP – Revision 1b, February 26, 2009
+Transcription: C.E. Thurston TDP – Revision 1b
+Original SHA-256: d21a0d89536a5b780e396194837c9c3288b7d68120b898bcb10dc731a70ff142

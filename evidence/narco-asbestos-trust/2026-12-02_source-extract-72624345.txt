@@ -1,0 +1,5 @@
+Source extract (prepared from the fetched document)
+2025-12-31 | Net claimants’ equity | 1,260,412,792
+Through December 31, 2025: annual contribution claims $775,354,754; pre-established claims liquidated by Honeywell $128,664,750.
+Transcription: PDF page 20: Net Claimants’ Equity $1,260,412,792 $ 1,263,773,827
+Original SHA-256: 7aca38abfe9f88d087135e7a97d70646f2bcfecfa75639089a82ed3fbbcc9b44

@@ -4,6 +4,7 @@ import { SITE_NAME, SITE_TITLE } from "@shared/const";
 
 const ROUTE_TITLES: Record<string, string> = {
   "/": SITE_TITLE,
+  "/data": `Trust Figure Dataset · ${SITE_NAME}`,
   "/trusts": `Trust Fund Data · ${SITE_NAME}`,
   "/news": `Trust Fund News · ${SITE_NAME}`,
   "/reports": `Research Reports · ${SITE_NAME}`,

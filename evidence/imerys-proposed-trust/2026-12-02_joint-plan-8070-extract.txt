@@ -1,0 +1,7 @@
+Imerys proposed trust
+Public-source extract. Only the cited financial facts and dates are transcribed.
+
+D. Del. 19-10289, Doc 8070, filed January 20, 2026. Proposed plan definitions: page 22, §1.1.144, $75 million plus sale proceeds less $376,630.14 in specified costs. Page 25, §1.1.168, $225,000,000 J&J initial payment. Page 33, §1.1.245, $80 million Rio Tinto. Page 43, §§1.1.304–305, XL $28.25 million cash, separate fire claim amounts $1 million for the trust and $1.25 million for non-debtor Imerys Filtration Minerals, Inc. Page 44, §1.1.315, $260 million Zurich. These terms do not establish transfers.
+
+Source: https://storage.courtlistener.com/recap/gov.uscourts.deb.175856/gov.uscourts.deb.175856.8070.0.pdf
+Original SHA-256: 864bf52bc96d6d720228c928eee9883f558890ef1652a209c43cef26e15a64bd

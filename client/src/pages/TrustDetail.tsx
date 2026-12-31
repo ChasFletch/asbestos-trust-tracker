@@ -1,3 +1,4 @@
+import { PaymentTimeline } from "./Data";
 import { useParams, Link } from "wouter";
 import { trpc } from "@/lib/trpc";
 import { useState } from "react";
@@ -11,9 +12,6 @@ import {
   Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink,
   BreadcrumbPage, BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
-import {
-  LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer,
-} from "recharts";
 import {
   ExternalLink, TrendingDown, TrendingUp, Minus, AlertTriangle,
   Calendar, DollarSign, FileText, Activity, Clock3,
@@ -337,20 +335,6 @@ export default function TrustDetail() {
         paymentHistory: dbTrust?.paymentHistory ?? [],
       }
     : null;
-
-  // Build chart data from payment history
-  const chartData = (() => {
-    if (!trust) return [];
-    const history = [...(trust.paymentHistory ?? [])];
-    const hasImplementedPaymentRate = !trust.paymentPctImplementationStatus || trust.paymentPctImplementationStatus === "implemented";
-    if (trust.paymentPercentage !== null && trust.assetsAsOf && hasImplementedPaymentRate) {
-      const lastDate = history[history.length - 1]?.effective;
-      if (!lastDate || lastDate < trust.assetsAsOf) {
-        history.push({ effective: trust.assetsAsOf, pct: trust.paymentPercentage, notes: "Current" } as any);
-      }
-    }
-    return history.map((h: any) => ({ date: h.effective, pct: h.pct, label: h.notes ?? "" }));
-  })();
 
   if (isLoading) {
     return (
@@ -754,34 +738,7 @@ export default function TrustDetail() {
         )}
       </div>
 
-      {/* Payment % History Chart */}
-      {chartData.length > 1 && (
-        <div className="bg-card border border-border/50 rounded-lg p-6 mb-6">
-          <h2 className="text-sm font-semibold uppercase tracking-wider text-muted-foreground mb-4">
-            Payment Percentage History
-          </h2>
-          <ResponsiveContainer width="100%" height={200}>
-            <LineChart data={chartData} margin={{ top: 4, right: 16, left: 0, bottom: 4 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="hsl(var(--border))" />
-              <XAxis dataKey="date" tick={{ fontSize: 11, fill: "hsl(var(--muted-foreground))" }} tickLine={false} />
-              <YAxis
-                tickFormatter={(v) => `${v}%`}
-                tick={{ fontSize: 11, fill: "hsl(var(--muted-foreground))" }}
-                tickLine={false} axisLine={false} domain={[0, "auto"]}
-              />
-              <Tooltip
-                formatter={(v: number) => [`${v}%`, "Payment %"]}
-                contentStyle={{
-                  background: "hsl(var(--card))", border: "1px solid hsl(var(--border))",
-                  borderRadius: "6px", fontSize: "12px",
-                }}
-              />
-              <Line type="stepAfter" dataKey="pct" stroke="hsl(var(--primary))"
-                strokeWidth={2} dot={{ r: 4, fill: "hsl(var(--primary))" }} activeDot={{ r: 6 }} />
-            </LineChart>
-          </ResponsiveContainer>
-        </div>
-      )}
+      <PaymentTimeline trustName={trust.name} />
 
       {/* Primary Source Documents */}
       {primarySourceDocuments.length > 0 && (

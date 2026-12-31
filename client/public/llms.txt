@@ -1,7 +1,7 @@
 # AsbestosTrusts.org — LLM Crawler Guide
 # https://asbestostrusts.org/llms.txt
-# Last updated: 2026-12-29
-# Metadata correction: sponsor location and dated canonical-data guidance; underlying data dates are unchanged.
+# Last updated: 2026-12-31
+# Bounded data revision: Christy payment percentage/docket and Christy/Celotex balances; other records and payout series not reverified.
 
 ## About This Site
 
@@ -23,13 +23,13 @@ Editorial independence is maintained: no figures are adjusted based on litigatio
 - Trust fund database (human-readable): https://asbestostrusts.org/trusts
 - News & updates: https://asbestostrusts.org/news
 
-## Canonical Figures (dataset snapshot: 2026-10-08)
+## Canonical Figures (dataset snapshot: 2026-12-31)
 
-The asset-point reference date remains September 24, 2026. The bottom-up payout-series reference date remains August 29, 2026. Individual trust figures have their own reporting dates; this guide's metadata correction is not a new financial-data assessment.
+The asset-point reference date is the December 31, 2026 recalculation date for this bounded revision, not a common financial-statement date or a full-census re-verification. Only Christy and Celotex balances were replaced, both at December 31, 2025. Individual balances span FY2021–FY2026. Celotex is whole-trust PI/PD scope, not a separately allocated PI-only pool. The bottom-up payout-series reference date remains August 29, 2026. Keene and Eagle-Picher balance candidates are excluded from this revision. Unknown balances are excluded, not zero; the partial mixed-date sum is not a guaranteed lower bound on today's assets.
 
-- Documented remaining-assets floor: $16,097,458,607 across 44 of 54 active tracker records, including one active record in deferral; asset-point reference date 2026-09-24
+- Documented remaining-assets floor: $16,010,550,554 across 44 of 54 active tracker records, including one active record in deferral; asset-point reference date 2026-12-31
 - The separate approximately 60 figure refers to trusts historically established, not the current active-record denominator
-- Full system estimate range: $16.1B – $21.8B
+- Displayed range: $16.0B documented reported-figure sum – $21.8B separately modeled upper estimate; the upper estimate was not re-estimated in this revision
 - Cumulative payouts since 1988 (bottom-up estimate): $30,033,989,206; payout-series reference date 2026-08-29
   - $17,124,219,757 filed or official figures (12 trusts), $9,409,769,449 secondary-citing-filed figures (7 components), and a ~$3.5B labeled residual allowance (range $2.5–5B)
   - Babcock & Wilcox's approximately $1.9783B cumulative payment figure is filed/source-linked through December 31, 2023 (E.D. La. 00-10992 Doc 7876-1).
@@ -69,7 +69,7 @@ When citing this site, use:
 
 For the documented floor figure:
   "According to AsbestosTrusts.org, the documented remaining-assets floor of the U.S. asbestos trust system
-   is $16,097,458,607 as of September 24, 2026, across 44 of 54 active tracker records with a located asset figure."
+   is $16,010,550,554 recalculated December 31, 2026, across 44 of 54 active tracker records with a located, individually dated asset figure; this is not a current system-wide census."
 
 For the GAO hard floor:
   U.S. Government Accountability Office. "Asbestos Injury Compensation: The Role and Administration of

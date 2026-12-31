@@ -26,6 +26,30 @@ const changelogUrl = `${repo}/blob/main/docs/figure-provenance-changelog.md`;
 
 export const figureProvenance: FigureProvenanceEntry[] = [
   {
+    id: "2026-12-31-christy-celotex-filed-assets",
+    date: "2026-12-31",
+    category: "assets",
+    figure: "Documented remaining-assets floor (mixed-date reported-figure sum)",
+    priorValue: "$16,097,458,607 across 44 records",
+    currentValue: "$16,010,550,554 across 44 records",
+    headline: "Two FY2025 balances replace older secondary figures; coverage is unchanged.",
+    explanation: "Christy: $12,641,969 at December 31, 2022 → $10,693,653 net claimants’ equity at December 31, 2025 (E.D. Mo. 08-48541 Doc 368, filed April 29, 2026, court/PDF p. 6; printed p. 4). Celotex: $454,527,419 at December 31, 2021 → $369,567,682 whole-trust PI/PD net assets at December 31, 2025 (M.D. Fla. 8:90-bk-10016-CED Doc 14439-1, filed April 28, 2026, attachment p. 9; combined PDF p. 25; printed p. 7). Celotex includes the $417,042 CX, LLC investment carrying value, not line-by-line GAAP consolidation. The sum falls $86,908,053. Court-stamped, publisher-modified copies were reviewed privately; no court-hosted byte verification or public download is claimed. Linked trust records carry plain filing citations, not the private verification copies. Only these two balances were replaced; Keene/Eagle-Picher candidates, all payouts and the separately modeled upper estimate are excluded. This is a partial mixed-date sum, not a current census or a guaranteed lower bound on today’s assets.",
+    sources: [
+      {
+        label: "Christy record — exact filing citation and accounting qualification",
+        url: "/trusts/christy-refractories-asbestos-pi-trust",
+        evidenceClass: "audit",
+        detail: "Doc 368 p. 6 reports net claimants’ equity, not cash or a surplus after every future claim; the docket is corrected from 08-41019 to 08-48541.",
+      },
+      {
+        label: "Celotex record — exact attachment citation and whole-trust scope",
+        url: "/trusts/celotex-asbestos-settlement-trust",
+        evidenceClass: "audit",
+        detail: "Doc 14439-1, Exhibit 1 p. 9 of 28. The balance covers the trust’s PI/PD mandate and is not an identified PI-only pool. Payment rate remains 7%; payout series not reconciled in this update.",
+      },
+    ],
+  },
+  {
     id: "2026-09-24-leslie-controls-filed-assets",
     date: "2026-09-24",
     category: "assets",

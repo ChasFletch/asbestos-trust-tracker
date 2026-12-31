@@ -21,9 +21,13 @@ const intentionallyExcluded = new Set([
 
 describe("primary source document library", () => {
   const documents = Object.values(primarySourceDocumentsBySlug).flat();
+  const officialChristyUrls = [
+    "https://www.christy-trust.com/assets/uploadedFiles/Christy%20Trust_Notice%20regarding%20Payment%20Percentage%20%2812-15-2026%29%20%281%29.pdf",
+    "https://www.christy-trust.com/assets/uploadedFiles/ce29f1fd-5469-4ac4-8505-98deeda4625c.pdf",
+  ];
 
   it("maps every applicable verified artifact to an existing trust source panel", () => {
-    const mappedUrls = new Set(documents.map((document) => document.url));
+    const mappedUrls = new Set(documents.filter((document) => document.url.startsWith("/manus-storage/")).map((document) => document.url));
     const applicableUrls = Object.entries(primarySourcePdfUrls)
       .filter(([fileName]) => !intentionallyExcluded.has(fileName))
       .map(([, url]) => url);
@@ -32,9 +36,10 @@ describe("primary source document library", () => {
     expect([...mappedUrls].sort()).toEqual([...applicableUrls].sort());
   });
 
-  it("provides a secure site-hosted PDF URL and readable label for every link", () => {
+  it("provides a retained PDF or one of the two verified official Christy PDFs and readable labels", () => {
+    expect(documents.filter((document) => !document.url.startsWith("/manus-storage/")).map((document) => document.url).sort()).toEqual([...officialChristyUrls].sort());
     for (const document of documents) {
-      expect(document.url).toMatch(/^\/manus-storage\/[^\s]+\.pdf$/);
+      if (!officialChristyUrls.includes(document.url)) expect(document.url).toMatch(/^\/manus-storage\/[^\s]+\.pdf$/);
       expect(document.title.length).toBeGreaterThan(3);
       expect(document.documentType.length).toBeGreaterThan(3);
     }
@@ -44,8 +49,9 @@ describe("primary source document library", () => {
     for (const [slug, fileNames] of Object.entries(sourceFilesByTrust)) {
       const renderedDocuments = primarySourceDocumentsBySlug[slug];
       expect(renderedDocuments, `missing document panel data for ${slug}`).toBeDefined();
-      expect(renderedDocuments).toHaveLength(fileNames.length);
-      expect(renderedDocuments.map((document) => document.url)).toEqual(
+      const addedUrls = slug === "christy-refractories-asbestos-pi-trust" ? officialChristyUrls : [];
+      expect(renderedDocuments).toHaveLength(fileNames.length + addedUrls.length);
+      expect(renderedDocuments.filter((document) => !addedUrls.includes(document.url)).map((document) => document.url)).toEqual(
         fileNames.map((fileName) => primarySourcePdfUrls[fileName])
       );
       expect(renderedDocuments.every((document) => document.title && document.documentType)).toBe(true);

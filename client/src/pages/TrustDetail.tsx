@@ -277,6 +277,7 @@ export default function TrustDetail() {
         assetsAsOf: jsonTrust.assetsAsOf,
         assetsBasis: jsonTrust.assetsBasis,
         dataAsOf: (jsonTrust as any)?.dataAsOf ?? null,
+        datasetAsOf: (jsonTrust as any)?.datasetAsOf ?? null,
         paymentPercentage: jsonTrust.paymentPercentage,
         status: jsonTrust.status,
         confidence: jsonTrust.confidence,
@@ -386,7 +387,7 @@ export default function TrustDetail() {
       ? "bg-gray-200 text-gray-700 border-gray-300"
       : "bg-amber-100 text-amber-700 border-amber-200";
   const primarySourceDocuments = primarySourceDocumentsBySlug[slugify(trust.name)] ?? [];
-  const cumulativePaidSourceAge = historicalSourceAge(trust.cumulativePaidAsOf, trust.dataAsOf);
+  const cumulativePaidSourceAge = historicalSourceAge(trust.cumulativePaidAsOf, trust.dataAsOf ?? trust.datasetAsOf);
   const paymentPercentageDate = trust.paymentPctEffective ?? trust.paymentPctAsOf ?? null;
   const hasPaymentPercentageDate = Boolean(paymentPercentageDate);
   const hasPaymentPercentageContext = !["historical_only", "conflict_unresolved"].includes(trust.paymentPctSourceStatus ?? "") && Boolean(paymentPercentageDate || trust.paymentPctPaymentCycle || trust.paymentPctImplementationStatus);
@@ -616,9 +617,13 @@ export default function TrustDetail() {
             <div className="text-[10px] text-muted-foreground/40 mt-1">
               Payment notice dated: {new Date((trust as any).paymentPctNoticePublishedAt + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })}
             </div>
-          ) : (trust as any).dataAsOf && (
+          ) : trust.dataAsOf ? (
             <div className="text-[10px] text-muted-foreground/40 mt-1">
-              Last verified: {new Date((trust as any).dataAsOf + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })}
+              Last verified: {new Date(trust.dataAsOf + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })}
+            </div>
+          ) : trust.datasetAsOf && (
+            <div className="text-[10px] text-muted-foreground/40 mt-1">
+              Dataset revision: {new Date(trust.datasetAsOf + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" })} · not a record-verification date
             </div>
           )}
           {trust.paymentPctPresentation === "dual_rate" && trust.paymentPercentageSourceUrl && trust.paymentPercentageFBSourceUrl ? (

@@ -82,7 +82,7 @@ describe("trust provenance transparency", () => {
     expect(trustsSource).toContain("paymentPercentageDate(trust)");
   });
 
-  it("preserves only three explicit unresolved source-status holds", () => {
+  it("preserves the two unresolved source-status holds after Christy is resolved", () => {
     const withoutSourceUrl = figures.trusts.filter((item) =>
       item.paymentPercentage !== null &&
       item.paymentPercentage !== undefined &&
@@ -91,15 +91,15 @@ describe("trust provenance transparency", () => {
 
     expect(withoutSourceUrl.map((item) => [item.name, item.paymentPctSourceStatus])).toEqual([
       ["NGC Bodily Injury Trust (National Gypsum)", "not_established"],
-      ["Christy Refractories Asbestos PI Trust", "conflict_unresolved"],
       ["Shook & Fletcher Asbestos Settlement Trust", "not_established"],
     ]);
-    expect(trust("Christy Refractories Asbestos PI Trust").paymentPercentageSource).toContain("conflict unresolved");
+    expect(trust("Christy Refractories Asbestos PI Trust").paymentPctSourceStatus).toBe("established");
+    expect(trust("Christy Refractories Asbestos PI Trust").paymentPercentage).toBe(35);
   });
 
   it("maps recovered official sources without erasing historical-only and qualified-rate limits", () => {
     const sourceMapped = figures.trusts.filter((item) => item.paymentPercentage != null && item.paymentPercentageSourceUrl);
-    expect(sourceMapped).toHaveLength(45);
+    expect(sourceMapped).toHaveLength(46);
 
     const maremont = trust("Maremont Asbestos PI Trust");
     expect(maremont.paymentPercentage).toBe(34);

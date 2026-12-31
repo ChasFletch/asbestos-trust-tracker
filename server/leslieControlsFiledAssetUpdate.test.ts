@@ -34,16 +34,16 @@ describe("Leslie Controls FY2025 filed asset update", () => {
       .filter((trust) => trust.netAssets != null && trust.status !== "closed")
       .reduce((total, trust) => total + (trust.netAssets ?? 0), 0);
 
-    // The asset floor is unchanged, while the canonical tracker snapshot moved
-    // forward when later payment-rate updates are recorded (Armstrong 2026-10-05; reconciliation release 2026-10-08).
-    expect(trustFigures.asOf).toBe("2026-10-08");
-    expect(assetSum).toBe(16097458607);
-    expect(trustFigures.aggregate.remainingAssetsPoint).toBe(16097458607);
-    expect(trustFigures.aggregate.remainingAssetsLow).toBe(16097458607);
+    // Current aggregate after the December 31 Christy/Celotex balance replacements;
+    // Leslie’s original September 24 provenance remains unchanged below.
+    expect(trustFigures.asOf).toBe("2026-12-31");
+    expect(assetSum).toBe(16010550554);
+    expect(trustFigures.aggregate.remainingAssetsPoint).toBe(16010550554);
+    expect(trustFigures.aggregate.remainingAssetsLow).toBe(16010550554);
     expect(trustFigures.aggregate.remainingAssetsHigh).toBe(21821068941);
     expect(trustFigures.aggregate.trustsWithFigures).toBe(44);
-    expect(trustFigures.aggregate.remainingAssetsPointMethodology).toContain("20 from filed");
-    expect(trustFigures.aggregate.remainingAssetsPointMethodology).toContain("$8,282,454,424");
+    expect(trustFigures.aggregate.remainingAssetsPointMethodology).toContain("22 filed-report");
+    expect(trustFigures.aggregate.remainingAssetsPointMethodology).toContain("$8,662,715,759");
   });
 
   it("exposes a direct annual-report link and public provenance trail", () => {
@@ -61,10 +61,10 @@ describe("Leslie Controls FY2025 filed asset update", () => {
     const llms = readFileSync(resolve(root, "client/public/llms.txt"), "utf8");
     const corrections = readFileSync(resolve(root, "client/src/pages/Corrections.tsx"), "utf8");
     const trustDetail = readFileSync(resolve(root, "client/src/pages/TrustDetail.tsx"), "utf8");
-    expect(methodology).toContain("$16,097,458,607");
+    expect(methodology).toContain("$16,010,550,554");
     expect(methodology).toContain("44 of the tracker&apos;s 54 active records");
-    expect(llms).toContain("2026-09-24");
-    expect(llms).toContain("$16,097,458,607");
+    expect(llms).toContain("2026-12-31");
+    expect(llms).toContain("$16,010,550,554");
     expect(corrections).toContain("Leslie Controls, Inc. Asbestos Personal Injury Trust");
     expect(trustDetail).toContain("About Leslie Controls' July 2025 payment-cycle qualification");
     expect(trustDetail).toContain("The July 14, 2025 notice confirms the 6.25% rate");

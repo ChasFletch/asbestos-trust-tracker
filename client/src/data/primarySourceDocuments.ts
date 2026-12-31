@@ -234,3 +234,28 @@ function toSourceDocument(fileName: SourceFileName): PrimarySourceDocument {
 export const primarySourceDocumentsBySlug: Record<string, PrimarySourceDocument[]> = Object.fromEntries(
   Object.entries(sourceFilesByTrust).map(([slug, files]) => [slug, files.map(toSourceDocument)])
 );
+
+// Direct official sources for the December 31 bounded Christy reconciliation.
+// The financial verification copies are not public downloads or source links.
+const christySources = primarySourceDocumentsBySlug["christy-refractories-asbestos-pi-trust"];
+christySources[0] = {
+  ...christySources[0],
+  title: "Historical payment-percentage notice — 55% effective October 31, 2022",
+  citation: "Historical only: the January 2023 notice records 40% to 55% effective October 31, 2022. It is not the current rate; the later notice establishes 35% effective November 2, 2026.",
+};
+christySources.unshift(
+  {
+    title: "Current payment percentage — 35% effective November 2, 2026",
+    documentType: "Payment percentage notice",
+    dateLabel: "Effective 2026-11-02; notice body undated",
+    url: "https://www.christy-trust.com/assets/uploadedFiles/Christy%20Trust_Notice%20regarding%20Payment%20Percentage%20%2812-15-2026%29%20%281%29.pdf",
+    citation: "Official Christy Trust notice, p. 1; TDP §§4.2–4.3. The resources index labels it Updated 12-15-2026; that is not a printed notice date.",
+  },
+  {
+    title: "Limited liquidity through December 31, 2026 — installments, not a second rate",
+    documentType: "Limited-liquidity notice",
+    dateLabel: "Notice dated 2026-04-17",
+    url: "https://www.christy-trust.com/assets/uploadedFiles/ce29f1fd-5469-4ac4-8505-98deeda4625c.pdf",
+    citation: "Official notice, p. 1: qualifying claimants receive 50% after application of the payment percentage; unpaid portion expected January 2027, not verified paid.",
+  },
+);

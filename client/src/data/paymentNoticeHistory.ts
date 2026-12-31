@@ -21,6 +21,18 @@ export type OfficialPaymentNotice = {
  */
 export const OFFICIAL_PAYMENT_NOTICES: OfficialPaymentNotice[] = [
   {
+    id: "christy-2026-11-02",
+    trustName: "Christy Refractories Asbestos PI Trust",
+    trustSlug: "christy-refractories-asbestos-pi-trust",
+    scope: "TDP §4.3 limits and §5.1(c) court/probate exception; Disease Level I cash-discount exception retained",
+    noticeKind: "current_rate_statement",
+    currentPercentage: 35,
+    effectiveDate: "2026-11-02",
+    sourceLabel: "Christy Trust — Notice Regarding Payment Percentage (undated; index label Updated 12-15-2026)",
+    sourceUrl: "https://www.christy-trust.com/assets/uploadedFiles/Christy%20Trust_Notice%20regarding%20Payment%20Percentage%20%2812-15-2026%29%20%281%29.pdf",
+    summary: "With TAC and FCR consent, the Trust set the Payment Percentage at 35% effective November 2, 2026 under TDP §4.2. The notice preserves §4.3 exceptions. Its body is undated; December 15 is the official index update label, not a printed notice date. The separate April 17 limited-liquidity notice describes installments after the percentage is applied, not a second rate; the January 2027 remainder is expected, not verified paid.",
+  },
+  {
     id: "api-inc-2026-09-01",
     trustName: "API, Inc. Asbestos Settlement Trust",
     trustSlug: "api-inc-asbestos-settlement-trust",

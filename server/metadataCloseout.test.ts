@@ -52,12 +52,14 @@ describe("December 29 bounded public metadata closeout", () => {
     expect(renderer).toContain('record.recordKind === "confirmed-plan" ? "Each file below is the exact reviewed Markdown artifact');
   });
 
-  it("keeps canonical dataset bytes and separate financial reference dates unchanged", () => {
+  it("retains the metadata-only baseline separately from the later bounded data revision", () => {
     const raw = read("client/src/data/trust-figures.json");
-    expect(sha(raw)).toBe("5f13d1671cf79187a9a6cd5c3d56460125f2ee56409b2b51656091fc68ad699b");
+    // The prior metadata-only baseline was 5f13d167…; the bounded December 31 data revision is separately pinned.
+    expect(sha(raw)).toBe("9cfc00dc5f0effada9818853973b9349922d8afbff8ce360ddd57a042bb5eb61");
+    expect(JSON.parse(raw).asOf).toBe("2026-12-31");
     const figures = JSON.parse(raw);
     const guide = read("client/public/llms.txt");
-    expect(guide).toContain("# Last updated: 2026-12-29");
+    expect(guide).toContain("# Last updated: 2026-12-31");
     expect(guide).toContain("Danziger & De Llano, LLP (Houston, TX)");
     expect(guide).not.toContain("Dallas, TX");
     expect(guide).toContain(`dataset snapshot: ${figures.asOf}`);
@@ -66,7 +68,7 @@ describe("December 29 bounded public metadata closeout", () => {
     expect(guide).toContain(figures.aggregate.remainingAssetsPoint.toLocaleString("en-US"));
     expect(guide).toContain(figures.aggregate.cumulativePayoutsBottomUp.toLocaleString("en-US"));
     expect(guide).toContain(`across ${figures.aggregate.trustsWithFigures} of ${figures.aggregate.activeTrustsTracked} active tracker records`);
-    expect(guide).toContain("not a new financial-data assessment");
+    expect(guide).toContain("not a common financial-statement date or a full-census re-verification");
   });
 
   it("removes the unsupported homepage amount without fabricating a replacement balance", () => {

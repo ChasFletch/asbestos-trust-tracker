@@ -1,11 +1,11 @@
 {
   "schema": "asbestos-trust-figures/v1.1",
-  "asOf": "2026-10-08",
+  "asOf": "2026-12-31",
   "aggregate": {
-    "remainingAssetsPoint": 16097458607,
-    "remainingAssetsLow": 16097458607,
+    "remainingAssetsPoint": 16010550554,
+    "remainingAssetsLow": 16010550554,
     "remainingAssetsHigh": 21821068941,
-    "remainingAssetsPointAsOf": "2026-09-24",
+    "remainingAssetsPointAsOf": "2026-12-31",
     "cumulativePayoutsPoint": 24000000000,
     "cumulativePayoutsLow": 17500000000,
     "trustsWithFigures": 44,
@@ -25,10 +25,10 @@
       "cumulativePayoutsLabel": "paid to claimants (bottom-up: $17.12B filed + $9.41B secondary-citing-filed + ~$3.5B estimated for ~25 undocumented trusts)",
       "legacyPoint": "cumulativePayoutsPoint = 24000000000 (round estimate, superseded 2026-07-29)"
     },
-    "remainingAssetsPointMethodology": "Exact arithmetic sum of the latest located figure for each of 44 active trust records: 20 from filed annual reports/quarterly filings totaling $8,282,454,424, plus 24 from credible secondary compilations of trust annual reports (mostly FY2021-2022 as-of dates) totaling $7,815,004,183. This is a DOCUMENTED FLOOR, not a census: trusts with no retrievable figure are excluded, and several secondary figures are dated 2021-2022, so the true current balance is higher."
+    "remainingAssetsPointMethodology": "Exact arithmetic sum recalculated December 31, 2026 from the latest located balance for 44 of 54 active tracker records: 22 filed-report figures totaling $8,662,715,759, plus 22 secondary compilations of trust annual reports totaling $7,347,834,795. Only Christy and Celotex balances were replaced in this revision, both at December 31, 2025; the other records were not reverified. Source dates remain mixed (FY2021–FY2026). Special-purpose net claimants' equity and net assets are retained with their individual accounting qualifications; Celotex is whole-trust PI/PD scope, not a PI-only allocation. Records with unknown balances are excluded, not zero. The displayed documented floor is a partial, mixed-date reported-figure sum, not a current census or a guaranteed lower bound on today's assets; older balances can rise or fall. The separate modeled upper estimate and all payout-series amounts and dates are unchanged. Eagle-Picher and Keene balance candidates are not included in this revision."
   },
   "methodology": {
-    "remainingAssetsPoint": "Exact arithmetic sum of the latest located figure for each of 44 active trust records: 20 from filed annual reports/quarterly filings totaling $8,282,454,424, plus 24 from credible secondary compilations of trust annual reports (mostly FY2021-2022 as-of dates) totaling $7,815,004,183. This is a DOCUMENTED FLOOR, not a census: trusts with no retrievable figure are excluded, and several secondary figures are dated 2021-2022, so the true current balance is higher.",
+    "remainingAssetsPoint": "Exact arithmetic sum recalculated December 31, 2026 from the latest located balance for 44 of 54 active tracker records: 22 filed-report figures totaling $8,662,715,759, plus 22 secondary compilations of trust annual reports totaling $7,347,834,795. Only Christy and Celotex balances were replaced in this revision, both at December 31, 2025; the other records were not reverified. Source dates remain mixed (FY2021–FY2026). Special-purpose net claimants' equity and net assets are retained with their individual accounting qualifications; Celotex is whole-trust PI/PD scope, not a PI-only allocation. Records with unknown balances are excluded, not zero. The displayed documented floor is a partial, mixed-date reported-figure sum, not a current census or a guaranteed lower bound on today's assets; older balances can rise or fall. The separate modeled upper estimate and all payout-series amounts and dates are unchanged. Eagle-Picher and Keene balance candidates are not included in this revision.",
     "remainingAssetsHigh": "Upper bound consistent with: (a) ILR 'Dubious Distribution' (2018) ~$25B assets + ~$2B deferred obligations at YE2016, (b) >$1.5B of deferred obligations since funded (Honeywell $1.325B Jan 2023, RPM/Bondex, Western completed 2024), (c) net depletion of roughly $0.5B/yr since 2016, (d) PACER-only trusts carried at last-known values. Yields low-to-mid $20Bs; $22.5B is the midpoint estimate.",
     "cumulativePayoutsPoint": "Current bottom-up decomposition as of 2026-08-29: $30,033,989,206 total. The filed/source-linked tier is $17,124,219,757 across 12 trust figures, including Babcock & Wilcox at approximately $1,978,300,000 through 2023-12-31. The Manville component uses the quarterly report’s cumulative-liquidated-claims series and explicitly retains that source convention. The qualified secondary-citing-filed tier is $9,409,769,449 across 7 components. The remaining approximately $3.5B is a labeled residual allowance for trusts without a public cumulative-payment figure. Historic source dates are not homogenized: older filed figures remain floors where payments continued after their as-of date. Pittsburgh Corning remains secondary pending an accessible filed report; Celotex retains its filed FY2006 PI-pool figure plus a qualified post-2006 secondary-growth component because its FY2025 report is account-restricted.",
     "cumulativePayoutsCurrent": "As of 2026-08-29, the tracker’s current bottom-up payout estimate is $30,033,989,206: $17,124,219,757 across 12 filed/source-linked trust figures, $9,409,769,449 across 7 qualified secondary-citing-filed components, and a labeled ~$3.5B residual allowance. The Manville component retains the tracker’s existing liquidated-value convention, while the Q2 2026 filing separately reports unpaid claims. Babcock & Wilcox is included in the filed tier at approximately $1,978,300,000 through 12/31/2023, calculated from the two inception-to-date payment amounts in its FY2023 Annual Report and Account (E.D. La. 00-10992 Doc 7876-1). This current record supersedes the earlier B&W secondary-floor treatment in the historical payout methodology narrative above.",
@@ -794,13 +794,13 @@
     },
     {
       "name": "Celotex Asbestos Settlement Trust",
-      "netAssets": 454527419,
-      "assetsAsOf": "2021-12-31",
-      "assetsBasis": "assets per FY2021 annual report (secondary compilation)",
+      "netAssets": 369567682,
+      "assetsAsOf": "2025-12-31",
+      "assetsBasis": "whole-trust net assets (PI/PD mandate), FY2025 special-purpose financial statements; Bankr. M.D. Fla. 8:90-bk-10016-CED, Doc 14439-1, filed 2026-04-28, attachment p. 9 of 28 (combined PDF p. 25; printed p. 7). Includes the $417,042 investment carrying value in CX, LLC, not line-by-line GAAP consolidation. Court-stamped copy reviewed; court-hosted bytes not independently verified. Not a PI-only cash pool or a reserve after all future claims.",
       "paymentPercentage": 7,
       "status": "active_deferral",
-      "confidence": "secondary",
-      "note": "7% since 6/23/2023 (from 8%); Deferral Period in effect since 1/1/2025; FY2025 report filed (M.D. Fla. 90-10016), PACER-only",
+      "confidence": "filed",
+      "note": "7% since June 23, 2023 (from 8%); Deferral Period since January 1, 2025. The FY2025 balance is whole-trust special-purpose net assets covering its PI/PD mandate, not a separately allocated PI pool. This balance refresh does not reconcile or update the historical cumulative-payment series.",
       "cumulativePaid": 575393618,
       "cumulativePaidAsOf": "2006-12-31",
       "cumulativePaidSource": "FY2006 Annual Report, Bankr. M.D. Fla. 90-10016 Doc 13816 (RECAP): 'Since inception the Trust has made 402,937 payments on 305,128 personal injury claims in the aggregate amount of $575,393,617.51' (rounded to integer). PI pool only - excludes PD pool ($147,649,270.05 separately reported) and IRC second installments. HISTORICAL - 19 years stale. FY2025 report (Doc 14439) blocked by CM/ECF image failure",
@@ -816,7 +816,8 @@
       "reportingFrequency": "annual",
       "paymentPctSourceStatus": "established",
       "paymentPercentageSource": "Celotex Asbestos Settlement Trust Notice of Payment Percentage and DCP Adjustments, dated June 23, 2023",
-      "paymentPercentageSourceUrl": "https://www.celotextrust.com/wp-content/uploads/2023/06/2023-CX-Notice-of-PP-Adjustment12649129.1.pdf"
+      "paymentPercentageSourceUrl": "https://www.celotextrust.com/wp-content/uploads/2023/06/2023-CX-Notice-of-PP-Adjustment12649129.1.pdf",
+      "netAssetsConfidence": "filed"
     },
     {
       "name": "Combustion Engineering 524(g) Asbestos PI Trust",
@@ -1364,12 +1365,12 @@
     },
     {
       "name": "Christy Refractories Asbestos PI Trust",
-      "netAssets": 12641969,
-      "assetsAsOf": "2022-12-31",
-      "assetsBasis": "assets per FY2022 annual report (secondary compilation)",
-      "paymentPercentage": 55,
+      "netAssets": 10693653,
+      "assetsAsOf": "2025-12-31",
+      "assetsBasis": "net claimants' equity, FY2025 special-purpose financial statements; Bankr. E.D. Mo. 08-48541, Doc 368, filed 2026-04-29, court/PDF p. 6 (printed p. 4). Court-stamped copy reviewed; court-hosted bytes not independently verified. Excludes future and filed-without-offer claim liabilities; also funds operating expenses.",
+      "paymentPercentage": 35,
       "status": "active",
-      "confidence": "secondary",
+      "confidence": "filed",
       "cumulativePaid": null,
       "cumulativePaidAsOf": null,
       "cumulativePaidSource": null,
@@ -1377,14 +1378,20 @@
       "company": "Christy Refractories Company LLC",
       "administrator": "Verus LLC",
       "court": "Bankr. E.D. Mo.",
-      "docket": "08-41019",
-      "direction": "stable",
+      "docket": "08-48541",
+      "direction": "down",
       "reportingFrequency": "annual",
-      "paymentPctEffective": "2022-10-31",
-      "paymentPctSourceStatus": "conflict_unresolved",
-      "paymentPercentageSource": "Primary-source conflict unresolved; current rate not established.",
+      "paymentPctEffective": "2026-11-02",
+      "paymentPctSourceStatus": "established",
+      "paymentPercentageSource": "Christy Trust, Notice Regarding Payment Percentage, p. 1: with TAC and FCR consent, the Trust set the Payment Percentage at 35% under TDP §4.2, effective November 2, 2026. The notice body is undated; the official resources index labels it Updated 12-15-2026.",
       "paymentPctHistoricalSourceUrl": "https://www.christy-trust.com/assets/uploadedFiles/785b9715-5a18-4486-80af-acbcc2c4b0cb.pdf",
-      "paymentPctHistoricalNote": "The linked January 2023 official notice records a historical 40% to 55% change, but another official procedure states that 40% is current. The conflict is unresolved, so no current-rate source mapping is shown."
+      "paymentPctHistoricalNote": "Historical only: the January 2023 official notice records a 40% to 55% change effective October 31, 2022. The later official notice establishes 35% effective November 2, 2026; the earlier 55% record is not a current rate.",
+      "netAssetsConfidence": "filed",
+      "paymentPctConfidence": "filed",
+      "paymentPercentageSourceUrl": "https://www.christy-trust.com/assets/uploadedFiles/Christy%20Trust_Notice%20regarding%20Payment%20Percentage%20%2812-15-2026%29%20%281%29.pdf",
+      "paymentPctTimingNote": "Effective November 2, 2026. The notice body is undated; December 15, 2026 is the official resources-index update label, not a printed notice date.",
+      "paymentPctScopeNote": "TDP §4.3 preserves the §5.1(c) exception for deceased or incompetent claimants requiring court or probate approval, and the Other Asbestos Disease (Disease Level I — Cash Discount Payment) exception.",
+      "note": "35% effective November 2, 2026; the official resources index labels the undated notice Updated 12-15-2026. Separately, the April 17, 2026 limited-liquidity notice says claimants qualifying for payment through December 31, 2026 receive 50% of the amount after the payment percentage is applied. The unpaid portion was expected in January 2027; payment then has not been verified. This installment arrangement is not a separate payment percentage."
     },
     {
       "name": "A-Best Products Asbestos Trust",
@@ -1700,6 +1707,39 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-31",
+      "type": "payment_percentage_change",
+      "trust": "Christy Refractories Asbestos PI Trust",
+      "detail": "Recorded 55% (effective 2022-10-31, unresolved current-source conflict) → 35%, effective 2026-11-02, under the later official TDP §4.2 notice with TAC/FCR consent. Current-source conflict resolved; historical 55% notice retained. The PDF body is undated; Updated 12-15-2026 is an index label. TDP §4.3 exceptions retained. The April 17 limited-liquidity installment notice is separate from the percentage and does not establish payment of the expected January 2027 remainder.",
+      "source": "Christy Trust, Notice Regarding Payment Percentage, p. 1; official resources index",
+      "sourceUrl": "https://www.christy-trust.com/assets/uploadedFiles/Christy%20Trust_Notice%20regarding%20Payment%20Percentage%20%2812-15-2026%29%20%281%29.pdf",
+      "confidence": "primary"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "asset_figure_update",
+      "trust": "Christy Refractories Asbestos PI Trust",
+      "detail": "$12,641,969 at 2022-12-31 (secondary compilation) → $10,693,653 net claimants' equity at 2025-12-31. Bankr. E.D. Mo. 08-48541 Doc 368, filed 2026-04-29, court/PDF p. 6 (printed p. 4). Corrected docket 08-41019 → 08-48541 from the filing header. Court-stamped publisher-modified copy used privately for verification; no independently verified court-hosted PDF is linked. Special-purpose balance excludes future and filed-without-offer claim liabilities and also funds operating expenses. No cumulative-payment field changed.",
+      "source": "Christy FY2025 special-purpose financial statements, Doc 368, p. 6",
+      "confidence": "filed"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "asset_figure_update",
+      "trust": "Celotex Asbestos Settlement Trust",
+      "detail": "$454,527,419 at 2021-12-31 (secondary compilation) → $369,567,682 whole-trust special-purpose net assets at 2025-12-31. Bankr. M.D. Fla. 8:90-bk-10016-CED Doc 14439-1, filed 2026-04-28, attachment p. 9 of 28 (combined PDF p. 25; printed p. 7). PI/PD mandate; includes $417,042 carrying value in CX, LLC, not full GAAP consolidation or a PI-only cash allocation. Court-stamped publisher-modified copy used privately for verification; no independently verified court-hosted PDF is linked. The 7% rate and all cumulative-payment fields are unchanged.",
+      "source": "Celotex FY2025 annual report, Doc 14439-1, Exhibit 1, p. 9",
+      "confidence": "filed"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "aggregate_reconciliation",
+      "trust": "Site-wide canonical figures",
+      "detail": "Two balance replacements reduce the mixed-date documented reported-figure sum by $86,908,053: $16,097,458,607 → $16,010,550,554 across the same 44 of 54 active records. Filed-report subtotal: 20 records/$8,282,454,424 → 22/$8,662,715,759; secondary subtotal: 24/$7,815,004,183 → 22/$7,347,834,795. December 31 is this subset revision and recalculation date, not re-verification of all records. Keene and Eagle-Picher candidates are excluded. The $21,821,068,941 modeled upper estimate and $30,033,989,206 payout series (reference 2026-08-29) are unchanged.",
+      "source": "Exact sum of canonical trust rows and the two cited FY2025 filings",
+      "confidence": "filed"
+    },
     {
       "date": "2026-10-08",
       "type": "payment_percentage_change",
